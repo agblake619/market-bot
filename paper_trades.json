@@ -20,5 +20,49 @@
   "stake": 10.0,
   "opened": 1796180100.9928465,
   "status": "open"
+ },
+ {
+  "key": "pm:7110970",
+  "title": "Hawks vs. Heat",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1796180172.9040136,
+  "status": "open"
+ },
+ {
+  "key": "pm:7110970",
+  "title": "Hawks vs. Heat",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1796180172.9040136,
+  "status": "open"
+ },
+ {
+  "key": "pm:7110981",
+  "title": "Raptors vs. Rockets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.415,
+  "stake": 10.0,
+  "opened": 1796180172.9040136,
+  "status": "open"
+ },
+ {
+  "key": "pm:7110981",
+  "title": "Raptors vs. Rockets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.585,
+  "stake": 10.0,
+  "opened": 1796180172.9040136,
+  "status": "open"
  }
 ]
