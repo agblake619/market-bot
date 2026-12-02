@@ -86,5 +86,49 @@
   "stake": 10.0,
   "opened": 1796186364.91868,
   "status": "open"
+ },
+ {
+  "key": "pm:7500225",
+  "title": "Counter-Strike: Team Falcons vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1796194125.0366426,
+  "status": "open"
+ },
+ {
+  "key": "pm:7500225",
+  "title": "Counter-Strike: Team Falcons vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1796194125.0366426,
+  "status": "open"
+ },
+ {
+  "key": "pm:7500660",
+  "title": "Counter-Strike: BetBoom Team vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1796194125.0366426,
+  "status": "open"
+ },
+ {
+  "key": "pm:7500660",
+  "title": "Counter-Strike: BetBoom Team vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1796194125.0366426,
+  "status": "open"
  }
 ]
