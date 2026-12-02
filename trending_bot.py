@@ -31,6 +31,9 @@ KALSHI_API = "https://api.elections.kalshi.com/trade-api/v2/markets"
 STATE_FILE = Path("last_prices.json")
 TOP_N = 8
 MOVE_THRESHOLD = 0.05  # 5 percentage points
+MIN_SHOW, MAX_SHOW = 0.05, 0.95  # hide near-certain markets
+# Skip noisy markets (player props etc). Edit this list to taste.
+SKIP_WORDS = ("O/U", "threes", "rebounds", "assists", "points", "Full Game")
 
 
 def num(x):
@@ -40,21 +43,43 @@ def num(x):
         return None
 
 
+def keep(m):
+    if not (MIN_SHOW <= m["price"] <= MAX_SHOW):
+        return False
+    return not any(w.lower() in m["title"].lower() for w in SKIP_WORDS)
+
+
+def pick(markets, limit):
+    """Top markets by volume, one per event, noise filtered out."""
+    seen, out = set(), []
+    for m in sorted(markets, key=lambda x: x["volume"], reverse=True):
+        if m["group"] in seen or not keep(m):
+            continue
+        seen.add(m["group"])
+        out.append(m)
+        if len(out) == limit:
+            break
+    return out
+
+
 def fetch_polymarket(limit=TOP_N):
     params = {"active": "true", "closed": "false", "order": "volume24hr",
-              "ascending": "false", "limit": limit}
+              "ascending": "false", "limit": 60}
     r = requests.get(POLY_API, params=params, timeout=15)
     r.raise_for_status()
     out = []
     for m in r.json():
         try:
             price = float(json.loads(m["outcomePrices"])[0])
+            label = json.loads(m["outcomes"])[0]
         except (KeyError, ValueError, TypeError, IndexError):
             continue
+        events = m.get("events") or [{}]
         out.append({"key": f"pm:{m.get('id')}", "source": "Polymarket",
-                    "title": m.get("question", "?"), "price": price,
+                    "group": str(events[0].get("id") or m.get("id")),
+                    "title": m.get("question", "?"), "price": price, "label": label,
                     "volume": num(m.get("volume24hr")) or 0, "unit": "$"})
-    return out
+    return pick(out, limit)
 
 
 def fetch_kalshi(limit=TOP_N):
@@ -66,14 +91,15 @@ def fetch_kalshi(limit=TOP_N):
     for m in r.json().get("markets", []):
         cents = num(m.get("last_price"))
         price = cents / 100 if cents is not None else num(m.get("last_price_dollars"))
-        vol = num(m.get("volume_24h")) or num(m.get("volume_24h_fp")) or 0
-        if not price or not vol:
+        contracts = num(m.get("volume_24h")) or num(m.get("volume_24h_fp")) or 0
+        if not price or not contracts:
             continue
         out.append({"key": f"kx:{m.get('ticker')}", "source": "Kalshi",
+                    "group": str(m.get("event_ticker") or m.get("ticker")),
                     "title": m.get("title", m.get("ticker", "?")), "price": price,
-                    "volume": vol, "unit": " contracts"})
-    out.sort(key=lambda x: x["volume"], reverse=True)
-    return out[:limit]
+                    "label": "Yes", "volume": contracts * price,  # approx dollars
+                    "unit": "~$"})
+    return pick(out, limit)
 
 
 def load_state():
@@ -86,8 +112,8 @@ def build_digest(groups, prev):
         lines.append(f"-- {name} --")
         for i, m in enumerate(markets, 1):
             new_state[m["key"]] = m["price"]
-            vol = f"${m['volume']:,.0f}" if m["unit"] == "$" else f"{m['volume']:,.0f}{m['unit']}"
-            line = f"{i}. {m['title']}\n   Yes {m['price']:.0%} | 24h vol {vol}"
+            vol = f"{m['unit']}{m['volume']:,.0f}"
+            line = f"{i}. {m['title']}\n   {m['label']} {m['price']:.0%} | 24h vol {vol}"
             if m["key"] in prev:
                 d = m["price"] - prev[m["key"]]
                 if abs(d) >= MOVE_THRESHOLD:
