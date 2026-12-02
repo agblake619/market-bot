@@ -152,5 +152,27 @@
   "stake": 10.0,
   "opened": 1796218566.0632055,
   "status": "open"
+ },
+ {
+  "key": "pm:682705",
+  "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.1415,
+  "stake": 10.0,
+  "opened": 1796240094.5822551,
+  "status": "open"
+ },
+ {
+  "key": "pm:682705",
+  "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.8585,
+  "stake": 10.0,
+  "opened": 1796240094.5822551,
+  "status": "open"
  }
 ]
