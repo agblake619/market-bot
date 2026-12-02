@@ -64,5 +64,27 @@
   "stake": 10.0,
   "opened": 1796180172.9040136,
   "status": "open"
+ },
+ {
+  "key": "pm:7110987",
+  "title": "Timberwolves vs. Trail Blazers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.745,
+  "stake": 10.0,
+  "opened": 1796186364.91868,
+  "status": "open"
+ },
+ {
+  "key": "pm:7110987",
+  "title": "Timberwolves vs. Trail Blazers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.255,
+  "stake": 10.0,
+  "opened": 1796186364.91868,
+  "status": "open"
  }
 ]
