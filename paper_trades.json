@@ -174,5 +174,71 @@
   "stake": 10.0,
   "opened": 1796240094.5822551,
   "status": "open"
+ },
+ {
+  "key": "pm:7136788",
+  "title": "Nuggets vs. 76ers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.925,
+  "stake": 10.0,
+  "opened": 1796261783.0986514,
+  "status": "open"
+ },
+ {
+  "key": "pm:7136788",
+  "title": "Nuggets vs. 76ers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.075,
+  "stake": 10.0,
+  "opened": 1796261783.0986514,
+  "status": "open"
+ },
+ {
+  "key": "pm:7136781",
+  "title": "Grizzlies vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.505,
+  "stake": 10.0,
+  "opened": 1796261783.0986514,
+  "status": "open"
+ },
+ {
+  "key": "pm:7136781",
+  "title": "Grizzlies vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.495,
+  "stake": 10.0,
+  "opened": 1796261783.0986514,
+  "status": "open"
+ },
+ {
+  "key": "pm:7136795",
+  "title": "Magic vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.685,
+  "stake": 10.0,
+  "opened": 1796261783.0986514,
+  "status": "open"
+ },
+ {
+  "key": "pm:7136795",
+  "title": "Magic vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.315,
+  "stake": 10.0,
+  "opened": 1796261783.0986514,
+  "status": "open"
  }
 ]
