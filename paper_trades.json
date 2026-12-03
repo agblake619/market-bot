@@ -284,5 +284,49 @@
   "stake": 10.0,
   "opened": 1796298590.6559472,
   "status": "open"
+ },
+ {
+  "key": "pm:1339767",
+  "title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.7815,
+  "stake": 10.0,
+  "opened": 1796305793.361319,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339767",
+  "title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.2185,
+  "stake": 10.0,
+  "opened": 1796305793.361319,
+  "status": "open"
+ },
+ {
+  "key": "pm:7372243",
+  "title": "Will the price of Bitcoin be above $50,000 on December 3?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.193,
+  "stake": 10.0,
+  "opened": 1796305793.361319,
+  "status": "open"
+ },
+ {
+  "key": "pm:7372243",
+  "title": "Will the price of Bitcoin be above $50,000 on December 3?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.807,
+  "stake": 10.0,
+  "opened": 1796305793.361319,
+  "status": "open"
  }
 ]
