@@ -262,5 +262,27 @@
   "stake": 10.0,
   "opened": 1796279876.7425845,
   "status": "open"
+ },
+ {
+  "key": "pm:6831495",
+  "title": "US x Iran Effective Ceasefire by November 22?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.145,
+  "stake": 10.0,
+  "opened": 1796298590.6559472,
+  "status": "open"
+ },
+ {
+  "key": "pm:6831495",
+  "title": "US x Iran Effective Ceasefire by November 22?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.855,
+  "stake": 10.0,
+  "opened": 1796298590.6559472,
+  "status": "open"
  }
 ]
