@@ -162,7 +162,10 @@
   "entry": 0.1415,
   "stake": 10.0,
   "opened": 1796240094.5822551,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.106,
+  "closed": 1796329875.4583445,
+  "pnl": -2.51
  },
  {
   "key": "pm:682705",
@@ -173,7 +176,10 @@
   "entry": 0.8585,
   "stake": 10.0,
   "opened": 1796240094.5822551,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.894,
+  "closed": 1796329875.4583445,
+  "pnl": 0.41
  },
  {
   "key": "pm:7136788",
