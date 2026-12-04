@@ -444,5 +444,27 @@
   "stake": 10.0,
   "opened": 1796360327.7579353,
   "status": "open"
+ },
+ {
+  "key": "pm:7560057",
+  "title": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1796363720.6889112,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560057",
+  "title": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1796363720.6889112,
+  "status": "open"
  }
 ]
