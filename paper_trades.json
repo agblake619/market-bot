@@ -422,5 +422,27 @@
   "stake": 10.0,
   "opened": 1796356368.989151,
   "status": "open"
+ },
+ {
+  "key": "pm:7560049",
+  "title": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1796360327.7579353,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560049",
+  "title": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1796360327.7579353,
+  "status": "open"
  }
 ]
