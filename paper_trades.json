@@ -466,5 +466,27 @@
   "stake": 10.0,
   "opened": 1796363720.6889112,
   "status": "open"
+ },
+ {
+  "key": "pm:7560053",
+  "title": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.785,
+  "stake": 10.0,
+  "opened": 1796372773.607291,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560053",
+  "title": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.215,
+  "stake": 10.0,
+  "opened": 1796372773.607291,
+  "status": "open"
  }
 ]
