@@ -488,5 +488,49 @@
   "stake": 10.0,
   "opened": 1796372773.607291,
   "status": "open"
+ },
+ {
+  "key": "pm:7560045",
+  "title": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1796384364.3289056,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560045",
+  "title": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1796384364.3289056,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560168",
+  "title": "Counter-Strike: Astralis vs BB Team (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1796384364.3289056,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560168",
+  "title": "Counter-Strike: Astralis vs BB Team (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1796384364.3289056,
+  "status": "open"
  }
 ]
