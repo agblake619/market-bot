@@ -560,5 +560,27 @@
   "stake": 10.0,
   "opened": 1796397361.9531016,
   "status": "open"
+ },
+ {
+  "key": "pm:3215013",
+  "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.445,
+  "stake": 10.0,
+  "opened": 1796401725.7188945,
+  "status": "open"
+ },
+ {
+  "key": "pm:3215013",
+  "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.555,
+  "stake": 10.0,
+  "opened": 1796401725.7188945,
+  "status": "open"
  }
 ]
