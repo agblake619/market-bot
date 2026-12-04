@@ -626,5 +626,27 @@
   "stake": 10.0,
   "opened": 1796419271.434813,
   "status": "open"
+ },
+ {
+  "key": "pm:4713962",
+  "title": "Russia military action against an EU country by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.606,
+  "stake": 10.0,
+  "opened": 1796426462.843142,
+  "status": "open"
+ },
+ {
+  "key": "pm:4713962",
+  "title": "Russia military action against an EU country by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.394,
+  "stake": 10.0,
+  "opened": 1796426462.843142,
+  "status": "open"
  }
 ]
