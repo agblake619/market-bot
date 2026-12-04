@@ -400,5 +400,27 @@
   "stake": 10.0,
   "opened": 1796350980.6253853,
   "status": "open"
+ },
+ {
+  "key": "pm:7166321",
+  "title": "Chiefs vs. Rams",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1796356368.989151,
+  "status": "open"
+ },
+ {
+  "key": "pm:7166321",
+  "title": "Chiefs vs. Rams",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1796356368.989151,
+  "status": "open"
  }
 ]
