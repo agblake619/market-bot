@@ -378,5 +378,27 @@
   "stake": 10.0,
   "opened": 1796336392.05583,
   "status": "open"
+ },
+ {
+  "key": "pm:7166207",
+  "title": "Wizards vs. Heat",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1796350980.6253853,
+  "status": "open"
+ },
+ {
+  "key": "pm:7166207",
+  "title": "Wizards vs. Heat",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1796350980.6253853,
+  "status": "open"
  }
 ]
