@@ -300,7 +300,10 @@
   "entry": 0.7815,
   "stake": 10.0,
   "opened": 1796305793.361319,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.855,
+  "closed": 1796397361.9531016,
+  "pnl": 0.94
  },
  {
   "key": "pm:1339767",
@@ -311,7 +314,10 @@
   "entry": 0.2185,
   "stake": 10.0,
   "opened": 1796305793.361319,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.145,
+  "closed": 1796397361.9531016,
+  "pnl": -3.36
  },
  {
   "key": "pm:7372243",
@@ -531,6 +537,28 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1796384364.3289056,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560157",
+  "title": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.915,
+  "stake": 10.0,
+  "opened": 1796397361.9531016,
+  "status": "open"
+ },
+ {
+  "key": "pm:7560157",
+  "title": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.085,
+  "stake": 10.0,
+  "opened": 1796397361.9531016,
   "status": "open"
  }
 ]
