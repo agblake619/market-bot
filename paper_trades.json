@@ -1044,5 +1044,49 @@
   "stake": 10.0,
   "opened": 1796502498.2950733,
   "status": "open"
+ },
+ {
+  "key": "pm:7435352",
+  "title": "Texas vs. Georgia",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1796508735.2138762,
+  "status": "open"
+ },
+ {
+  "key": "pm:7435352",
+  "title": "Texas vs. Georgia",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1796508735.2138762,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNHLSPREAD-26DEC05WSHCGY-WSH4",
+  "title": "Washington wins by over 3.5 goals",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.94,
+  "stake": 10.0,
+  "opened": 1796508735.2138762,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNHLSPREAD-26DEC05WSHCGY-WSH4",
+  "title": "Washington wins by over 3.5 goals",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.06,
+  "stake": 10.0,
+  "opened": 1796508735.2138762,
+  "status": "open"
  }
 ]
