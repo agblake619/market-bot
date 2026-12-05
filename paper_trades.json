@@ -1000,5 +1000,49 @@
   "stake": 10.0,
   "opened": 1796495825.3231,
   "status": "open"
+ },
+ {
+  "key": "pm:7482692",
+  "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.635,
+  "stake": 10.0,
+  "opened": 1796502498.2950733,
+  "status": "open"
+ },
+ {
+  "key": "pm:7482692",
+  "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.365,
+  "stake": 10.0,
+  "opened": 1796502498.2950733,
+  "status": "open"
+ },
+ {
+  "key": "pm:7401045",
+  "title": "Will FC Barcelona win on 2026-12-05?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.235,
+  "stake": 10.0,
+  "opened": 1796502498.2950733,
+  "status": "open"
+ },
+ {
+  "key": "pm:7401045",
+  "title": "Will FC Barcelona win on 2026-12-05?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.765,
+  "stake": 10.0,
+  "opened": 1796502498.2950733,
+  "status": "open"
  }
 ]
