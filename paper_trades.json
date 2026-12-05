@@ -978,5 +978,27 @@
   "stake": 10.0,
   "opened": 1796478594.7940142,
   "status": "open"
+ },
+ {
+  "key": "pm:7271267",
+  "title": "Wake Forest vs. Miami (FL)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.745,
+  "stake": 10.0,
+  "opened": 1796495825.3231,
+  "status": "open"
+ },
+ {
+  "key": "pm:7271267",
+  "title": "Wake Forest vs. Miami (FL)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.255,
+  "stake": 10.0,
+  "opened": 1796495825.3231,
+  "status": "open"
  }
 ]
