@@ -140,7 +140,7 @@
   "entry": 0.615,
   "stake": 10.0,
   "opened": 1796218566.0632055,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7504327",
@@ -151,7 +151,7 @@
   "entry": 0.385,
   "stake": 10.0,
   "opened": 1796218566.0632055,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:682705",
@@ -933,6 +933,50 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1796474127.311253,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.8005,
+  "stake": 10.0,
+  "opened": 1796478594.7940142,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.1995,
+  "stake": 10.0,
+  "opened": 1796478594.7940142,
+  "status": "open"
+ },
+ {
+  "key": "pm:7390951",
+  "title": "Will Chelsea FC win on 2026-12-05?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1796478594.7940142,
+  "status": "open"
+ },
+ {
+  "key": "pm:7390951",
+  "title": "Will Chelsea FC win on 2026-12-05?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1796478594.7940142,
   "status": "open"
  }
 ]
