@@ -912,5 +912,27 @@
   "stake": 10.0,
   "opened": 1796470698.6940076,
   "status": "open"
+ },
+ {
+  "key": "pm:7579070",
+  "title": "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1796474127.311253,
+  "status": "open"
+ },
+ {
+  "key": "pm:7579070",
+  "title": "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1796474127.311253,
+  "status": "open"
  }
 ]
