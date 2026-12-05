@@ -868,5 +868,49 @@
   "stake": 10.0,
   "opened": 1796467474.5063279,
   "status": "open"
+ },
+ {
+  "key": "pm:7579488",
+  "title": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1796470698.6940076,
+  "status": "open"
+ },
+ {
+  "key": "pm:7579488",
+  "title": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1796470698.6940076,
+  "status": "open"
+ },
+ {
+  "key": "pm:7581272",
+  "title": "Will Bitcoin dip to $40,000 November 30-December 6?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.3405,
+  "stake": 10.0,
+  "opened": 1796470698.6940076,
+  "status": "open"
+ },
+ {
+  "key": "pm:7581272",
+  "title": "Will Bitcoin dip to $40,000 November 30-December 6?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.6595,
+  "stake": 10.0,
+  "opened": 1796470698.6940076,
+  "status": "open"
  }
 ]
