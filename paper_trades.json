@@ -648,5 +648,49 @@
   "stake": 10.0,
   "opened": 1796426462.843142,
   "status": "open"
+ },
+ {
+  "key": "pm:7411302",
+  "title": "76ers vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.875,
+  "stake": 10.0,
+  "opened": 1796435766.287513,
+  "status": "open"
+ },
+ {
+  "key": "pm:7411302",
+  "title": "76ers vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.125,
+  "stake": 10.0,
+  "opened": 1796435766.287513,
+  "status": "open"
+ },
+ {
+  "key": "pm:6799448",
+  "title": "Sharks vs. Islanders",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.855,
+  "stake": 10.0,
+  "opened": 1796435766.287513,
+  "status": "open"
+ },
+ {
+  "key": "pm:6799448",
+  "title": "Sharks vs. Islanders",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.145,
+  "stake": 10.0,
+  "opened": 1796435766.287513,
+  "status": "open"
  }
 ]
