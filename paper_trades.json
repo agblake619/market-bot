@@ -96,7 +96,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1796194125.0366426,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7500225",
@@ -107,7 +107,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1796194125.0366426,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7500660",
@@ -118,7 +118,7 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1796194125.0366426,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7500660",
@@ -129,7 +129,7 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1796194125.0366426,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7504327",
@@ -757,6 +757,50 @@
   "entry": 0.185,
   "stake": 10.0,
   "opened": 1796442587.6883948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7579483",
+  "title": "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1796453524.8648353,
+  "status": "open"
+ },
+ {
+  "key": "pm:7579483",
+  "title": "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1796453524.8648353,
+  "status": "open"
+ },
+ {
+  "key": "pm:7579478",
+  "title": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1796453524.8648353,
+  "status": "open"
+ },
+ {
+  "key": "pm:7579478",
+  "title": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1796453524.8648353,
   "status": "open"
  }
 ]
