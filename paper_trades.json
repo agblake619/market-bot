@@ -802,5 +802,27 @@
   "stake": 10.0,
   "opened": 1796453524.8648353,
   "status": "open"
+ },
+ {
+  "key": "pm:7579492",
+  "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.915,
+  "stake": 10.0,
+  "opened": 1796461129.7030728,
+  "status": "open"
+ },
+ {
+  "key": "pm:7579492",
+  "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.085,
+  "stake": 10.0,
+  "opened": 1796461129.7030728,
+  "status": "open"
  }
 ]
