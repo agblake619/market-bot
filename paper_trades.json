@@ -8,7 +8,7 @@
   "entry": 0.155,
   "stake": 10.0,
   "opened": 1796180100.9928465,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7110977",
@@ -19,7 +19,7 @@
   "entry": 0.845,
   "stake": 10.0,
   "opened": 1796180100.9928465,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7110970",
@@ -30,7 +30,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1796180172.9040136,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7110970",
@@ -41,7 +41,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1796180172.9040136,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7110981",
@@ -52,7 +52,7 @@
   "entry": 0.415,
   "stake": 10.0,
   "opened": 1796180172.9040136,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7110981",
@@ -63,7 +63,7 @@
   "entry": 0.585,
   "stake": 10.0,
   "opened": 1796180172.9040136,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7110987",
@@ -691,6 +691,72 @@
   "entry": 0.145,
   "stake": 10.0,
   "opened": 1796435766.287513,
+  "status": "open"
+ },
+ {
+  "key": "pm:7413115",
+  "title": "Spurs vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1796442587.6883948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7413115",
+  "title": "Spurs vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1796442587.6883948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7435045",
+  "title": "Texas Tech vs. Utah",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.835,
+  "stake": 10.0,
+  "opened": 1796442587.6883948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7435045",
+  "title": "Texas Tech vs. Utah",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.165,
+  "stake": 10.0,
+  "opened": 1796442587.6883948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7465644",
+  "title": "North Dakota State vs. New Mexico",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.815,
+  "stake": 10.0,
+  "opened": 1796442587.6883948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7465644",
+  "title": "North Dakota State vs. New Mexico",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.185,
+  "stake": 10.0,
+  "opened": 1796442587.6883948,
   "status": "open"
  }
 ]
