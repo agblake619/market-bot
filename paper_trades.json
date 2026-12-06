@@ -1160,5 +1160,27 @@
   "stake": 10.0,
   "opened": 1796532169.5834155,
   "status": "open"
+ },
+ {
+  "key": "kx:KXATPCHALLENGERMATCH-26DEC05CROLOM-CRO",
+  "title": "Corban Crowther wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.88,
+  "stake": 10.0,
+  "opened": 1796535533.641738,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXATPCHALLENGERMATCH-26DEC05CROLOM-CRO",
+  "title": "Corban Crowther wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.12,
+  "stake": 10.0,
+  "opened": 1796535533.641738,
+  "status": "open"
  }
 ]
