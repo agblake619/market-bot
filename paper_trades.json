@@ -1640,5 +1640,49 @@
   "stake": 10.0,
   "opened": 1796587164.1277254,
   "status": "open"
+ },
+ {
+  "key": "pm:7247829",
+  "title": "Commanders vs. Titans",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.825,
+  "stake": 10.0,
+  "opened": 1796589825.943385,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247829",
+  "title": "Commanders vs. Titans",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.175,
+  "stake": 10.0,
+  "opened": 1796589825.943385,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247814",
+  "title": "Bengals vs. Browns",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.875,
+  "stake": 10.0,
+  "opened": 1796589825.943385,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247814",
+  "title": "Bengals vs. Browns",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.125,
+  "stake": 10.0,
+  "opened": 1796589825.943385,
+  "status": "open"
  }
 ]
