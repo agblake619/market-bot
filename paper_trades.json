@@ -1182,5 +1182,27 @@
   "stake": 10.0,
   "opened": 1796535533.641738,
   "status": "open"
+ },
+ {
+  "key": "pm:7607553",
+  "title": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.655,
+  "stake": 10.0,
+  "opened": 1796538885.9030526,
+  "status": "open"
+ },
+ {
+  "key": "pm:7607553",
+  "title": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.345,
+  "stake": 10.0,
+  "opened": 1796538885.9030526,
+  "status": "open"
  }
 ]
