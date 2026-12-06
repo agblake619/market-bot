@@ -1486,5 +1486,93 @@
   "stake": 10.0,
   "opened": 1796580714.416758,
   "status": "open"
+ },
+ {
+  "key": "pm:7247813",
+  "title": "Jaguars vs. Bears",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247813",
+  "title": "Jaguars vs. Bears",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247812",
+  "title": "Lions vs. Falcons",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247812",
+  "title": "Lions vs. Falcons",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247819",
+  "title": "Packers vs. Saints",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.825,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247819",
+  "title": "Packers vs. Saints",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.175,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
+ },
+ {
+  "key": "pm:7315908",
+  "title": "Spread: Bengals (-7.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.78,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
+ },
+ {
+  "key": "pm:7315908",
+  "title": "Spread: Bengals (-7.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.22,
+  "stake": 10.0,
+  "opened": 1796583676.3378599,
+  "status": "open"
  }
 ]
