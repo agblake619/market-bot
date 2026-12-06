@@ -1574,5 +1574,71 @@
   "stake": 10.0,
   "opened": 1796583676.3378599,
   "status": "open"
+ },
+ {
+  "key": "pm:7315021",
+  "title": "Spread: Buccaneers (-5.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.675,
+  "stake": 10.0,
+  "opened": 1796587164.1277254,
+  "status": "open"
+ },
+ {
+  "key": "pm:7315021",
+  "title": "Spread: Buccaneers (-5.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.325,
+  "stake": 10.0,
+  "opened": 1796587164.1277254,
+  "status": "open"
+ },
+ {
+  "key": "pm:682705",
+  "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.9475,
+  "stake": 10.0,
+  "opened": 1796587164.1277254,
+  "status": "open"
+ },
+ {
+  "key": "pm:682705",
+  "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.0525,
+  "stake": 10.0,
+  "opened": 1796587164.1277254,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRRYDS-26DEC06LACTB-TBBIRVING7-95",
+  "title": "Bucky Irving: 95+ rushing and receiving yards combined",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.63,
+  "stake": 10.0,
+  "opened": 1796587164.1277254,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRRYDS-26DEC06LACTB-TBBIRVING7-95",
+  "title": "Bucky Irving: 95+ rushing and receiving yards combined",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.37,
+  "stake": 10.0,
+  "opened": 1796587164.1277254,
+  "status": "open"
  }
 ]
