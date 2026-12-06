@@ -1464,5 +1464,27 @@
   "stake": 10.0,
   "opened": 1796578036.2570627,
   "status": "open"
+ },
+ {
+  "key": "pm:7314707",
+  "title": "Spread: Commanders (-3.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.61,
+  "stake": 10.0,
+  "opened": 1796580714.416758,
+  "status": "open"
+ },
+ {
+  "key": "pm:7314707",
+  "title": "Spread: Commanders (-3.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.39,
+  "stake": 10.0,
+  "opened": 1796580714.416758,
+  "status": "open"
  }
 ]
