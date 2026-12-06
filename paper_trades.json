@@ -1750,5 +1750,49 @@
   "stake": 10.0,
   "opened": 1796598789.1459107,
   "status": "open"
+ },
+ {
+  "key": "pm:7247830",
+  "title": "Eagles vs. Cardinals",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.285,
+  "stake": 10.0,
+  "opened": 1796601331.227243,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247830",
+  "title": "Eagles vs. Cardinals",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.715,
+  "stake": 10.0,
+  "opened": 1796601331.227243,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415542",
+  "title": "Magic vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1796601331.227243,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415542",
+  "title": "Magic vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1796601331.227243,
+  "status": "open"
  }
 ]
