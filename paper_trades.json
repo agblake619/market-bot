@@ -350,7 +350,7 @@
   "entry": 0.7065,
   "stake": 10.0,
   "opened": 1796336392.05583,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:701502",
@@ -361,7 +361,7 @@
   "entry": 0.2935,
   "stake": 10.0,
   "opened": 1796336392.05583,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7468913",
@@ -372,7 +372,7 @@
   "entry": 0.65,
   "stake": 10.0,
   "opened": 1796336392.05583,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7468913",
@@ -383,7 +383,7 @@
   "entry": 0.35,
   "stake": 10.0,
   "opened": 1796336392.05583,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7166207",
@@ -1683,6 +1683,28 @@
   "entry": 0.125,
   "stake": 10.0,
   "opened": 1796589825.943385,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC06MIADEN-DENBNIX10-5",
+  "title": "Bo Nix: 5+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.62,
+  "stake": 10.0,
+  "opened": 1796596057.837247,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC06MIADEN-DENBNIX10-5",
+  "title": "Bo Nix: 5+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.38,
+  "stake": 10.0,
+  "opened": 1796596057.837247,
   "status": "open"
  }
 ]
