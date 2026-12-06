@@ -1706,5 +1706,49 @@
   "stake": 10.0,
   "opened": 1796596057.837247,
   "status": "open"
+ },
+ {
+  "key": "pm:7247833",
+  "title": "Bills vs. Patriots",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1796598789.1459107,
+  "status": "open"
+ },
+ {
+  "key": "pm:7247833",
+  "title": "Bills vs. Patriots",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1796598789.1459107,
+  "status": "open"
+ },
+ {
+  "key": "pm:7317739",
+  "title": "Spread: Vikings (-6.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.9,
+  "stake": 10.0,
+  "opened": 1796598789.1459107,
+  "status": "open"
+ },
+ {
+  "key": "pm:7317739",
+  "title": "Spread: Vikings (-6.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.1,
+  "stake": 10.0,
+  "opened": 1796598789.1459107,
+  "status": "open"
  }
 ]
