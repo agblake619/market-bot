@@ -278,7 +278,7 @@
   "entry": 0.145,
   "stake": 10.0,
   "opened": 1796298590.6559472,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:6831495",
@@ -289,7 +289,7 @@
   "entry": 0.855,
   "stake": 10.0,
   "opened": 1796298590.6559472,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:1339767",
@@ -912,7 +912,10 @@
   "entry": 0.3405,
   "stake": 10.0,
   "opened": 1796470698.6940076,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.0745,
+  "closed": 1796559649.2267463,
+  "pnl": -7.81
  },
  {
   "key": "pm:7581272",
@@ -923,7 +926,10 @@
   "entry": 0.6595,
   "stake": 10.0,
   "opened": 1796470698.6940076,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.9255,
+  "closed": 1796559649.2267463,
+  "pnl": 4.03
  },
  {
   "key": "pm:7579070",
@@ -1253,6 +1259,28 @@
   "entry": 0.225,
   "stake": 10.0,
   "opened": 1796556604.7098472,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSERIEAGOAL-26DEC06GENTOR-GENMOSMAJ18-1",
+  "title": "Milutin Osmajic: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.81,
+  "stake": 10.0,
+  "opened": 1796559649.2267463,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSERIEAGOAL-26DEC06GENTOR-GENMOSMAJ18-1",
+  "title": "Milutin Osmajic: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.19,
+  "stake": 10.0,
+  "opened": 1796559649.2267463,
   "status": "open"
  }
 ]
