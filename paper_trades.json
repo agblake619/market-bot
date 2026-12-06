@@ -636,7 +636,10 @@
   "entry": 0.606,
   "stake": 10.0,
   "opened": 1796426462.843142,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.6395,
+  "closed": 1796532169.5834155,
+  "pnl": 0.55
  },
  {
   "key": "pm:4713962",
@@ -647,7 +650,10 @@
   "entry": 0.394,
   "stake": 10.0,
   "opened": 1796426462.843142,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.3605,
+  "closed": 1796532169.5834155,
+  "pnl": -0.85
  },
  {
   "key": "pm:7411302",
@@ -1131,6 +1137,28 @@
   "entry": 0.725,
   "stake": 10.0,
   "opened": 1796521488.8185399,
+  "status": "open"
+ },
+ {
+  "key": "pm:7413116",
+  "title": "Grizzlies vs. Trail Blazers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.745,
+  "stake": 10.0,
+  "opened": 1796532169.5834155,
+  "status": "open"
+ },
+ {
+  "key": "pm:7413116",
+  "title": "Grizzlies vs. Trail Blazers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.255,
+  "stake": 10.0,
+  "opened": 1796532169.5834155,
   "status": "open"
  }
 ]
