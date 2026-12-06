@@ -1282,5 +1282,49 @@
   "stake": 10.0,
   "opened": 1796559649.2267463,
   "status": "open"
+ },
+ {
+  "key": "pm:7607603",
+  "title": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1796563779.1580489,
+  "status": "open"
+ },
+ {
+  "key": "pm:7607603",
+  "title": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1796563779.1580489,
+  "status": "open"
+ },
+ {
+  "key": "pm:7417646",
+  "title": "Will CA Osasuna win on 2026-12-06?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.755,
+  "stake": 10.0,
+  "opened": 1796563779.1580489,
+  "status": "open"
+ },
+ {
+  "key": "pm:7417646",
+  "title": "Will CA Osasuna win on 2026-12-06?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.245,
+  "stake": 10.0,
+  "opened": 1796563779.1580489,
+  "status": "open"
  }
 ]
