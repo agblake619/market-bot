@@ -1420,5 +1420,49 @@
   "stake": 10.0,
   "opened": 1796572635.0381844,
   "status": "open"
+ },
+ {
+  "key": "pm:7617684",
+  "title": "Angers: Clara Burel vs Aliona Falei",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.825,
+  "stake": 10.0,
+  "opened": 1796578036.2570627,
+  "status": "open"
+ },
+ {
+  "key": "pm:7617684",
+  "title": "Angers: Clara Burel vs Aliona Falei",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.175,
+  "stake": 10.0,
+  "opened": 1796578036.2570627,
+  "status": "open"
+ },
+ {
+  "key": "pm:7424901",
+  "title": "Will Arsenal FC win on 2026-12-06?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.795,
+  "stake": 10.0,
+  "opened": 1796578036.2570627,
+  "status": "open"
+ },
+ {
+  "key": "pm:7424901",
+  "title": "Will Arsenal FC win on 2026-12-06?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.205,
+  "stake": 10.0,
+  "opened": 1796578036.2570627,
+  "status": "open"
  }
 ]
