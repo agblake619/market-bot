@@ -862,7 +862,10 @@
   "entry": 0.3995,
   "stake": 10.0,
   "opened": 1796467474.5063279,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.0655,
+  "closed": 1796556604.7098472,
+  "pnl": -8.36
  },
  {
   "key": "pm:1144471",
@@ -873,7 +876,10 @@
   "entry": 0.6005,
   "stake": 10.0,
   "opened": 1796467474.5063279,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.9345,
+  "closed": 1796556604.7098472,
+  "pnl": 5.56
  },
  {
   "key": "pm:7579488",
@@ -1225,6 +1231,28 @@
   "entry": 0.48,
   "stake": 10.0,
   "opened": 1796549579.2405114,
+  "status": "open"
+ },
+ {
+  "key": "pm:7607576",
+  "title": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.775,
+  "stake": 10.0,
+  "opened": 1796556604.7098472,
+  "status": "open"
+ },
+ {
+  "key": "pm:7607576",
+  "title": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singapore Stage 3",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.225,
+  "stake": 10.0,
+  "opened": 1796556604.7098472,
   "status": "open"
  }
 ]
