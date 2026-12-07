@@ -1794,5 +1794,49 @@
   "stake": 10.0,
   "opened": 1796601331.227243,
   "status": "open"
+ },
+ {
+  "key": "pm:7415544",
+  "title": "Clippers vs. Timberwolves",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.805,
+  "stake": 10.0,
+  "opened": 1796604053.1846843,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415544",
+  "title": "Clippers vs. Timberwolves",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.195,
+  "stake": 10.0,
+  "opened": 1796604053.1846843,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415543",
+  "title": "Wizards vs. Knicks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1796604053.1846843,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415543",
+  "title": "Wizards vs. Knicks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1796604053.1846843,
+  "status": "open"
  }
 ]
