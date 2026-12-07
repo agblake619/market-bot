@@ -548,7 +548,7 @@
   "entry": 0.915,
   "stake": 10.0,
   "opened": 1796397361.9531016,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7560157",
@@ -559,7 +559,7 @@
   "entry": 0.085,
   "stake": 10.0,
   "opened": 1796397361.9531016,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:3215013",
@@ -1348,7 +1348,10 @@
   "entry": 0.512,
   "stake": 10.0,
   "opened": 1796566995.4445424,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.4,
+  "closed": 1796657806.0250602,
+  "pnl": -2.19
  },
  {
   "key": "pm:1339768",
@@ -1359,7 +1362,10 @@
   "entry": 0.488,
   "stake": 10.0,
   "opened": 1796566995.4445424,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.6,
+  "closed": 1796657806.0250602,
+  "pnl": 2.3
  },
  {
   "key": "pm:701503",
@@ -1975,6 +1981,28 @@
   "entry": 0.24,
   "stake": 10.0,
   "opened": 1796648031.5290945,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.6,
+  "stake": 10.0,
+  "opened": 1796657806.0250602,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.4,
+  "stake": 10.0,
+  "opened": 1796657806.0250602,
   "status": "open"
  }
 ]
