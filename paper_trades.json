@@ -1618,7 +1618,10 @@
   "entry": 0.9475,
   "stake": 10.0,
   "opened": 1796587164.1277254,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.943,
+  "closed": 1796674153.4757407,
+  "pnl": -0.05
  },
  {
   "key": "pm:682705",
@@ -1629,7 +1632,10 @@
   "entry": 0.0525,
   "stake": 10.0,
   "opened": 1796587164.1277254,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.057,
+  "closed": 1796674153.4757407,
+  "pnl": 0.86
  },
  {
   "key": "kx:KXNFLRRYDS-26DEC06LACTB-TBBIRVING7-95",
