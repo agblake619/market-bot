@@ -504,7 +504,7 @@
   "entry": 0.575,
   "stake": 10.0,
   "opened": 1796384364.3289056,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7560045",
@@ -515,7 +515,7 @@
   "entry": 0.425,
   "stake": 10.0,
   "opened": 1796384364.3289056,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7560168",
@@ -526,7 +526,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1796384364.3289056,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7560168",
@@ -537,7 +537,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1796384364.3289056,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7560157",
@@ -1931,6 +1931,28 @@
   "entry": 0.827,
   "stake": 10.0,
   "opened": 1796641159.5305493,
+  "status": "open"
+ },
+ {
+  "key": "pm:7605503",
+  "title": "Nonthaburi 3: Thijs Boogaard vs Maximus Jones",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.515,
+  "stake": 10.0,
+  "opened": 1796644407.3652036,
+  "status": "open"
+ },
+ {
+  "key": "pm:7605503",
+  "title": "Nonthaburi 3: Thijs Boogaard vs Maximus Jones",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.485,
+  "stake": 10.0,
+  "opened": 1796644407.3652036,
   "status": "open"
  }
 ]
