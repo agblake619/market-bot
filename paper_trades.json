@@ -1954,5 +1954,27 @@
   "stake": 10.0,
   "opened": 1796644407.3652036,
   "status": "open"
+ },
+ {
+  "key": "kx:KXITFMATCH-26DEC07BASALI-ALI",
+  "title": "Issah Ali wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.76,
+  "stake": 10.0,
+  "opened": 1796648031.5290945,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXITFMATCH-26DEC07BASALI-ALI",
+  "title": "Issah Ali wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.24,
+  "stake": 10.0,
+  "opened": 1796648031.5290945,
+  "status": "open"
  }
 ]
