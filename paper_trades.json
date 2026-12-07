@@ -482,7 +482,7 @@
   "entry": 0.785,
   "stake": 10.0,
   "opened": 1796372773.607291,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7560053",
@@ -493,7 +493,7 @@
   "entry": 0.215,
   "stake": 10.0,
   "opened": 1796372773.607291,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7560045",
@@ -1881,6 +1881,28 @@
   "entry": 0.075,
   "stake": 10.0,
   "opened": 1796617268.6178212,
+  "status": "open"
+ },
+ {
+  "key": "pm:679018",
+  "title": "Will Marine Le Pen win the 2027 French presidential election?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.617,
+  "stake": 10.0,
+  "opened": 1796632515.7799385,
+  "status": "open"
+ },
+ {
+  "key": "pm:679018",
+  "title": "Will Marine Le Pen win the 2027 French presidential election?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.383,
+  "stake": 10.0,
+  "opened": 1796632515.7799385,
   "status": "open"
  }
 ]
