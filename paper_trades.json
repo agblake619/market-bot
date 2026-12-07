@@ -1838,5 +1838,27 @@
   "stake": 10.0,
   "opened": 1796604053.1846843,
   "status": "open"
+ },
+ {
+  "key": "pm:7415545",
+  "title": "Lakers vs. Thunder",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.515,
+  "stake": 10.0,
+  "opened": 1796608907.8095834,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415545",
+  "title": "Lakers vs. Thunder",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.485,
+  "stake": 10.0,
+  "opened": 1796608907.8095834,
+  "status": "open"
  }
 ]
