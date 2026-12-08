@@ -2110,5 +2110,27 @@
   "stake": 10.0,
   "opened": 1796721382.3300989,
   "status": "open"
+ },
+ {
+  "key": "pm:7324450",
+  "title": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.82,
+  "stake": 10.0,
+  "opened": 1796745118.4413717,
+  "status": "open"
+ },
+ {
+  "key": "pm:7324450",
+  "title": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.18,
+  "stake": 10.0,
+  "opened": 1796745118.4413717,
+  "status": "open"
  }
 ]
