@@ -1078,7 +1078,7 @@
   "entry": 0.895,
   "stake": 10.0,
   "opened": 1796508735.2138762,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7435352",
@@ -1089,7 +1089,7 @@
   "entry": 0.105,
   "stake": 10.0,
   "opened": 1796508735.2138762,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNHLSPREAD-26DEC05WSHCGY-WSH4",
@@ -1100,7 +1100,7 @@
   "entry": 0.94,
   "stake": 10.0,
   "opened": 1796508735.2138762,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNHLSPREAD-26DEC05WSHCGY-WSH4",
@@ -1111,7 +1111,7 @@
   "entry": 0.06,
   "stake": 10.0,
   "opened": 1796508735.2138762,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7412595",
