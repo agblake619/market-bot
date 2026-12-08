@@ -2132,5 +2132,27 @@
   "stake": 10.0,
   "opened": 1796745118.4413717,
   "status": "open"
+ },
+ {
+  "key": "pm:7623938",
+  "title": "Rio de Janeiro: Vladyslav Orlov vs Franco Ribero",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.795,
+  "stake": 10.0,
+  "opened": 1796759415.845492,
+  "status": "open"
+ },
+ {
+  "key": "pm:7623938",
+  "title": "Rio de Janeiro: Vladyslav Orlov vs Franco Ribero",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.205,
+  "stake": 10.0,
+  "opened": 1796759415.845492,
+  "status": "open"
  }
 ]
