@@ -1034,7 +1034,7 @@
   "entry": 0.635,
   "stake": 10.0,
   "opened": 1796502498.2950733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7482692",
@@ -1045,7 +1045,7 @@
   "entry": 0.365,
   "stake": 10.0,
   "opened": 1796502498.2950733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7401045",
@@ -1056,7 +1056,7 @@
   "entry": 0.235,
   "stake": 10.0,
   "opened": 1796502498.2950733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7401045",
@@ -1067,7 +1067,7 @@
   "entry": 0.765,
   "stake": 10.0,
   "opened": 1796502498.2950733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7435352",
@@ -2153,6 +2153,94 @@
   "entry": 0.205,
   "stake": 10.0,
   "opened": 1796759415.845492,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431444",
+  "title": "Will FC Barcelona win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.665,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431444",
+  "title": "Will FC Barcelona win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.335,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431440",
+  "title": "Will Paris Saint-Germain FC win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.745,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431440",
+  "title": "Will Paris Saint-Germain FC win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.255,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431441",
+  "title": "Will AS Roma win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.635,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431441",
+  "title": "Will AS Roma win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.365,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431450",
+  "title": "Will SSC Napoli win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.525,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431450",
+  "title": "Will SSC Napoli win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.475,
+  "stake": 10.0,
+  "opened": 1796762513.3422756,
   "status": "open"
  }
 ]
