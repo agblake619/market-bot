@@ -1376,7 +1376,10 @@
   "entry": 0.7555,
   "stake": 10.0,
   "opened": 1796569984.7077062,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.8045,
+  "closed": 1796711842.1021657,
+  "pnl": 0.65
  },
  {
   "key": "pm:701503",
@@ -1387,7 +1390,10 @@
   "entry": 0.2445,
   "stake": 10.0,
   "opened": 1796569984.7077062,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.1955,
+  "closed": 1796711842.1021657,
+  "pnl": -2.0
  },
  {
   "key": "pm:7423684",
@@ -2053,6 +2059,28 @@
   "entry": 0.375,
   "stake": 10.0,
   "opened": 1796697279.2174582,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLGAME-26DEC19SEAPHI-SEA",
+  "title": "Seattle wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.82,
+  "stake": 10.0,
+  "opened": 1796711842.1021657,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLGAME-26DEC19SEAPHI-SEA",
+  "title": "Seattle wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.18,
+  "stake": 10.0,
+  "opened": 1796711842.1021657,
   "status": "open"
  }
 ]
