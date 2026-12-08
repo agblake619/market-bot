@@ -890,7 +890,7 @@
   "entry": 0.575,
   "stake": 10.0,
   "opened": 1796470698.6940076,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7579488",
@@ -901,7 +901,7 @@
   "entry": 0.425,
   "stake": 10.0,
   "opened": 1796470698.6940076,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7581272",
