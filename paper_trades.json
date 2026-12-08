@@ -2242,5 +2242,49 @@
   "stake": 10.0,
   "opened": 1796762513.3422756,
   "status": "open"
+ },
+ {
+  "key": "pm:7431432",
+  "title": "Will FC Bayern M\u00fcnchen win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.935,
+  "stake": 10.0,
+  "opened": 1796765616.3173766,
+  "status": "open"
+ },
+ {
+  "key": "pm:7431432",
+  "title": "Will FC Bayern M\u00fcnchen win on 2026-12-08?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.065,
+  "stake": 10.0,
+  "opened": 1796765616.3173766,
+  "status": "open"
+ },
+ {
+  "key": "pm:7432195",
+  "title": "Spread: FC Barcelona (-1.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.92,
+  "stake": 10.0,
+  "opened": 1796765616.3173766,
+  "status": "open"
+ },
+ {
+  "key": "pm:7432195",
+  "title": "Spread: FC Barcelona (-1.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.08,
+  "stake": 10.0,
+  "opened": 1796765616.3173766,
+  "status": "open"
  }
 ]
