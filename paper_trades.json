@@ -2286,5 +2286,27 @@
   "stake": 10.0,
   "opened": 1796765616.3173766,
   "status": "open"
+ },
+ {
+  "key": "pm:7648298",
+  "title": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.825,
+  "stake": 10.0,
+  "opened": 1796773130.6594105,
+  "status": "open"
+ },
+ {
+  "key": "pm:7648298",
+  "title": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.175,
+  "stake": 10.0,
+  "opened": 1796773130.6594105,
+  "status": "open"
  }
 ]
