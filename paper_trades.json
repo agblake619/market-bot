@@ -664,7 +664,7 @@
   "entry": 0.875,
   "stake": 10.0,
   "opened": 1796435766.287513,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7411302",
@@ -675,7 +675,7 @@
   "entry": 0.125,
   "stake": 10.0,
   "opened": 1796435766.287513,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:6799448",
@@ -686,7 +686,7 @@
   "entry": 0.855,
   "stake": 10.0,
   "opened": 1796435766.287513,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:6799448",
@@ -697,7 +697,7 @@
   "entry": 0.145,
   "stake": 10.0,
   "opened": 1796435766.287513,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7413115",
@@ -2031,6 +2031,28 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1796692965.1855495,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415551",
+  "title": "Warriors vs. Pelicans",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1796697279.2174582,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415551",
+  "title": "Warriors vs. Pelicans",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1796697279.2174582,
   "status": "open"
  }
 ]
