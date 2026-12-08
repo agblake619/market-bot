@@ -818,7 +818,7 @@
   "entry": 0.915,
   "stake": 10.0,
   "opened": 1796461129.7030728,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7579492",
@@ -829,7 +829,7 @@
   "entry": 0.085,
   "stake": 10.0,
   "opened": 1796461129.7030728,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7579474",
@@ -2081,6 +2081,28 @@
   "entry": 0.18,
   "stake": 10.0,
   "opened": 1796711842.1021657,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXITFMATCH-26DEC08KARLOU-LOU",
+  "title": "Jack Loutit wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.77,
+  "stake": 10.0,
+  "opened": 1796721382.3300989,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXITFMATCH-26DEC08KARLOU-LOU",
+  "title": "Jack Loutit wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.23,
+  "stake": 10.0,
+  "opened": 1796721382.3300989,
   "status": "open"
  }
 ]
