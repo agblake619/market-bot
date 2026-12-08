@@ -2010,5 +2010,27 @@
   "stake": 10.0,
   "opened": 1796657806.0250602,
   "status": "open"
+ },
+ {
+  "key": "pm:7280558",
+  "title": "Cowboys vs. Seahawks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.405,
+  "stake": 10.0,
+  "opened": 1796692965.1855495,
+  "status": "open"
+ },
+ {
+  "key": "pm:7280558",
+  "title": "Cowboys vs. Seahawks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.595,
+  "stake": 10.0,
+  "opened": 1796692965.1855495,
+  "status": "open"
  }
 ]
