@@ -1718,7 +1718,7 @@
   "entry": 0.62,
   "stake": 10.0,
   "opened": 1796596057.837247,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRSHYDS-26DEC06MIADEN-DENBNIX10-5",
@@ -1729,7 +1729,7 @@
   "entry": 0.38,
   "stake": 10.0,
   "opened": 1796596057.837247,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247833",
@@ -2599,6 +2599,50 @@
   "entry": 0.325,
   "stake": 10.0,
   "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:2363844",
+  "title": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.115,
+  "stake": 10.0,
+  "opened": 1796857024.9473348,
+  "status": "open"
+ },
+ {
+  "key": "pm:2363844",
+  "title": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.885,
+  "stake": 10.0,
+  "opened": 1796857024.9473348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7483135",
+  "title": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.92,
+  "stake": 10.0,
+  "opened": 1796857024.9473348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7483135",
+  "title": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.08,
+  "stake": 10.0,
+  "opened": 1796857024.9473348,
   "status": "open"
  }
 ]
