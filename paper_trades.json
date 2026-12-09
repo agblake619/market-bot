@@ -2330,5 +2330,49 @@
   "stake": 10.0,
   "opened": 1796776642.736493,
   "status": "open"
+ },
+ {
+  "key": "pm:7627136",
+  "title": "Spurs vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.875,
+  "stake": 10.0,
+  "opened": 1796786443.9972386,
+  "status": "open"
+ },
+ {
+  "key": "pm:7627136",
+  "title": "Spurs vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.125,
+  "stake": 10.0,
+  "opened": 1796786443.9972386,
+  "status": "open"
+ },
+ {
+  "key": "pm:6966540",
+  "title": "Predators vs. Flames",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.585,
+  "stake": 10.0,
+  "opened": 1796786443.9972386,
+  "status": "open"
+ },
+ {
+  "key": "pm:6966540",
+  "title": "Predators vs. Flames",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.415,
+  "stake": 10.0,
+  "opened": 1796786443.9972386,
+  "status": "open"
  }
 ]
