@@ -1404,7 +1404,7 @@
   "entry": 0.725,
   "stake": 10.0,
   "opened": 1796572635.0381844,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7423684",
@@ -1415,7 +1415,7 @@
   "entry": 0.275,
   "stake": 10.0,
   "opened": 1796572635.0381844,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGAGOAL-26DEC06ATHRMA-RMAVINI7-1",
@@ -1426,7 +1426,7 @@
   "entry": 0.82,
   "stake": 10.0,
   "opened": 1796572635.0381844,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGAGOAL-26DEC06ATHRMA-RMAVINI7-1",
@@ -1437,7 +1437,7 @@
   "entry": 0.18,
   "stake": 10.0,
   "opened": 1796572635.0381844,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7617684",
