@@ -1188,7 +1188,7 @@
   "entry": 0.88,
   "stake": 10.0,
   "opened": 1796535533.641738,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXATPCHALLENGERMATCH-26DEC05CROLOM-CRO",
@@ -1199,7 +1199,7 @@
   "entry": 0.12,
   "stake": 10.0,
   "opened": 1796535533.641738,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7607553",
