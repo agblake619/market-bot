@@ -1260,7 +1260,7 @@
   "entry": 0.775,
   "stake": 10.0,
   "opened": 1796556604.7098472,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7607576",
@@ -1271,7 +1271,7 @@
   "entry": 0.225,
   "stake": 10.0,
   "opened": 1796556604.7098472,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSERIEAGOAL-26DEC06GENTOR-GENMOSMAJ18-1",
