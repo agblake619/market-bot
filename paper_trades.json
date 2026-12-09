@@ -2308,5 +2308,27 @@
   "stake": 10.0,
   "opened": 1796773130.6594105,
   "status": "open"
+ },
+ {
+  "key": "pm:7625142",
+  "title": "Celtics vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.815,
+  "stake": 10.0,
+  "opened": 1796776642.736493,
+  "status": "open"
+ },
+ {
+  "key": "pm:7625142",
+  "title": "Celtics vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.185,
+  "stake": 10.0,
+  "opened": 1796776642.736493,
+  "status": "open"
  }
 ]
