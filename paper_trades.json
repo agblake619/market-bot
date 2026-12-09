@@ -1282,7 +1282,7 @@
   "entry": 0.81,
   "stake": 10.0,
   "opened": 1796559649.2267463,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSERIEAGOAL-26DEC06GENTOR-GENMOSMAJ18-1",
@@ -1293,7 +1293,7 @@
   "entry": 0.19,
   "stake": 10.0,
   "opened": 1796559649.2267463,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7607603",
@@ -1304,7 +1304,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1796563779.1580489,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7607603",
@@ -1315,7 +1315,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1796563779.1580489,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7417646",
@@ -1326,7 +1326,7 @@
   "entry": 0.755,
   "stake": 10.0,
   "opened": 1796563779.1580489,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7417646",
@@ -1337,7 +1337,7 @@
   "entry": 0.245,
   "stake": 10.0,
   "opened": 1796563779.1580489,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:1339768",
