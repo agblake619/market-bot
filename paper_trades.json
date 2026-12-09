@@ -1602,7 +1602,7 @@
   "entry": 0.675,
   "stake": 10.0,
   "opened": 1796587164.1277254,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7315021",
@@ -1613,7 +1613,7 @@
   "entry": 0.325,
   "stake": 10.0,
   "opened": 1796587164.1277254,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:682705",
@@ -1652,7 +1652,7 @@
   "entry": 0.63,
   "stake": 10.0,
   "opened": 1796587164.1277254,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRRYDS-26DEC06LACTB-TBBIRVING7-95",
@@ -1663,7 +1663,7 @@
   "entry": 0.37,
   "stake": 10.0,
   "opened": 1796587164.1277254,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247829",
@@ -1674,7 +1674,7 @@
   "entry": 0.825,
   "stake": 10.0,
   "opened": 1796589825.943385,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247829",
@@ -1685,7 +1685,7 @@
   "entry": 0.175,
   "stake": 10.0,
   "opened": 1796589825.943385,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247814",
@@ -1696,7 +1696,7 @@
   "entry": 0.875,
   "stake": 10.0,
   "opened": 1796589825.943385,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247814",
@@ -1707,7 +1707,7 @@
   "entry": 0.125,
   "stake": 10.0,
   "opened": 1796589825.943385,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRSHYDS-26DEC06MIADEN-DENBNIX10-5",
@@ -2489,6 +2489,116 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1796844871.3866956,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458434",
+  "title": "Will Arsenal FC win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.805,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458434",
+  "title": "Will Arsenal FC win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.195,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458430",
+  "title": "Will FC Internazionale Milano win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.59,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458430",
+  "title": "Will FC Internazionale Milano win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.41,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458445",
+  "title": "Will Club Atl\u00e9tico de Madrid win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.705,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458445",
+  "title": "Will Club Atl\u00e9tico de Madrid win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.295,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458433",
+  "title": "Will Fenerbah\u00e7e SK win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.705,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:7458433",
+  "title": "Will Fenerbah\u00e7e SK win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.295,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:3215013",
+  "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.675,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
+  "status": "open"
+ },
+ {
+  "key": "pm:3215013",
+  "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.325,
+  "stake": 10.0,
+  "opened": 1796849357.1922283,
   "status": "open"
  }
 ]
