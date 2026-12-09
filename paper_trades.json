@@ -2010,7 +2010,10 @@
   "entry": 0.6,
   "stake": 10.0,
   "opened": 1796657806.0250602,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.6745,
+  "closed": 1796812066.2759771,
+  "pnl": 1.24
  },
  {
   "key": "pm:1339768",
@@ -2021,7 +2024,10 @@
   "entry": 0.4,
   "stake": 10.0,
   "opened": 1796657806.0250602,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.3255,
+  "closed": 1796812066.2759771,
+  "pnl": -1.86
  },
  {
   "key": "pm:7280558",
@@ -2395,6 +2401,50 @@
   "entry": 0.145,
   "stake": 10.0,
   "opened": 1796792313.6061969,
+  "status": "open"
+ },
+ {
+  "key": "pm:678416",
+  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.32,
+  "stake": 10.0,
+  "opened": 1796812066.2759771,
+  "status": "open"
+ },
+ {
+  "key": "pm:678416",
+  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.68,
+  "stake": 10.0,
+  "opened": 1796812066.2759771,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.6745,
+  "stake": 10.0,
+  "opened": 1796812066.2759771,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.3255,
+  "stake": 10.0,
+  "opened": 1796812066.2759771,
   "status": "open"
  }
 ]
