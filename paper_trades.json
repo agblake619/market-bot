@@ -1122,7 +1122,7 @@
   "entry": 0.585,
   "stake": 10.0,
   "opened": 1796521488.8185399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7412595",
@@ -1133,7 +1133,7 @@
   "entry": 0.415,
   "stake": 10.0,
   "opened": 1796521488.8185399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7465752",
@@ -1144,7 +1144,7 @@
   "entry": 0.275,
   "stake": 10.0,
   "opened": 1796521488.8185399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7465752",
@@ -1155,7 +1155,7 @@
   "entry": 0.725,
   "stake": 10.0,
   "opened": 1796521488.8185399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7413116",
