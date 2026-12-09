@@ -1514,7 +1514,7 @@
   "entry": 0.605,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247813",
@@ -1525,7 +1525,7 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247812",
@@ -1536,7 +1536,7 @@
   "entry": 0.865,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247812",
@@ -1547,7 +1547,7 @@
   "entry": 0.135,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247819",
@@ -1558,7 +1558,7 @@
   "entry": 0.825,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247819",
@@ -1569,7 +1569,7 @@
   "entry": 0.175,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7315908",
@@ -1580,7 +1580,7 @@
   "entry": 0.78,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7315908",
@@ -1591,7 +1591,7 @@
   "entry": 0.22,
   "stake": 10.0,
   "opened": 1796583676.3378599,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7315021",
@@ -2445,6 +2445,50 @@
   "entry": 0.3255,
   "stake": 10.0,
   "opened": 1796812066.2759771,
+  "status": "open"
+ },
+ {
+  "key": "pm:7456528",
+  "title": "Will Como 1907 win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.915,
+  "stake": 10.0,
+  "opened": 1796844871.3866956,
+  "status": "open"
+ },
+ {
+  "key": "pm:7456528",
+  "title": "Will Como 1907 win on 2026-12-09?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.085,
+  "stake": 10.0,
+  "opened": 1796844871.3866956,
+  "status": "open"
+ },
+ {
+  "key": "pm:7623264",
+  "title": "La Paz: Alan Magadan vs Juan Sebastian Gomez",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1796844871.3866956,
+  "status": "open"
+ },
+ {
+  "key": "pm:7623264",
+  "title": "La Paz: Alan Magadan vs Juan Sebastian Gomez",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1796844871.3866956,
   "status": "open"
  }
 ]
