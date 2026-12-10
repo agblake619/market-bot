@@ -1966,7 +1966,7 @@
   "entry": 0.515,
   "stake": 10.0,
   "opened": 1796644407.3652036,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7605503",
@@ -1977,7 +1977,7 @@
   "entry": 0.485,
   "stake": 10.0,
   "opened": 1796644407.3652036,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXITFMATCH-26DEC07BASALI-ALI",
@@ -2440,7 +2440,10 @@
   "entry": 0.6745,
   "stake": 10.0,
   "opened": 1796812066.2759771,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.6885,
+  "closed": 1796905018.79532,
+  "pnl": 0.21
  },
  {
   "key": "pm:1339768",
@@ -2451,7 +2454,10 @@
   "entry": 0.3255,
   "stake": 10.0,
   "opened": 1796812066.2759771,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.3115,
+  "closed": 1796905018.79532,
+  "pnl": -0.43
  },
  {
   "key": "pm:7456528",
