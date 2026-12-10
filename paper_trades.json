@@ -2722,5 +2722,27 @@
   "stake": 10.0,
   "opened": 1796912610.4153318,
   "status": "open"
+ },
+ {
+  "key": "pm:7479296",
+  "title": "Will Olympique de Marseille win on 2026-12-10?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1796929059.8795965,
+  "status": "open"
+ },
+ {
+  "key": "pm:7479296",
+  "title": "Will Olympique de Marseille win on 2026-12-10?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1796929059.8795965,
+  "status": "open"
  }
 ]
