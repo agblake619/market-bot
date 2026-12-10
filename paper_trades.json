@@ -1784,7 +1784,7 @@
   "entry": 0.285,
   "stake": 10.0,
   "opened": 1796601331.227243,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7247830",
@@ -1795,7 +1795,7 @@
   "entry": 0.715,
   "stake": 10.0,
   "opened": 1796601331.227243,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415542",
@@ -1806,7 +1806,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1796601331.227243,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415542",
@@ -1817,7 +1817,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1796601331.227243,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415544",
@@ -1828,7 +1828,7 @@
   "entry": 0.805,
   "stake": 10.0,
   "opened": 1796604053.1846843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415544",
@@ -1839,7 +1839,7 @@
   "entry": 0.195,
   "stake": 10.0,
   "opened": 1796604053.1846843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415543",
@@ -1850,7 +1850,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1796604053.1846843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415543",
@@ -1861,7 +1861,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1796604053.1846843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415545",
@@ -2643,6 +2643,28 @@
   "entry": 0.08,
   "stake": 10.0,
   "opened": 1796857024.9473348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7694937",
+  "title": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.825,
+  "stake": 10.0,
+  "opened": 1796864829.7445154,
+  "status": "open"
+ },
+ {
+  "key": "pm:7694937",
+  "title": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.175,
+  "stake": 10.0,
+  "opened": 1796864829.7445154,
   "status": "open"
  }
 ]
