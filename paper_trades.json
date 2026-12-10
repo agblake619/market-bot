@@ -2412,7 +2412,10 @@
   "entry": 0.32,
   "stake": 10.0,
   "opened": 1796812066.2759771,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.3385,
+  "closed": 1796899040.7678323,
+  "pnl": 0.58
  },
  {
   "key": "pm:678416",
@@ -2423,7 +2426,10 @@
   "entry": 0.68,
   "stake": 10.0,
   "opened": 1796812066.2759771,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.6615,
+  "closed": 1796899040.7678323,
+  "pnl": -0.27
  },
  {
   "key": "pm:1339768",
@@ -2665,6 +2671,28 @@
   "entry": 0.175,
   "stake": 10.0,
   "opened": 1796864829.7445154,
+  "status": "open"
+ },
+ {
+  "key": "pm:7653230",
+  "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.875,
+  "stake": 10.0,
+  "opened": 1796899040.7678323,
+  "status": "open"
+ },
+ {
+  "key": "pm:7653230",
+  "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.125,
+  "stake": 10.0,
+  "opened": 1796899040.7678323,
   "status": "open"
  }
 ]
