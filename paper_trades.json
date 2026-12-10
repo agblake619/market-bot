@@ -2744,5 +2744,27 @@
   "stake": 10.0,
   "opened": 1796929059.8795965,
   "status": "open"
+ },
+ {
+  "key": "pm:7723410",
+  "title": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.585,
+  "stake": 10.0,
+  "opened": 1796933998.468322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7723410",
+  "title": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.415,
+  "stake": 10.0,
+  "opened": 1796933998.468322,
+  "status": "open"
  }
 ]
