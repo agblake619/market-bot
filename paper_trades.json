@@ -1988,7 +1988,7 @@
   "entry": 0.76,
   "stake": 10.0,
   "opened": 1796648031.5290945,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXITFMATCH-26DEC07BASALI-ALI",
@@ -1999,7 +1999,7 @@
   "entry": 0.24,
   "stake": 10.0,
   "opened": 1796648031.5290945,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:1339768",
@@ -2699,6 +2699,28 @@
   "entry": 0.125,
   "stake": 10.0,
   "opened": 1796899040.7678323,
+  "status": "open"
+ },
+ {
+  "key": "pm:7654325",
+  "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1796912610.4153318,
+  "status": "open"
+ },
+ {
+  "key": "pm:7654325",
+  "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1796912610.4153318,
   "status": "open"
  }
 ]
