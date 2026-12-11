@@ -2082,7 +2082,7 @@
   "entry": 0.82,
   "stake": 10.0,
   "opened": 1796711842.1021657,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLGAME-26DEC19SEAPHI-SEA",
@@ -2093,7 +2093,7 @@
   "entry": 0.18,
   "stake": 10.0,
   "opened": 1796711842.1021657,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXITFMATCH-26DEC08KARLOU-LOU",
@@ -2831,6 +2831,28 @@
   "entry": 0.455,
   "stake": 10.0,
   "opened": 1796959264.050129,
+  "status": "open"
+ },
+ {
+  "key": "pm:678414",
+  "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.39,
+  "stake": 10.0,
+  "opened": 1796971503.2668555,
+  "status": "open"
+ },
+ {
+  "key": "pm:678414",
+  "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.61,
+  "stake": 10.0,
+  "opened": 1796971503.2668555,
   "status": "open"
  }
 ]
