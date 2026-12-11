@@ -2038,7 +2038,7 @@
   "entry": 0.405,
   "stake": 10.0,
   "opened": 1796692965.1855495,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7280558",
@@ -2049,7 +2049,7 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1796692965.1855495,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415551",
@@ -2765,6 +2765,28 @@
   "entry": 0.415,
   "stake": 10.0,
   "opened": 1796933998.468322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7623095",
+  "title": "Penguins vs. Panthers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1796953483.8816948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7623095",
+  "title": "Penguins vs. Panthers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1796953483.8816948,
   "status": "open"
  }
 ]
