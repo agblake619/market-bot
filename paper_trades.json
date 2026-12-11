@@ -2170,7 +2170,7 @@
   "entry": 0.665,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431444",
@@ -2181,7 +2181,7 @@
   "entry": 0.335,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431440",
@@ -2192,7 +2192,7 @@
   "entry": 0.745,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431440",
@@ -2203,7 +2203,7 @@
   "entry": 0.255,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431441",
@@ -2214,7 +2214,7 @@
   "entry": 0.635,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431441",
@@ -2225,7 +2225,7 @@
   "entry": 0.365,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431450",
@@ -2236,7 +2236,7 @@
   "entry": 0.525,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431450",
@@ -2247,7 +2247,7 @@
   "entry": 0.475,
   "stake": 10.0,
   "opened": 1796762513.3422756,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431432",
@@ -2258,7 +2258,7 @@
   "entry": 0.935,
   "stake": 10.0,
   "opened": 1796765616.3173766,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7431432",
@@ -2269,7 +2269,7 @@
   "entry": 0.065,
   "stake": 10.0,
   "opened": 1796765616.3173766,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7432195",
@@ -2280,7 +2280,7 @@
   "entry": 0.92,
   "stake": 10.0,
   "opened": 1796765616.3173766,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7432195",
@@ -2291,7 +2291,7 @@
   "entry": 0.08,
   "stake": 10.0,
   "opened": 1796765616.3173766,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7648298",
@@ -2903,6 +2903,28 @@
   "entry": 0.425,
   "stake": 10.0,
   "opened": 1797000944.2505803,
+  "status": "open"
+ },
+ {
+  "key": "pm:679018",
+  "title": "Will Marine Le Pen win the 2027 French presidential election?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.4295,
+  "stake": 10.0,
+  "opened": 1797025466.959433,
+  "status": "open"
+ },
+ {
+  "key": "pm:679018",
+  "title": "Will Marine Le Pen win the 2027 French presidential election?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.5705,
+  "stake": 10.0,
+  "opened": 1797025466.959433,
   "status": "open"
  }
 ]
