@@ -2876,5 +2876,27 @@
   "stake": 10.0,
   "opened": 1796984496.1517515,
   "status": "open"
+ },
+ {
+  "key": "pm:7676434",
+  "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1797000944.2505803,
+  "status": "open"
+ },
+ {
+  "key": "pm:7676434",
+  "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1797000944.2505803,
+  "status": "open"
  }
 ]
