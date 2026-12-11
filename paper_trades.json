@@ -2104,7 +2104,7 @@
   "entry": 0.77,
   "stake": 10.0,
   "opened": 1796721382.3300989,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXITFMATCH-26DEC08KARLOU-LOU",
@@ -2115,7 +2115,7 @@
   "entry": 0.23,
   "stake": 10.0,
   "opened": 1796721382.3300989,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7324450",
@@ -2853,6 +2853,28 @@
   "entry": 0.61,
   "stake": 10.0,
   "opened": 1796971503.2668555,
+  "status": "open"
+ },
+ {
+  "key": "pm:7675372",
+  "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1796984496.1517515,
+  "status": "open"
+ },
+ {
+  "key": "pm:7675372",
+  "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1796984496.1517515,
   "status": "open"
  }
 ]
