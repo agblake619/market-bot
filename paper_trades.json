@@ -2060,7 +2060,7 @@
   "entry": 0.625,
   "stake": 10.0,
   "opened": 1796697279.2174582,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415551",
@@ -2071,7 +2071,7 @@
   "entry": 0.375,
   "stake": 10.0,
   "opened": 1796697279.2174582,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLGAME-26DEC19SEAPHI-SEA",
@@ -2787,6 +2787,50 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1796953483.8816948,
+  "status": "open"
+ },
+ {
+  "key": "pm:7364484",
+  "title": "Vikings vs. Patriots",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.845,
+  "stake": 10.0,
+  "opened": 1796959264.050129,
+  "status": "open"
+ },
+ {
+  "key": "pm:7364484",
+  "title": "Vikings vs. Patriots",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.155,
+  "stake": 10.0,
+  "opened": 1796959264.050129,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415560",
+  "title": "Nuggets vs. Warriors",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.545,
+  "stake": 10.0,
+  "opened": 1796959264.050129,
+  "status": "open"
+ },
+ {
+  "key": "pm:7415560",
+  "title": "Nuggets vs. Warriors",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.455,
+  "stake": 10.0,
+  "opened": 1796959264.050129,
   "status": "open"
  }
 ]
