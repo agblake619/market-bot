@@ -3256,5 +3256,93 @@
   "stake": 10.0,
   "opened": 1797098000.0867643,
   "status": "open"
+ },
+ {
+  "key": "pm:7581177",
+  "title": "Will Manchester City FC win on 2026-12-12?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.525,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
+ },
+ {
+  "key": "pm:7581177",
+  "title": "Will Manchester City FC win on 2026-12-12?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.475,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGASPREAD-26DEC12MCFBAR-BAR4",
+  "title": "Barcelona wins by more than 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.78,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGASPREAD-26DEC12MCFBAR-BAR4",
+  "title": "Barcelona wins by more than 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.22,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGATEAMTOTAL-26DEC12MCFBAR-BAR4",
+  "title": "Will Barcelona score over 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.8,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGATEAMTOTAL-26DEC12MCFBAR-BAR4",
+  "title": "Will Barcelona score over 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.2,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGATOTAL-26DEC12MCFBAR-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.89,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGATOTAL-26DEC12MCFBAR-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.11,
+  "stake": 10.0,
+  "opened": 1797101438.3859873,
+  "status": "open"
  }
 ]
