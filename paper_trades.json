@@ -2970,5 +2970,49 @@
   "stake": 10.0,
   "opened": 1797037301.7711456,
   "status": "open"
+ },
+ {
+  "key": "pm:7698335",
+  "title": "Spurs vs. Celtics",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.875,
+  "stake": 10.0,
+  "opened": 1797044077.2785497,
+  "status": "open"
+ },
+ {
+  "key": "pm:7698335",
+  "title": "Spurs vs. Celtics",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.125,
+  "stake": 10.0,
+  "opened": 1797044077.2785497,
+  "status": "open"
+ },
+ {
+  "key": "pm:3399468",
+  "title": "Israel x Iran ceasefire continues through December 31?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797044077.2785497,
+  "status": "open"
+ },
+ {
+  "key": "pm:3399468",
+  "title": "Israel x Iran ceasefire continues through December 31?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797044077.2785497,
+  "status": "open"
  }
 ]
