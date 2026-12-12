@@ -3344,5 +3344,49 @@
   "stake": 10.0,
   "opened": 1797101438.3859873,
   "status": "open"
+ },
+ {
+  "key": "pm:7435456",
+  "title": "Navy vs. Army",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.78,
+  "stake": 10.0,
+  "opened": 1797114390.536979,
+  "status": "open"
+ },
+ {
+  "key": "pm:7435456",
+  "title": "Navy vs. Army",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.22,
+  "stake": 10.0,
+  "opened": 1797114390.536979,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412604",
+  "title": "Bucks vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1797114390.536979,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412604",
+  "title": "Bucks vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1797114390.536979,
+  "status": "open"
  }
 ]
