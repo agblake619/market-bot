@@ -3146,5 +3146,27 @@
   "stake": 10.0,
   "opened": 1797083548.6293557,
   "status": "open"
+ },
+ {
+  "key": "pm:7740048",
+  "title": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.685,
+  "stake": 10.0,
+  "opened": 1797090556.0165575,
+  "status": "open"
+ },
+ {
+  "key": "pm:7740048",
+  "title": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.315,
+  "stake": 10.0,
+  "opened": 1797090556.0165575,
+  "status": "open"
  }
 ]
