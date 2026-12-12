@@ -2324,7 +2324,7 @@
   "entry": 0.815,
   "stake": 10.0,
   "opened": 1796776642.736493,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7625142",
@@ -2335,7 +2335,7 @@
   "entry": 0.185,
   "stake": 10.0,
   "opened": 1796776642.736493,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7627136",
@@ -2925,6 +2925,50 @@
   "entry": 0.5705,
   "stake": 10.0,
   "opened": 1797025466.959433,
+  "status": "open"
+ },
+ {
+  "key": "pm:7647466",
+  "title": "Flames vs. Flyers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1797037301.7711456,
+  "status": "open"
+ },
+ {
+  "key": "pm:7647466",
+  "title": "Flames vs. Flyers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1797037301.7711456,
+  "status": "open"
+ },
+ {
+  "key": "pm:7647471",
+  "title": "Rangers vs. Red Wings",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797037301.7711456,
+  "status": "open"
+ },
+ {
+  "key": "pm:7647471",
+  "title": "Rangers vs. Red Wings",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797037301.7711456,
   "status": "open"
  }
 ]
