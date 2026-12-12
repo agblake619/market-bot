@@ -3190,5 +3190,71 @@
   "stake": 10.0,
   "opened": 1797094397.1533847,
   "status": "open"
+ },
+ {
+  "key": "pm:7735944",
+  "title": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1797098000.0867643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7735944",
+  "title": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1797098000.0867643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7581389",
+  "title": "Will FC Barcelona win on 2026-12-12?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.925,
+  "stake": 10.0,
+  "opened": 1797098000.0867643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7581389",
+  "title": "Will FC Barcelona win on 2026-12-12?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.075,
+  "stake": 10.0,
+  "opened": 1797098000.0867643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7581635",
+  "title": "Spread: FC Barcelona (-2.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.595,
+  "stake": 10.0,
+  "opened": 1797098000.0867643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7581635",
+  "title": "Spread: FC Barcelona (-2.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.405,
+  "stake": 10.0,
+  "opened": 1797098000.0867643,
+  "status": "open"
  }
 ]
