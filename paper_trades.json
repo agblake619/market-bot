@@ -3014,5 +3014,27 @@
   "stake": 10.0,
   "opened": 1797044077.2785497,
   "status": "open"
+ },
+ {
+  "key": "pm:7725400",
+  "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.795,
+  "stake": 10.0,
+  "opened": 1797070385.7389476,
+  "status": "open"
+ },
+ {
+  "key": "pm:7725400",
+  "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.205,
+  "stake": 10.0,
+  "opened": 1797070385.7389476,
+  "status": "open"
  }
 ]
