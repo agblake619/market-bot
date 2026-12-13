@@ -3812,5 +3812,49 @@
   "stake": 10.0,
   "opened": 1797200172.3554325,
   "status": "open"
+ },
+ {
+  "key": "pm:7442377",
+  "title": "Chargers vs. Raiders",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1797204402.0224214,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442377",
+  "title": "Chargers vs. Raiders",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1797204402.0224214,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442272",
+  "title": "Clippers vs. Spurs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.785,
+  "stake": 10.0,
+  "opened": 1797204402.0224214,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442272",
+  "title": "Clippers vs. Spurs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.215,
+  "stake": 10.0,
+  "opened": 1797204402.0224214,
+  "status": "open"
  }
 ]
