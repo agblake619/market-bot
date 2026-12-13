@@ -2760,7 +2760,7 @@
   "entry": 0.585,
   "stake": 10.0,
   "opened": 1796933998.468322,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7723410",
@@ -2771,7 +2771,7 @@
   "entry": 0.415,
   "stake": 10.0,
   "opened": 1796933998.468322,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7623095",
@@ -3701,6 +3701,50 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797192703.0328493,
+  "status": "open"
+ },
+ {
+  "key": "pm:7797650",
+  "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1797196109.6450183,
+  "status": "open"
+ },
+ {
+  "key": "pm:7797650",
+  "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1797196109.6450183,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC13HOUWAS-WASJCROSKEYMERRITT22-115",
+  "title": "Jacory Croskey-Merritt: 115+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.92,
+  "stake": 10.0,
+  "opened": 1797196109.6450183,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC13HOUWAS-WASJCROSKEYMERRITT22-115",
+  "title": "Jacory Croskey-Merritt: 115+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.08,
+  "stake": 10.0,
+  "opened": 1797196109.6450183,
   "status": "open"
  }
 ]
