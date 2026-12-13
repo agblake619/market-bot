@@ -2738,7 +2738,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1796929059.8795965,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7479296",
@@ -2749,7 +2749,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1796929059.8795965,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7723410",
@@ -3657,6 +3657,50 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797188015.5326412,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442364",
+  "title": "Broncos vs. Jets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1797192703.0328493,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442364",
+  "title": "Broncos vs. Jets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1797192703.0328493,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442348",
+  "title": "Buccaneers vs. Ravens",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1797192703.0328493,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442348",
+  "title": "Buccaneers vs. Ravens",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1797192703.0328493,
   "status": "open"
  }
 ]
