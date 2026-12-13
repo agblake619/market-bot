@@ -3476,5 +3476,27 @@
   "stake": 10.0,
   "opened": 1797128195.1528144,
   "status": "open"
+ },
+ {
+  "key": "pm:701503",
+  "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.9165,
+  "stake": 10.0,
+  "opened": 1797142121.112309,
+  "status": "open"
+ },
+ {
+  "key": "pm:701503",
+  "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.0835,
+  "stake": 10.0,
+  "opened": 1797142121.112309,
+  "status": "open"
  }
 ]
