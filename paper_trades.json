@@ -2672,7 +2672,7 @@
   "entry": 0.825,
   "stake": 10.0,
   "opened": 1796864829.7445154,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7694937",
@@ -2683,7 +2683,7 @@
   "entry": 0.175,
   "stake": 10.0,
   "opened": 1796864829.7445154,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7653230",
@@ -3409,6 +3409,72 @@
   "entry": 0.365,
   "stake": 10.0,
   "opened": 1797121786.223124,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412615",
+  "title": "Magic vs. 76ers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.775,
+  "stake": 10.0,
+  "opened": 1797128195.1528144,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412615",
+  "title": "Magic vs. 76ers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.225,
+  "stake": 10.0,
+  "opened": 1797128195.1528144,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412618",
+  "title": "Warriors vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1797128195.1528144,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412618",
+  "title": "Warriors vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1797128195.1528144,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412628",
+  "title": "Knicks vs. Heat",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1797128195.1528144,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412628",
+  "title": "Knicks vs. Heat",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1797128195.1528144,
   "status": "open"
  }
 ]
