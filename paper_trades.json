@@ -3636,5 +3636,27 @@
   "stake": 10.0,
   "opened": 1797184438.0076134,
   "status": "open"
+ },
+ {
+  "key": "pm:7442379",
+  "title": "Chiefs vs. Bengals",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1797188015.5326412,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442379",
+  "title": "Chiefs vs. Bengals",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1797188015.5326412,
+  "status": "open"
  }
 ]
