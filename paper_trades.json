@@ -3746,5 +3746,71 @@
   "stake": 10.0,
   "opened": 1797196109.6450183,
   "status": "open"
+ },
+ {
+  "key": "pm:7442264",
+  "title": "Pistons vs. Pacers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1797200172.3554325,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442264",
+  "title": "Pistons vs. Pacers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1797200172.3554325,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442256",
+  "title": "Raptors vs. Thunder",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.485,
+  "stake": 10.0,
+  "opened": 1797200172.3554325,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442256",
+  "title": "Raptors vs. Thunder",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.515,
+  "stake": 10.0,
+  "opened": 1797200172.3554325,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC13LARSF-SFDSAMUEL19-10",
+  "title": "Deebo Samuel Sr.: 10+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.62,
+  "stake": 10.0,
+  "opened": 1797200172.3554325,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC13LARSF-SFDSAMUEL19-10",
+  "title": "Deebo Samuel Sr.: 10+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.38,
+  "stake": 10.0,
+  "opened": 1797200172.3554325,
+  "status": "open"
  }
 ]
