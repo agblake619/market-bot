@@ -2716,7 +2716,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1796912610.4153318,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7654325",
@@ -2727,7 +2727,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1796912610.4153318,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7479296",
@@ -3090,7 +3090,10 @@
   "entry": 0.531,
   "stake": 10.0,
   "opened": 1797083548.6293557,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.717,
+  "closed": 1797173471.6848552,
+  "pnl": 3.5
  },
  {
   "key": "pm:7393476",
@@ -3101,7 +3104,10 @@
   "entry": 0.469,
   "stake": 10.0,
   "opened": 1797083548.6293557,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.283,
+  "closed": 1797173471.6848552,
+  "pnl": -3.97
  },
  {
   "key": "pm:7748804",
