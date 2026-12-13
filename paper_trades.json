@@ -2694,7 +2694,7 @@
   "entry": 0.875,
   "stake": 10.0,
   "opened": 1796899040.7678323,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7653230",
@@ -2705,7 +2705,7 @@
   "entry": 0.125,
   "stake": 10.0,
   "opened": 1796899040.7678323,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7654325",
@@ -3519,6 +3519,28 @@
   "entry": 0.535,
   "stake": 10.0,
   "opened": 1797148941.1474366,
+  "status": "open"
+ },
+ {
+  "key": "pm:7770281",
+  "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.715,
+  "stake": 10.0,
+  "opened": 1797159874.6144369,
+  "status": "open"
+ },
+ {
+  "key": "pm:7770281",
+  "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.285,
+  "stake": 10.0,
+  "opened": 1797159874.6144369,
   "status": "open"
  }
 ]
