@@ -3548,5 +3548,49 @@
   "stake": 10.0,
   "opened": 1797159874.6144369,
   "status": "open"
+ },
+ {
+  "key": "pm:7773928",
+  "title": "Copenhagen: Arthur Cazaux vs Johannus Monday",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1797177171.3749437,
+  "status": "open"
+ },
+ {
+  "key": "pm:7773928",
+  "title": "Copenhagen: Arthur Cazaux vs Johannus Monday",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1797177171.3749437,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGAGOAL-26DEC13DEPATH-DEPPAUBAM7-1",
+  "title": "Pierre-Emerick Aubameyang: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.81,
+  "stake": 10.0,
+  "opened": 1797177171.3749437,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXLALIGAGOAL-26DEC13DEPATH-DEPPAUBAM7-1",
+  "title": "Pierre-Emerick Aubameyang: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.19,
+  "stake": 10.0,
+  "opened": 1797177171.3749437,
+  "status": "open"
  }
 ]
