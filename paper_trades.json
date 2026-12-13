@@ -3388,5 +3388,27 @@
   "stake": 10.0,
   "opened": 1797114390.536979,
   "status": "open"
+ },
+ {
+  "key": "pm:7412605",
+  "title": "Hornets vs. Wizards",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.635,
+  "stake": 10.0,
+  "opened": 1797121786.223124,
+  "status": "open"
+ },
+ {
+  "key": "pm:7412605",
+  "title": "Hornets vs. Wizards",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.365,
+  "stake": 10.0,
+  "opened": 1797121786.223124,
+  "status": "open"
  }
 ]
