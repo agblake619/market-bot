@@ -3592,5 +3592,49 @@
   "stake": 10.0,
   "opened": 1797177171.3749437,
   "status": "open"
+ },
+ {
+  "key": "pm:7785038",
+  "title": "La Paz 2: Vitor Cunha vs Brandon Perez",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.675,
+  "stake": 10.0,
+  "opened": 1797184438.0076134,
+  "status": "open"
+ },
+ {
+  "key": "pm:7785038",
+  "title": "La Paz 2: Vitor Cunha vs Brandon Perez",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.325,
+  "stake": 10.0,
+  "opened": 1797184438.0076134,
+  "status": "open"
+ },
+ {
+  "key": "pm:7611098",
+  "title": "Will FC Bayern M\u00fcnchen win on 2026-12-13?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1797184438.0076134,
+  "status": "open"
+ },
+ {
+  "key": "pm:7611098",
+  "title": "Will FC Bayern M\u00fcnchen win on 2026-12-13?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1797184438.0076134,
+  "status": "open"
  }
 ]
