@@ -2892,7 +2892,7 @@
   "entry": 0.575,
   "stake": 10.0,
   "opened": 1797000944.2505803,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7676434",
@@ -2903,7 +2903,7 @@
   "entry": 0.425,
   "stake": 10.0,
   "opened": 1797000944.2505803,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:679018",
@@ -3977,6 +3977,28 @@
   "entry": 0.4555,
   "stake": 10.0,
   "opened": 1797221244.2356741,
+  "status": "open"
+ },
+ {
+  "key": "pm:7795686",
+  "title": "Counter-Strike: Metizport vs Fire Flux Esports (BO3) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.415,
+  "stake": 10.0,
+  "opened": 1797263945.6526723,
+  "status": "open"
+ },
+ {
+  "key": "pm:7795686",
+  "title": "Counter-Strike: Metizport vs Fire Flux Esports (BO3) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.585,
+  "stake": 10.0,
+  "opened": 1797263945.6526723,
   "status": "open"
  }
 ]
