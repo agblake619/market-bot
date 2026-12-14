@@ -4022,5 +4022,71 @@
   "stake": 10.0,
   "opened": 1797274558.3026855,
   "status": "open"
+ },
+ {
+  "key": "pm:7643687",
+  "title": "Will Tottenham Hotspur FC win on 2026-12-14?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.945,
+  "stake": 10.0,
+  "opened": 1797283148.4074178,
+  "status": "open"
+ },
+ {
+  "key": "pm:7643687",
+  "title": "Will Tottenham Hotspur FC win on 2026-12-14?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.055,
+  "stake": 10.0,
+  "opened": 1797283148.4074178,
+  "status": "open"
+ },
+ {
+  "key": "pm:7643262",
+  "title": "Will RC Celta de Vigo win on 2026-12-14?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797283148.4074178,
+  "status": "open"
+ },
+ {
+  "key": "pm:7643262",
+  "title": "Will RC Celta de Vigo win on 2026-12-14?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797283148.4074178,
+  "status": "open"
+ },
+ {
+  "key": "pm:7643853",
+  "title": "Hull City AFC vs. Tottenham Hotspur FC: Both Teams to Score",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1797283148.4074178,
+  "status": "open"
+ },
+ {
+  "key": "pm:7643853",
+  "title": "Hull City AFC vs. Tottenham Hotspur FC: Both Teams to Score",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1797283148.4074178,
+  "status": "open"
  }
 ]
