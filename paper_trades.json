@@ -2782,7 +2782,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1796953483.8816948,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7623095",
@@ -2793,7 +2793,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1796953483.8816948,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7364484",
@@ -3899,6 +3899,28 @@
   "entry": 0.2055,
   "stake": 10.0,
   "opened": 1797207757.0505016,
+  "status": "open"
+ },
+ {
+  "key": "pm:7694766",
+  "title": "Ducks vs. Maple Leafs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797214648.2589092,
+  "status": "open"
+ },
+ {
+  "key": "pm:7694766",
+  "title": "Ducks vs. Maple Leafs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797214648.2589092,
   "status": "open"
  }
 ]
