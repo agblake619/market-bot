@@ -2804,7 +2804,7 @@
   "entry": 0.845,
   "stake": 10.0,
   "opened": 1796959264.050129,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7364484",
@@ -2815,7 +2815,7 @@
   "entry": 0.155,
   "stake": 10.0,
   "opened": 1796959264.050129,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415560",
@@ -2826,7 +2826,7 @@
   "entry": 0.545,
   "stake": 10.0,
   "opened": 1796959264.050129,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7415560",
@@ -2837,7 +2837,7 @@
   "entry": 0.455,
   "stake": 10.0,
   "opened": 1796959264.050129,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:678414",
@@ -3002,7 +3002,10 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1797044077.2785497,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.89,
+  "closed": 1797221244.2356741,
+  "pnl": -0.17
  },
  {
   "key": "pm:3399468",
@@ -3013,7 +3016,10 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797044077.2785497,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.11,
+  "closed": 1797221244.2356741,
+  "pnl": 1.58
  },
  {
   "key": "pm:7725400",
@@ -3921,6 +3927,50 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797214648.2589092,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442392",
+  "title": "Bills vs. Packers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.795,
+  "stake": 10.0,
+  "opened": 1797221244.2356741,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442392",
+  "title": "Bills vs. Packers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.205,
+  "stake": 10.0,
+  "opened": 1797221244.2356741,
+  "status": "open"
+ },
+ {
+  "key": "pm:678416",
+  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.5445,
+  "stake": 10.0,
+  "opened": 1797221244.2356741,
+  "status": "open"
+ },
+ {
+  "key": "pm:678416",
+  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.4555,
+  "stake": 10.0,
+  "opened": 1797221244.2356741,
   "status": "open"
  }
 ]
