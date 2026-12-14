@@ -3856,5 +3856,49 @@
   "stake": 10.0,
   "opened": 1797204402.0224214,
   "status": "open"
+ },
+ {
+  "key": "pm:7442266",
+  "title": "Rockets vs. Bulls",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1797207757.0505016,
+  "status": "open"
+ },
+ {
+  "key": "pm:7442266",
+  "title": "Rockets vs. Bulls",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1797207757.0505016,
+  "status": "open"
+ },
+ {
+  "key": "pm:7393476",
+  "title": "Iran full airspace closure by December 15, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.7945,
+  "stake": 10.0,
+  "opened": 1797207757.0505016,
+  "status": "open"
+ },
+ {
+  "key": "pm:7393476",
+  "title": "Iran full airspace closure by December 15, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.2055,
+  "stake": 10.0,
+  "opened": 1797207757.0505016,
+  "status": "open"
  }
 ]
