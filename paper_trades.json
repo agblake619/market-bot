@@ -4000,5 +4000,27 @@
   "stake": 10.0,
   "opened": 1797263945.6526723,
   "status": "open"
+ },
+ {
+  "key": "pm:7639151",
+  "title": "Will Atalanta BC win on 2026-12-14?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.935,
+  "stake": 10.0,
+  "opened": 1797274558.3026855,
+  "status": "open"
+ },
+ {
+  "key": "pm:7639151",
+  "title": "Will Atalanta BC win on 2026-12-14?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.065,
+  "stake": 10.0,
+  "opened": 1797274558.3026855,
+  "status": "open"
  }
 ]
