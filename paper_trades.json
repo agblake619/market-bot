@@ -4326,5 +4326,49 @@
   "stake": 10.0,
   "opened": 1797351907.3471186,
   "status": "open"
+ },
+ {
+  "key": "pm:7668627",
+  "title": "Kennesaw State vs. Tulsa",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1797379180.6981769,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668627",
+  "title": "Kennesaw State vs. Tulsa",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1797379180.6981769,
+  "status": "open"
+ },
+ {
+  "key": "pm:7495618",
+  "title": "Spurs vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.365,
+  "stake": 10.0,
+  "opened": 1797379180.6981769,
+  "status": "open"
+ },
+ {
+  "key": "pm:7495618",
+  "title": "Spurs vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.635,
+  "stake": 10.0,
+  "opened": 1797379180.6981769,
+  "status": "open"
  }
 ]
