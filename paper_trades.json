@@ -3224,7 +3224,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1797098000.0867643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7735944",
@@ -3235,7 +3235,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1797098000.0867643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7581389",
@@ -3246,7 +3246,7 @@
   "entry": 0.925,
   "stake": 10.0,
   "opened": 1797098000.0867643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7581389",
@@ -3257,7 +3257,7 @@
   "entry": 0.075,
   "stake": 10.0,
   "opened": 1797098000.0867643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7581635",
@@ -3268,7 +3268,7 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1797098000.0867643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7581635",
@@ -3279,7 +3279,7 @@
   "entry": 0.405,
   "stake": 10.0,
   "opened": 1797098000.0867643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7581177",
@@ -3290,7 +3290,7 @@
   "entry": 0.525,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7581177",
@@ -3301,7 +3301,7 @@
   "entry": 0.475,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGASPREAD-26DEC12MCFBAR-BAR4",
@@ -3312,7 +3312,7 @@
   "entry": 0.78,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGASPREAD-26DEC12MCFBAR-BAR4",
@@ -3323,7 +3323,7 @@
   "entry": 0.22,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGATEAMTOTAL-26DEC12MCFBAR-BAR4",
@@ -3334,7 +3334,7 @@
   "entry": 0.8,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGATEAMTOTAL-26DEC12MCFBAR-BAR4",
@@ -3345,7 +3345,7 @@
   "entry": 0.2,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGATOTAL-26DEC12MCFBAR-7",
@@ -3356,7 +3356,7 @@
   "entry": 0.89,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXLALIGATOTAL-26DEC12MCFBAR-7",
@@ -3367,7 +3367,7 @@
   "entry": 0.11,
   "stake": 10.0,
   "opened": 1797101438.3859873,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7435456",
