@@ -4232,5 +4232,27 @@
   "stake": 10.0,
   "opened": 1797314937.0455613,
   "status": "open"
+ },
+ {
+  "key": "pm:678416",
+  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.835,
+  "stake": 10.0,
+  "opened": 1797321594.9610226,
+  "status": "open"
+ },
+ {
+  "key": "pm:678416",
+  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.165,
+  "stake": 10.0,
+  "opened": 1797321594.9610226,
+  "status": "open"
  }
 ]
