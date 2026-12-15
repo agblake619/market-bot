@@ -2936,7 +2936,7 @@
   "entry": 0.895,
   "stake": 10.0,
   "opened": 1797037301.7711456,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7647466",
@@ -2947,7 +2947,7 @@
   "entry": 0.105,
   "stake": 10.0,
   "opened": 1797037301.7711456,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7647471",
@@ -2958,7 +2958,7 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1797037301.7711456,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7647471",
@@ -2969,7 +2969,7 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797037301.7711456,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7698335",
@@ -4087,6 +4087,28 @@
   "entry": 0.385,
   "stake": 10.0,
   "opened": 1797283148.4074178,
+  "status": "open"
+ },
+ {
+  "key": "pm:7469667",
+  "title": "Nets vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.835,
+  "stake": 10.0,
+  "opened": 1797296639.56018,
+  "status": "open"
+ },
+ {
+  "key": "pm:7469667",
+  "title": "Nets vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.165,
+  "stake": 10.0,
+  "opened": 1797296639.56018,
   "status": "open"
  }
 ]
