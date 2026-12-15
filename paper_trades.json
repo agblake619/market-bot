@@ -3504,7 +3504,10 @@
   "entry": 0.9165,
   "stake": 10.0,
   "opened": 1797142121.112309,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.805,
+  "closed": 1797314937.0455613,
+  "pnl": -1.22
  },
  {
   "key": "pm:701503",
@@ -3515,7 +3518,10 @@
   "entry": 0.0835,
   "stake": 10.0,
   "opened": 1797142121.112309,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.195,
+  "closed": 1797314937.0455613,
+  "pnl": 13.35
  },
  {
   "key": "pm:7770268",
@@ -4203,6 +4209,28 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:701503",
+  "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.195,
+  "stake": 10.0,
+  "opened": 1797314937.0455613,
+  "status": "open"
+ },
+ {
+  "key": "pm:701503",
+  "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.805,
+  "stake": 10.0,
+  "opened": 1797314937.0455613,
   "status": "open"
  }
 ]
