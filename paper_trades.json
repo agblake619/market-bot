@@ -4110,5 +4110,93 @@
   "stake": 10.0,
   "opened": 1797296639.56018,
   "status": "open"
+ },
+ {
+  "key": "pm:7469766",
+  "title": "Steelers vs. Jaguars",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:7469766",
+  "title": "Steelers vs. Jaguars",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:7469690",
+  "title": "Warriors vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.655,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:7469690",
+  "title": "Warriors vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.345,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:7469684",
+  "title": "Bucks vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.9475,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:7469684",
+  "title": "Bucks vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.0525,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:7713920",
+  "title": "Panthers vs. Flyers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
+ },
+ {
+  "key": "pm:7713920",
+  "title": "Panthers vs. Flyers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1797303075.1571054,
+  "status": "open"
  }
 ]
