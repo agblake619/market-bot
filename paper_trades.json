@@ -3130,7 +3130,7 @@
   "entry": 0.555,
   "stake": 10.0,
   "opened": 1797083548.6293557,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7748804",
@@ -3141,7 +3141,7 @@
   "entry": 0.445,
   "stake": 10.0,
   "opened": 1797083548.6293557,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:6684984",
@@ -3152,7 +3152,7 @@
   "entry": 0.615,
   "stake": 10.0,
   "opened": 1797083548.6293557,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:6684984",
@@ -3163,7 +3163,7 @@
   "entry": 0.385,
   "stake": 10.0,
   "opened": 1797083548.6293557,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7740048",
