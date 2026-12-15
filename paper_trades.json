@@ -3052,7 +3052,10 @@
   "entry": 0.734,
   "stake": 10.0,
   "opened": 1797074303.5780811,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.5525,
+  "closed": 1797328566.227251,
+  "pnl": -2.47
  },
  {
   "key": "pm:1339768",
@@ -3063,7 +3066,10 @@
   "entry": 0.266,
   "stake": 10.0,
   "opened": 1797074303.5780811,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.4475,
+  "closed": 1797328566.227251,
+  "pnl": 6.82
  },
  {
   "key": "kx:KXRAIN-26DEC13-SGF",
@@ -4253,6 +4259,50 @@
   "entry": 0.165,
   "stake": 10.0,
   "opened": 1797321594.9610226,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.4475,
+  "stake": 10.0,
+  "opened": 1797328566.227251,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.5525,
+  "stake": 10.0,
+  "opened": 1797328566.227251,
+  "status": "open"
+ },
+ {
+  "key": "pm:7612069",
+  "title": "Will Bitcoin dip to $42,500 in December?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.2875,
+  "stake": 10.0,
+  "opened": 1797328566.227251,
+  "status": "open"
+ },
+ {
+  "key": "pm:7612069",
+  "title": "Will Bitcoin dip to $42,500 in December?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.7125,
+  "stake": 10.0,
+  "opened": 1797328566.227251,
   "status": "open"
  }
 ]
