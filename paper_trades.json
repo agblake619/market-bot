@@ -3174,7 +3174,7 @@
   "entry": 0.685,
   "stake": 10.0,
   "opened": 1797090556.0165575,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7740048",
@@ -3185,7 +3185,7 @@
   "entry": 0.315,
   "stake": 10.0,
   "opened": 1797090556.0165575,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:3215012",
@@ -4303,6 +4303,28 @@
   "entry": 0.7125,
   "stake": 10.0,
   "opened": 1797328566.227251,
+  "status": "open"
+ },
+ {
+  "key": "pm:7819247",
+  "title": "Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.245,
+  "stake": 10.0,
+  "opened": 1797351907.3471186,
+  "status": "open"
+ },
+ {
+  "key": "pm:7819247",
+  "title": "Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.755,
+  "stake": 10.0,
+  "opened": 1797351907.3471186,
   "status": "open"
  }
 ]
