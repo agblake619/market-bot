@@ -3444,7 +3444,7 @@
   "entry": 0.775,
   "stake": 10.0,
   "opened": 1797128195.1528144,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7412615",
@@ -3455,7 +3455,7 @@
   "entry": 0.225,
   "stake": 10.0,
   "opened": 1797128195.1528144,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7412618",
@@ -3466,7 +3466,7 @@
   "entry": 0.645,
   "stake": 10.0,
   "opened": 1797128195.1528144,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7412618",
@@ -3477,7 +3477,7 @@
   "entry": 0.355,
   "stake": 10.0,
   "opened": 1797128195.1528144,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7412628",
@@ -3488,7 +3488,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1797128195.1528144,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7412628",
@@ -3499,7 +3499,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1797128195.1528144,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:701503",
@@ -4391,6 +4391,28 @@
   "entry": 0.135,
   "stake": 10.0,
   "opened": 1797386585.142023,
+  "status": "open"
+ },
+ {
+  "key": "pm:7737066",
+  "title": "Flames vs. Sabres",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.4795,
+  "stake": 10.0,
+  "opened": 1797389343.6133661,
+  "status": "open"
+ },
+ {
+  "key": "pm:7737066",
+  "title": "Flames vs. Sabres",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.5205,
+  "stake": 10.0,
+  "opened": 1797389343.6133661,
   "status": "open"
  }
 ]
