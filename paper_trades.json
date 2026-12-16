@@ -4458,5 +4458,49 @@
   "stake": 10.0,
   "opened": 1797394335.5792212,
   "status": "open"
+ },
+ {
+  "key": "pm:7495620",
+  "title": "Nuggets vs. Trail Blazers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1797396741.23062,
+  "status": "open"
+ },
+ {
+  "key": "pm:7495620",
+  "title": "Nuggets vs. Trail Blazers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1797396741.23062,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668702",
+  "title": "North Texas vs. Buffalo",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.332,
+  "stake": 10.0,
+  "opened": 1797396741.23062,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668702",
+  "title": "North Texas vs. Buffalo",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.668,
+  "stake": 10.0,
+  "opened": 1797396741.23062,
+  "status": "open"
  }
 ]
