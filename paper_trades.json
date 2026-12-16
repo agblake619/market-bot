@@ -4248,7 +4248,10 @@
   "entry": 0.835,
   "stake": 10.0,
   "opened": 1797321594.9610226,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.948,
+  "closed": 1797413663.9712894,
+  "pnl": 1.35
  },
  {
   "key": "pm:678416",
@@ -4259,7 +4262,10 @@
   "entry": 0.165,
   "stake": 10.0,
   "opened": 1797321594.9610226,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.052,
+  "closed": 1797413663.9712894,
+  "pnl": -6.85
  },
  {
   "key": "pm:1339768",
