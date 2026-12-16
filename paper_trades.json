@@ -3692,7 +3692,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1797192703.0328493,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7442364",
@@ -3703,7 +3703,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1797192703.0328493,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7442348",
@@ -3714,7 +3714,7 @@
   "entry": 0.605,
   "stake": 10.0,
   "opened": 1797192703.0328493,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7442348",
@@ -3725,7 +3725,7 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797192703.0328493,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7797650",
@@ -4667,6 +4667,28 @@
   "entry": 0.5465,
   "stake": 10.0,
   "opened": 1797448858.5678463,
+  "status": "open"
+ },
+ {
+  "key": "pm:7780416",
+  "title": "Will SSC Napoli win on 2026-12-16?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.595,
+  "stake": 10.0,
+  "opened": 1797452919.706406,
+  "status": "open"
+ },
+ {
+  "key": "pm:7780416",
+  "title": "Will SSC Napoli win on 2026-12-16?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.405,
+  "stake": 10.0,
+  "opened": 1797452919.706406,
   "status": "open"
  }
 ]
