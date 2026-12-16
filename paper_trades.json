@@ -4712,5 +4712,27 @@
   "stake": 10.0,
   "opened": 1797455356.8017972,
   "status": "open"
+ },
+ {
+  "key": "pm:7526256",
+  "title": "Spurs vs. Raptors",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.525,
+  "stake": 10.0,
+  "opened": 1797463381.1379993,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526256",
+  "title": "Spurs vs. Raptors",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.475,
+  "stake": 10.0,
+  "opened": 1797463381.1379993,
+  "status": "open"
  }
 ]
