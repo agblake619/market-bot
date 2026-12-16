@@ -4624,5 +4624,27 @@
   "stake": 10.0,
   "opened": 1797434635.2170775,
   "status": "open"
+ },
+ {
+  "key": "pm:7853797",
+  "title": "Counter-Strike: Monte vs Infinite (BO3) - DraculaN Group H",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.665,
+  "stake": 10.0,
+  "opened": 1797439635.3844316,
+  "status": "open"
+ },
+ {
+  "key": "pm:7853797",
+  "title": "Counter-Strike: Monte vs Infinite (BO3) - DraculaN Group H",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.335,
+  "stake": 10.0,
+  "opened": 1797439635.3844316,
+  "status": "open"
  }
 ]
