@@ -4602,5 +4602,27 @@
   "stake": 10.0,
   "opened": 1797419906.6135092,
   "status": "open"
+ },
+ {
+  "key": "pm:7778781",
+  "title": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1797434635.2170775,
+  "status": "open"
+ },
+ {
+  "key": "pm:7778781",
+  "title": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1797434635.2170775,
+  "status": "open"
  }
 ]
