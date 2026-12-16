@@ -4414,5 +4414,27 @@
   "stake": 10.0,
   "opened": 1797389343.6133661,
   "status": "open"
+ },
+ {
+  "key": "pm:678414",
+  "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.9495,
+  "stake": 10.0,
+  "opened": 1797391756.913948,
+  "status": "open"
+ },
+ {
+  "key": "pm:678414",
+  "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.0505,
+  "stake": 10.0,
+  "opened": 1797391756.913948,
+  "status": "open"
  }
 ]
