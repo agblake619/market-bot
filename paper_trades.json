@@ -4524,5 +4524,27 @@
   "stake": 10.0,
   "opened": 1797401289.5868192,
   "status": "open"
+ },
+ {
+  "key": "pm:2431414",
+  "title": "Will OpenAI have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.396,
+  "stake": 10.0,
+  "opened": 1797404386.4464328,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431414",
+  "title": "Will OpenAI have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.604,
+  "stake": 10.0,
+  "opened": 1797404386.4464328,
+  "status": "open"
  }
 ]
