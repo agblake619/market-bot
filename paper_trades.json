@@ -4276,7 +4276,10 @@
   "entry": 0.4475,
   "stake": 10.0,
   "opened": 1797328566.227251,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.5395,
+  "closed": 1797416935.5020921,
+  "pnl": 2.06
  },
  {
   "key": "pm:1339768",
@@ -4287,7 +4290,10 @@
   "entry": 0.5525,
   "stake": 10.0,
   "opened": 1797328566.227251,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.4605,
+  "closed": 1797416935.5020921,
+  "pnl": -1.67
  },
  {
   "key": "pm:7612069",
@@ -4551,6 +4557,28 @@
   "entry": 0.604,
   "stake": 10.0,
   "opened": 1797404386.4464328,
+  "status": "open"
+ },
+ {
+  "key": "pm:7839983",
+  "title": "W15 Monastir: Abigayel Vosloo vs Katarina Kujovic",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.445,
+  "stake": 10.0,
+  "opened": 1797416935.5020921,
+  "status": "open"
+ },
+ {
+  "key": "pm:7839983",
+  "title": "W15 Monastir: Abigayel Vosloo vs Katarina Kujovic",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.555,
+  "stake": 10.0,
+  "opened": 1797416935.5020921,
   "status": "open"
  }
 ]
