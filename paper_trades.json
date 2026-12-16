@@ -3736,7 +3736,7 @@
   "entry": 0.425,
   "stake": 10.0,
   "opened": 1797196109.6450183,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7797650",
@@ -3747,7 +3747,7 @@
   "entry": 0.575,
   "stake": 10.0,
   "opened": 1797196109.6450183,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRSHYDS-26DEC13HOUWAS-WASJCROSKEYMERRITT22-115",
@@ -3758,7 +3758,7 @@
   "entry": 0.92,
   "stake": 10.0,
   "opened": 1797196109.6450183,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRSHYDS-26DEC13HOUWAS-WASJCROSKEYMERRITT22-115",
@@ -3769,7 +3769,7 @@
   "entry": 0.08,
   "stake": 10.0,
   "opened": 1797196109.6450183,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7442264",
@@ -4689,6 +4689,28 @@
   "entry": 0.405,
   "stake": 10.0,
   "opened": 1797452919.706406,
+  "status": "open"
+ },
+ {
+  "key": "pm:7711006",
+  "title": "Will Liverpool FC win on 2026-12-16?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797455356.8017972,
+  "status": "open"
+ },
+ {
+  "key": "pm:7711006",
+  "title": "Will Liverpool FC win on 2026-12-16?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797455356.8017972,
   "status": "open"
  }
 ]
