@@ -3560,7 +3560,7 @@
   "entry": 0.715,
   "stake": 10.0,
   "opened": 1797159874.6144369,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7770281",
@@ -3571,7 +3571,7 @@
   "entry": 0.285,
   "stake": 10.0,
   "opened": 1797159874.6144369,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7773928",
@@ -4579,6 +4579,28 @@
   "entry": 0.555,
   "stake": 10.0,
   "opened": 1797416935.5020921,
+  "status": "open"
+ },
+ {
+  "key": "pm:7803067",
+  "title": "Limoges: Tina Smith vs Vendula Valdmannova",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1797419906.6135092,
+  "status": "open"
+ },
+ {
+  "key": "pm:7803067",
+  "title": "Limoges: Tina Smith vs Vendula Valdmannova",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1797419906.6135092,
   "status": "open"
  }
 ]
