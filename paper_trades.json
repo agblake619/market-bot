@@ -4502,5 +4502,27 @@
   "stake": 10.0,
   "opened": 1797396741.23062,
   "status": "open"
+ },
+ {
+  "key": "pm:7831726",
+  "title": "Nonthaburi 4: Thijs Boogaard vs Luca Castelnuovo",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.685,
+  "stake": 10.0,
+  "opened": 1797401289.5868192,
+  "status": "open"
+ },
+ {
+  "key": "pm:7831726",
+  "title": "Nonthaburi 4: Thijs Boogaard vs Luca Castelnuovo",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.315,
+  "stake": 10.0,
+  "opened": 1797401289.5868192,
+  "status": "open"
  }
 ]
