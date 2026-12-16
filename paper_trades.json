@@ -4370,5 +4370,27 @@
   "stake": 10.0,
   "opened": 1797379180.6981769,
   "status": "open"
+ },
+ {
+  "key": "pm:7737061",
+  "title": "Kings vs. Red Wings",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1797386585.142023,
+  "status": "open"
+ },
+ {
+  "key": "pm:7737061",
+  "title": "Kings vs. Red Wings",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1797386585.142023,
+  "status": "open"
  }
 ]
