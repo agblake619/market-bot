@@ -3890,7 +3890,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1797207757.0505016,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7442266",
@@ -3901,7 +3901,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1797207757.0505016,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7393476",
@@ -3912,7 +3912,7 @@
   "entry": 0.7945,
   "stake": 10.0,
   "opened": 1797207757.0505016,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7393476",
@@ -3923,7 +3923,7 @@
   "entry": 0.2055,
   "stake": 10.0,
   "opened": 1797207757.0505016,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7694766",
@@ -4733,6 +4733,72 @@
   "entry": 0.475,
   "stake": 10.0,
   "opened": 1797463381.1379993,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526226",
+  "title": "Clippers vs. Hornets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1797467545.6761296,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526226",
+  "title": "Clippers vs. Hornets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1797467545.6761296,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526236",
+  "title": "Warriors vs. Pacers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.775,
+  "stake": 10.0,
+  "opened": 1797467545.6761296,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526236",
+  "title": "Warriors vs. Pacers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.225,
+  "stake": 10.0,
+  "opened": 1797467545.6761296,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526243",
+  "title": "Cavaliers vs. Magic",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1797467545.6761296,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526243",
+  "title": "Cavaliers vs. Magic",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1797467545.6761296,
   "status": "open"
  }
 ]
