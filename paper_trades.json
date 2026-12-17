@@ -5142,5 +5142,27 @@
   "stake": 10.0,
   "opened": 1797497789.1286876,
   "status": "open"
+ },
+ {
+  "key": "pm:7859583",
+  "title": "Guanzate: Juan Martin vs Alec Deckers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.845,
+  "stake": 10.0,
+  "opened": 1797509945.3847032,
+  "status": "open"
+ },
+ {
+  "key": "pm:7859583",
+  "title": "Guanzate: Juan Martin vs Alec Deckers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.155,
+  "stake": 10.0,
+  "opened": 1797509945.3847032,
+  "status": "open"
  }
 ]
