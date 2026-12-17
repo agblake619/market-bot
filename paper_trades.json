@@ -4304,7 +4304,10 @@
   "entry": 0.2875,
   "stake": 10.0,
   "opened": 1797328566.227251,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.3325,
+  "closed": 1797479142.6518173,
+  "pnl": 1.57
  },
  {
   "key": "pm:7612069",
@@ -4315,7 +4318,10 @@
   "entry": 0.7125,
   "stake": 10.0,
   "opened": 1797328566.227251,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.6675,
+  "closed": 1797479142.6518173,
+  "pnl": -0.63
  },
  {
   "key": "pm:7819247",
@@ -4975,6 +4981,28 @@
   "entry": 0.39,
   "stake": 10.0,
   "opened": 1797476872.3833172,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526270",
+  "title": "Knicks vs. Pelicans",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1797479142.6518173,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526270",
+  "title": "Knicks vs. Pelicans",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1797479142.6518173,
   "status": "open"
  }
 ]
