@@ -3956,7 +3956,7 @@
   "entry": 0.795,
   "stake": 10.0,
   "opened": 1797221244.2356741,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7442392",
@@ -3967,7 +3967,7 @@
   "entry": 0.205,
   "stake": 10.0,
   "opened": 1797221244.2356741,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:678416",
@@ -5003,6 +5003,28 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1797479142.6518173,
+  "status": "open"
+ },
+ {
+  "key": "pm:1105744",
+  "title": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.173,
+  "stake": 10.0,
+  "opened": 1797481925.5286863,
+  "status": "open"
+ },
+ {
+  "key": "pm:1105744",
+  "title": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.827,
+  "stake": 10.0,
+  "opened": 1797481925.5286863,
   "status": "open"
  }
 ]
