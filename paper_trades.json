@@ -5186,5 +5186,49 @@
   "stake": 10.0,
   "opened": 1797514054.5769253,
   "status": "open"
+ },
+ {
+  "key": "pm:7867551",
+  "title": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1797517053.2441194,
+  "status": "open"
+ },
+ {
+  "key": "pm:7867551",
+  "title": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1797517053.2441194,
+  "status": "open"
+ },
+ {
+  "key": "pm:7868798",
+  "title": "Counter-Strike: Envy vs Eternal Fire (BO3) - DraculaN Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.565,
+  "stake": 10.0,
+  "opened": 1797517053.2441194,
+  "status": "open"
+ },
+ {
+  "key": "pm:7868798",
+  "title": "Counter-Strike: Envy vs Eternal Fire (BO3) - DraculaN Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.435,
+  "stake": 10.0,
+  "opened": 1797517053.2441194,
+  "status": "open"
  }
 ]
