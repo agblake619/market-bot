@@ -5230,5 +5230,49 @@
   "stake": 10.0,
   "opened": 1797517053.2441194,
   "status": "open"
+ },
+ {
+  "key": "pm:3215013",
+  "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.835,
+  "stake": 10.0,
+  "opened": 1797520109.130392,
+  "status": "open"
+ },
+ {
+  "key": "pm:3215013",
+  "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.165,
+  "stake": 10.0,
+  "opened": 1797520109.130392,
+  "status": "open"
+ },
+ {
+  "key": "pm:7860240",
+  "title": "Guanzate: Stefano Travaglia vs Oliver Bonding",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.922,
+  "stake": 10.0,
+  "opened": 1797520109.130392,
+  "status": "open"
+ },
+ {
+  "key": "pm:7860240",
+  "title": "Guanzate: Stefano Travaglia vs Oliver Bonding",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.078,
+  "stake": 10.0,
+  "opened": 1797520109.130392,
+  "status": "open"
  }
 ]
