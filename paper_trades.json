@@ -5340,5 +5340,27 @@
   "stake": 10.0,
   "opened": 1797536171.946741,
   "status": "open"
+ },
+ {
+  "key": "pm:7663755",
+  "title": "Will AFC Ajax win on 2026-12-17?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1797540505.2714765,
+  "status": "open"
+ },
+ {
+  "key": "pm:7663755",
+  "title": "Will AFC Ajax win on 2026-12-17?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1797540505.2714765,
+  "status": "open"
  }
 ]
