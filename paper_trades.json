@@ -3934,7 +3934,7 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1797214648.2589092,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7694766",
@@ -3945,7 +3945,7 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797214648.2589092,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7442392",
@@ -4843,6 +4843,94 @@
   "entry": 0.275,
   "stake": 10.0,
   "opened": 1797471498.7573643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526278",
+  "title": "Kings vs. Thunder",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526278",
+  "title": "Kings vs. Thunder",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668757",
+  "title": "South Alabama vs. Fresno State",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668757",
+  "title": "South Alabama vs. Fresno State",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526222",
+  "title": "Wizards vs. Celtics",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526222",
+  "title": "Wizards vs. Celtics",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
+  "status": "open"
+ },
+ {
+  "key": "pm:7852916",
+  "title": "Spread: Mavericks (-5.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
+  "status": "open"
+ },
+ {
+  "key": "pm:7852916",
+  "title": "Spread: Mavericks (-5.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1797474088.1731708,
   "status": "open"
  }
 ]
