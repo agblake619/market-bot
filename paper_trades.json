@@ -5054,5 +5054,27 @@
   "stake": 10.0,
   "opened": 1797484979.3821814,
   "status": "open"
+ },
+ {
+  "key": "pm:7491736",
+  "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.824,
+  "stake": 10.0,
+  "opened": 1797487415.5121114,
+  "status": "open"
+ },
+ {
+  "key": "pm:7491736",
+  "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.176,
+  "stake": 10.0,
+  "opened": 1797487415.5121114,
+  "status": "open"
  }
 ]
