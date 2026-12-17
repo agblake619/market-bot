@@ -4932,5 +4932,49 @@
   "stake": 10.0,
   "opened": 1797474088.1731708,
   "status": "open"
+ },
+ {
+  "key": "pm:7526284",
+  "title": "Lakers vs. Timberwolves",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.795,
+  "stake": 10.0,
+  "opened": 1797476872.3833172,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526284",
+  "title": "Lakers vs. Timberwolves",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.205,
+  "stake": 10.0,
+  "opened": 1797476872.3833172,
+  "status": "open"
+ },
+ {
+  "key": "pm:7852745",
+  "title": "Spread: Thunder (-15.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.61,
+  "stake": 10.0,
+  "opened": 1797476872.3833172,
+  "status": "open"
+ },
+ {
+  "key": "pm:7852745",
+  "title": "Spread: Thunder (-15.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.39,
+  "stake": 10.0,
+  "opened": 1797476872.3833172,
+  "status": "open"
  }
 ]
