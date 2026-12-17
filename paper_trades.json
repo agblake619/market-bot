@@ -5120,5 +5120,27 @@
   "stake": 10.0,
   "opened": 1797494607.1502397,
   "status": "open"
+ },
+ {
+  "key": "pm:7835635",
+  "title": "Nonthaburi 4: Pawit Sornlaksup vs Jie Cui",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.805,
+  "stake": 10.0,
+  "opened": 1797497789.1286876,
+  "status": "open"
+ },
+ {
+  "key": "pm:7835635",
+  "title": "Nonthaburi 4: Pawit Sornlaksup vs Jie Cui",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.195,
+  "stake": 10.0,
+  "opened": 1797497789.1286876,
+  "status": "open"
  }
 ]
