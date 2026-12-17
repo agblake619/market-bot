@@ -5076,5 +5076,49 @@
   "stake": 10.0,
   "opened": 1797487415.5121114,
   "status": "open"
+ },
+ {
+  "key": "pm:7835779",
+  "title": "Nonthaburi 4: Billy Harris vs Ognjen Milic",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1797494607.1502397,
+  "status": "open"
+ },
+ {
+  "key": "pm:7835779",
+  "title": "Nonthaburi 4: Billy Harris vs Ognjen Milic",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1797494607.1502397,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431412",
+  "title": "Will Google have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1797494607.1502397,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431412",
+  "title": "Will Google have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1797494607.1502397,
+  "status": "open"
  }
 ]
