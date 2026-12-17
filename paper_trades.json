@@ -4800,5 +4800,49 @@
   "stake": 10.0,
   "opened": 1797467545.6761296,
   "status": "open"
+ },
+ {
+  "key": "pm:7526269",
+  "title": "Heat vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1797471498.7573643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526269",
+  "title": "Heat vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1797471498.7573643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526234",
+  "title": "Suns vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.725,
+  "stake": 10.0,
+  "opened": 1797471498.7573643,
+  "status": "open"
+ },
+ {
+  "key": "pm:7526234",
+  "title": "Suns vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.275,
+  "stake": 10.0,
+  "opened": 1797471498.7573643,
+  "status": "open"
  }
 ]
