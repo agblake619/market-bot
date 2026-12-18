@@ -5472,5 +5472,27 @@
   "stake": 10.0,
   "opened": 1797557497.8940752,
   "status": "open"
+ },
+ {
+  "key": "pm:7784095",
+  "title": "Stars vs. Oilers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.915,
+  "stake": 10.0,
+  "opened": 1797560553.459889,
+  "status": "open"
+ },
+ {
+  "key": "pm:7784095",
+  "title": "Stars vs. Oilers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.085,
+  "stake": 10.0,
+  "opened": 1797560553.459889,
+  "status": "open"
  }
 ]
