@@ -5610,5 +5610,49 @@
   "stake": 10.0,
   "opened": 1797586438.5804784,
   "status": "open"
+ },
+ {
+  "key": "pm:7880333",
+  "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1797597061.987438,
+  "status": "open"
+ },
+ {
+  "key": "pm:7880333",
+  "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1797597061.987438,
+  "status": "open"
+ },
+ {
+  "key": "pm:7890695",
+  "title": "Counter-Strike: Luminosity vs HOTU (BO3) - DraculaN Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1797597061.987438,
+  "status": "open"
+ },
+ {
+  "key": "pm:7890695",
+  "title": "Counter-Strike: Luminosity vs HOTU (BO3) - DraculaN Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1797597061.987438,
+  "status": "open"
  }
 ]
