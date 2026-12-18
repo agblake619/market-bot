@@ -5704,5 +5704,49 @@
   "stake": 10.0,
   "opened": 1797610732.4913733,
   "status": "open"
+ },
+ {
+  "key": "pm:7893321",
+  "title": "W50 Punta Cana: Ksenia Efremova vs Marie Mettraux",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.325,
+  "stake": 10.0,
+  "opened": 1797616696.5881822,
+  "status": "open"
+ },
+ {
+  "key": "pm:7893321",
+  "title": "W50 Punta Cana: Ksenia Efremova vs Marie Mettraux",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.675,
+  "stake": 10.0,
+  "opened": 1797616696.5881822,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSUPERLIGTOTAL-26DEC18AMSGOZ-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.93,
+  "stake": 10.0,
+  "opened": 1797616696.5881822,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSUPERLIGTOTAL-26DEC18AMSGOZ-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.07,
+  "stake": 10.0,
+  "opened": 1797616696.5881822,
+  "status": "open"
  }
 ]
