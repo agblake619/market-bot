@@ -5814,5 +5814,71 @@
   "stake": 10.0,
   "opened": 1797621977.8206556,
   "status": "open"
+ },
+ {
+  "key": "pm:7668881",
+  "title": "Spread: Alabama (-13.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.525,
+  "stake": 10.0,
+  "opened": 1797624155.435399,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668881",
+  "title": "Spread: Alabama (-13.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.475,
+  "stake": 10.0,
+  "opened": 1797624155.435399,
+  "status": "open"
+ },
+ {
+  "key": "pm:7733224",
+  "title": "Will FC Bayern M\u00fcnchen win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.925,
+  "stake": 10.0,
+  "opened": 1797624155.435399,
+  "status": "open"
+ },
+ {
+  "key": "pm:7733224",
+  "title": "Will FC Bayern M\u00fcnchen win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.075,
+  "stake": 10.0,
+  "opened": 1797624155.435399,
+  "status": "open"
+ },
+ {
+  "key": "pm:7733678",
+  "title": "Spread: FC Bayern M\u00fcnchen (-1.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.77,
+  "stake": 10.0,
+  "opened": 1797624155.435399,
+  "status": "open"
+ },
+ {
+  "key": "pm:7733678",
+  "title": "Spread: FC Bayern M\u00fcnchen (-1.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.23,
+  "stake": 10.0,
+  "opened": 1797624155.435399,
+  "status": "open"
  }
 ]
