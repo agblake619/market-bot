@@ -5516,5 +5516,27 @@
   "stake": 10.0,
   "opened": 1797563455.0577512,
   "status": "open"
+ },
+ {
+  "key": "pm:7828772",
+  "title": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1797565898.9154112,
+  "status": "open"
+ },
+ {
+  "key": "pm:7828772",
+  "title": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1797565898.9154112,
+  "status": "open"
  }
 ]
