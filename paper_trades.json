@@ -4138,7 +4138,7 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7469766",
@@ -4149,7 +4149,7 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7469690",
@@ -4160,7 +4160,7 @@
   "entry": 0.655,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7469690",
@@ -4171,7 +4171,7 @@
   "entry": 0.345,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7469684",
@@ -4182,7 +4182,7 @@
   "entry": 0.9475,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7469684",
@@ -4193,7 +4193,7 @@
   "entry": 0.0525,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7713920",
@@ -4204,7 +4204,7 @@
   "entry": 0.605,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7713920",
@@ -4215,7 +4215,7 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797303075.1571054,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:701503",
@@ -5493,6 +5493,28 @@
   "entry": 0.085,
   "stake": 10.0,
   "opened": 1797560553.459889,
+  "status": "open"
+ },
+ {
+  "key": "pm:7552954",
+  "title": "Hawks vs. Nuggets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.835,
+  "stake": 10.0,
+  "opened": 1797563455.0577512,
+  "status": "open"
+ },
+ {
+  "key": "pm:7552954",
+  "title": "Hawks vs. Nuggets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.165,
+  "stake": 10.0,
+  "opened": 1797563455.0577512,
   "status": "open"
  }
 ]
