@@ -5384,5 +5384,49 @@
   "stake": 10.0,
   "opened": 1797542798.7266312,
   "status": "open"
+ },
+ {
+  "key": "pm:7552942",
+  "title": "Trail Blazers vs. Pacers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.675,
+  "stake": 10.0,
+  "opened": 1797553714.686775,
+  "status": "open"
+ },
+ {
+  "key": "pm:7552942",
+  "title": "Trail Blazers vs. Pacers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.325,
+  "stake": 10.0,
+  "opened": 1797553714.686775,
+  "status": "open"
+ },
+ {
+  "key": "pm:7552951",
+  "title": "Mavericks vs. 76ers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.795,
+  "stake": 10.0,
+  "opened": 1797553714.686775,
+  "status": "open"
+ },
+ {
+  "key": "pm:7552951",
+  "title": "Mavericks vs. 76ers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.205,
+  "stake": 10.0,
+  "opened": 1797553714.686775,
+  "status": "open"
  }
 ]
