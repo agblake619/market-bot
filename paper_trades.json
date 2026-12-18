@@ -5770,5 +5770,49 @@
   "stake": 10.0,
   "opened": 1797618918.5173588,
   "status": "open"
+ },
+ {
+  "key": "pm:7888011",
+  "title": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.755,
+  "stake": 10.0,
+  "opened": 1797621977.8206556,
+  "status": "open"
+ },
+ {
+  "key": "pm:7888011",
+  "title": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.245,
+  "stake": 10.0,
+  "opened": 1797621977.8206556,
+  "status": "open"
+ },
+ {
+  "key": "pm:7805474",
+  "title": "Blackhawks vs. Senators",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.455,
+  "stake": 10.0,
+  "opened": 1797621977.8206556,
+  "status": "open"
+ },
+ {
+  "key": "pm:7805474",
+  "title": "Blackhawks vs. Senators",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.545,
+  "stake": 10.0,
+  "opened": 1797621977.8206556,
+  "status": "open"
  }
 ]
