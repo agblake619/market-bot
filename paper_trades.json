@@ -5660,5 +5660,49 @@
   "stake": 10.0,
   "opened": 1797597061.987438,
   "status": "open"
+ },
+ {
+  "key": "pm:7887844",
+  "title": "Counter-Strike: Lazer Cats vs BIG Academy (BO3) - Roman Imperium Cup Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.39,
+  "stake": 10.0,
+  "opened": 1797610732.4913733,
+  "status": "open"
+ },
+ {
+  "key": "pm:7887844",
+  "title": "Counter-Strike: Lazer Cats vs BIG Academy (BO3) - Roman Imperium Cup Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.61,
+  "stake": 10.0,
+  "opened": 1797610732.4913733,
+  "status": "open"
+ },
+ {
+  "key": "pm:7820351",
+  "title": "Will Al Taawoun Saudi Club win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.86,
+  "stake": 10.0,
+  "opened": 1797610732.4913733,
+  "status": "open"
+ },
+ {
+  "key": "pm:7820351",
+  "title": "Will Al Taawoun Saudi Club win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.14,
+  "stake": 10.0,
+  "opened": 1797610732.4913733,
+  "status": "open"
  }
 ]
