@@ -5538,5 +5538,27 @@
   "stake": 10.0,
   "opened": 1797565898.9154112,
   "status": "open"
+ },
+ {
+  "key": "pm:7784100",
+  "title": "Hurricanes vs. Utah",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.815,
+  "stake": 10.0,
+  "opened": 1797568458.951249,
+  "status": "open"
+ },
+ {
+  "key": "pm:7784100",
+  "title": "Hurricanes vs. Utah",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.185,
+  "stake": 10.0,
+  "opened": 1797568458.951249,
+  "status": "open"
  }
 ]
