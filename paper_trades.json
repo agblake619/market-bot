@@ -5902,5 +5902,27 @@
   "stake": 10.0,
   "opened": 1797626580.1822784,
   "status": "open"
+ },
+ {
+  "key": "kx:KXCOUPEDEFRANCESPREAD-26DEC18CFARST-CFA4",
+  "title": "Reg Time: Clermont Foot wins by more than 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.17,
+  "stake": 10.0,
+  "opened": 1797628511.595094,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXCOUPEDEFRANCESPREAD-26DEC18CFARST-CFA4",
+  "title": "Reg Time: Clermont Foot wins by more than 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.83,
+  "stake": 10.0,
+  "opened": 1797628511.595094,
+  "status": "open"
  }
 ]
