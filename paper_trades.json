@@ -5588,5 +5588,27 @@
   "stake": 10.0,
   "opened": 1797584120.0579016,
   "status": "open"
+ },
+ {
+  "key": "pm:7850917",
+  "title": "Big Bash League: Melbourne Stars vs Adelaide Strikers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.36,
+  "stake": 10.0,
+  "opened": 1797586438.5804784,
+  "status": "open"
+ },
+ {
+  "key": "pm:7850917",
+  "title": "Big Bash League: Melbourne Stars vs Adelaide Strikers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.64,
+  "stake": 10.0,
+  "opened": 1797586438.5804784,
+  "status": "open"
  }
 ]
