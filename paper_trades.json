@@ -5566,5 +5566,27 @@
   "stake": 10.0,
   "opened": 1797568458.951249,
   "status": "open"
+ },
+ {
+  "key": "pm:2772252",
+  "title": "Will Loki die in Avengers: Doomsday?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.485,
+  "stake": 10.0,
+  "opened": 1797584120.0579016,
+  "status": "open"
+ },
+ {
+  "key": "pm:2772252",
+  "title": "Will Loki die in Avengers: Doomsday?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.515,
+  "stake": 10.0,
+  "opened": 1797584120.0579016,
+  "status": "open"
  }
 ]
