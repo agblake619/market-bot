@@ -5880,5 +5880,27 @@
   "stake": 10.0,
   "opened": 1797624155.435399,
   "status": "open"
+ },
+ {
+  "key": "pm:7886929",
+  "title": "Counter-Strike: WBT Academy vs SAW (BO3) - Roman Imperium Cup Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1797626580.1822784,
+  "status": "open"
+ },
+ {
+  "key": "pm:7886929",
+  "title": "Counter-Strike: WBT Academy vs SAW (BO3) - Roman Imperium Cup Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1797626580.1822784,
+  "status": "open"
  }
 ]
