@@ -5748,5 +5748,27 @@
   "stake": 10.0,
   "opened": 1797616696.5881822,
   "status": "open"
+ },
+ {
+  "key": "pm:7729650",
+  "title": "Will Frosinone Calcio win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.935,
+  "stake": 10.0,
+  "opened": 1797618918.5173588,
+  "status": "open"
+ },
+ {
+  "key": "pm:7729650",
+  "title": "Will Frosinone Calcio win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.065,
+  "stake": 10.0,
+  "opened": 1797618918.5173588,
+  "status": "open"
  }
 ]
