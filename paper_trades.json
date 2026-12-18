@@ -4116,7 +4116,7 @@
   "entry": 0.835,
   "stake": 10.0,
   "opened": 1797296639.56018,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7469667",
@@ -4127,7 +4127,7 @@
   "entry": 0.165,
   "stake": 10.0,
   "opened": 1797296639.56018,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7469766",
@@ -5427,6 +5427,50 @@
   "entry": 0.205,
   "stake": 10.0,
   "opened": 1797553714.686775,
+  "status": "open"
+ },
+ {
+  "key": "pm:7681527",
+  "title": "Spread: 49ers (-10.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.545,
+  "stake": 10.0,
+  "opened": 1797557497.8940752,
+  "status": "open"
+ },
+ {
+  "key": "pm:7681527",
+  "title": "Spread: 49ers (-10.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.455,
+  "stake": 10.0,
+  "opened": 1797557497.8940752,
+  "status": "open"
+ },
+ {
+  "key": "pm:7784075",
+  "title": "Flames vs. Lightning",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.535,
+  "stake": 10.0,
+  "opened": 1797557497.8940752,
+  "status": "open"
+ },
+ {
+  "key": "pm:7784075",
+  "title": "Flames vs. Lightning",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.465,
+  "stake": 10.0,
+  "opened": 1797557497.8940752,
   "status": "open"
  }
 ]
