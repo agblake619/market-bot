@@ -4646,7 +4646,7 @@
   "entry": 0.665,
   "stake": 10.0,
   "opened": 1797439635.3844316,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7853797",
@@ -4657,7 +4657,7 @@
   "entry": 0.335,
   "stake": 10.0,
   "opened": 1797439635.3844316,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:1339768",
@@ -6605,6 +6605,28 @@
   "entry": 0.22,
   "stake": 10.0,
   "opened": 1797697386.9263792,
+  "status": "open"
+ },
+ {
+  "key": "pm:7907042",
+  "title": "Counter-Strike: Inner Circle Esports vs Heroic - Map 2 Winner",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1797699526.865134,
+  "status": "open"
+ },
+ {
+  "key": "pm:7907042",
+  "title": "Counter-Strike: Inner Circle Esports vs Heroic - Map 2 Winner",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1797699526.865134,
   "status": "open"
  }
 ]
