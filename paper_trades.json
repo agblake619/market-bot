@@ -6892,5 +6892,71 @@
   "stake": 10.0,
   "opened": 1797719882.9575055,
   "status": "open"
+ },
+ {
+  "key": "pm:7669035",
+  "title": "Spread: Texas (-17.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.129,
+  "stake": 10.0,
+  "opened": 1797721578.0772245,
+  "status": "open"
+ },
+ {
+  "key": "pm:7669035",
+  "title": "Spread: Texas (-17.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.871,
+  "stake": 10.0,
+  "opened": 1797721578.0772245,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRRYDS-26DEC19SEAPHI-SEAZCHARBONNET26-65",
+  "title": "Zach Charbonnet: 65+ rushing and receiving yards combined",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.7,
+  "stake": 10.0,
+  "opened": 1797721578.0772245,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRRYDS-26DEC19SEAPHI-SEAZCHARBONNET26-65",
+  "title": "Zach Charbonnet: 65+ rushing and receiving yards combined",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.3,
+  "stake": 10.0,
+  "opened": 1797721578.0772245,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLREC-26DEC19SEAPHI-SEAZCHARBONNET26-1",
+  "title": "Zach Charbonnet: 1+ receptions",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.27,
+  "stake": 10.0,
+  "opened": 1797721578.0772245,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLREC-26DEC19SEAPHI-SEAZCHARBONNET26-1",
+  "title": "Zach Charbonnet: 1+ receptions",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.73,
+  "stake": 10.0,
+  "opened": 1797721578.0772245,
+  "status": "open"
  }
 ]
