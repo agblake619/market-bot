@@ -6298,5 +6298,49 @@
   "stake": 10.0,
   "opened": 1797671817.1222098,
   "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPCHIHS-26DEC1905-T19.99",
+  "title": "Will the temp in Chicago Metro Area be above 19.99\u00b0 on Dec 19, 2026 at 5am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.93,
+  "stake": 10.0,
+  "opened": 1797674268.4977803,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPCHIHS-26DEC1905-T19.99",
+  "title": "Will the temp in Chicago Metro Area be above 19.99\u00b0 on Dec 19, 2026 at 5am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.07,
+  "stake": 10.0,
+  "opened": 1797674268.4977803,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPLAXHS-26DEC1905-T53.99",
+  "title": "Will the temp in Coastal Los Angeles be above 53.99\u00b0 on Dec 19, 2026 at 5am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.56,
+  "stake": 10.0,
+  "opened": 1797674268.4977803,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPLAXHS-26DEC1905-T53.99",
+  "title": "Will the temp in Coastal Los Angeles be above 53.99\u00b0 on Dec 19, 2026 at 5am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.44,
+  "stake": 10.0,
+  "opened": 1797674268.4977803,
+  "status": "open"
  }
 ]
