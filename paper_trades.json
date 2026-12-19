@@ -4536,7 +4536,7 @@
   "entry": 0.685,
   "stake": 10.0,
   "opened": 1797401289.5868192,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7831726",
@@ -4547,7 +4547,7 @@
   "entry": 0.315,
   "stake": 10.0,
   "opened": 1797401289.5868192,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431414",
@@ -6209,6 +6209,28 @@
   "entry": 0.415,
   "stake": 10.0,
   "opened": 1797657714.3332877,
+  "status": "open"
+ },
+ {
+  "key": "pm:7819998",
+  "title": "Will Bitcoin reach $48,000 December 14-20?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.475,
+  "stake": 10.0,
+  "opened": 1797662077.472914,
+  "status": "open"
+ },
+ {
+  "key": "pm:7819998",
+  "title": "Will Bitcoin reach $48,000 December 14-20?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.525,
+  "stake": 10.0,
+  "opened": 1797662077.472914,
   "status": "open"
  }
 ]
