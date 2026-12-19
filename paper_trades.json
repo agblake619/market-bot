@@ -6628,5 +6628,93 @@
   "stake": 10.0,
   "opened": 1797699526.865134,
   "status": "open"
+ },
+ {
+  "key": "pm:7668969",
+  "title": "Iowa vs. Tennessee",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668969",
+  "title": "Iowa vs. Tennessee",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
+ },
+ {
+  "key": "pm:7747975",
+  "title": "Will AC Milan win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.575,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
+ },
+ {
+  "key": "pm:7747975",
+  "title": "Will AC Milan win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.425,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC1913-T66.99",
+  "title": "Will the temp in Miami be above 66.99\u00b0 on Dec 19, 2026 at 1pm EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.76,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC1913-T66.99",
+  "title": "Will the temp in Miami be above 66.99\u00b0 on Dec 19, 2026 at 1pm EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.24,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSWISSLEAGUETOTAL-26DEC19GCZLUZ-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.27,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSWISSLEAGUETOTAL-26DEC19GCZLUZ-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.73,
+  "stake": 10.0,
+  "opened": 1797702680.331471,
+  "status": "open"
  }
 ]
