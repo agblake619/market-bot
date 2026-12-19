@@ -4624,7 +4624,7 @@
   "entry": 0.575,
   "stake": 10.0,
   "opened": 1797434635.2170775,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7778781",
@@ -4635,7 +4635,7 @@
   "entry": 0.425,
   "stake": 10.0,
   "opened": 1797434635.2170775,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7853797",
@@ -6561,6 +6561,28 @@
   "entry": 0.13,
   "stake": 10.0,
   "opened": 1797693704.4890423,
+  "status": "open"
+ },
+ {
+  "key": "pm:7745883",
+  "title": "Will Manchester City FC win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.905,
+  "stake": 10.0,
+  "opened": 1797695740.6337464,
+  "status": "open"
+ },
+ {
+  "key": "pm:7745883",
+  "title": "Will Manchester City FC win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.095,
+  "stake": 10.0,
+  "opened": 1797695740.6337464,
   "status": "open"
  }
 ]
