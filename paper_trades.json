@@ -4470,7 +4470,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1797394335.5792212,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:6999516",
@@ -4481,7 +4481,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1797394335.5792212,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7495620",
@@ -6143,6 +6143,50 @@
   "entry": 0.055,
   "stake": 10.0,
   "opened": 1797653288.6703806,
+  "status": "open"
+ },
+ {
+  "key": "pm:7805509",
+  "title": "Islanders vs. Golden Knights",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.635,
+  "stake": 10.0,
+  "opened": 1797655537.4492571,
+  "status": "open"
+ },
+ {
+  "key": "pm:7805509",
+  "title": "Islanders vs. Golden Knights",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.365,
+  "stake": 10.0,
+  "opened": 1797655537.4492571,
+  "status": "open"
+ },
+ {
+  "key": "pm:7805504",
+  "title": "Hurricanes vs. Avalanche",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.875,
+  "stake": 10.0,
+  "opened": 1797655537.4492571,
+  "status": "open"
+ },
+ {
+  "key": "pm:7805504",
+  "title": "Hurricanes vs. Avalanche",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.125,
+  "stake": 10.0,
+  "opened": 1797655537.4492571,
   "status": "open"
  }
 ]
