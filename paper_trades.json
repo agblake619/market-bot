@@ -5990,5 +5990,71 @@
   "stake": 10.0,
   "opened": 1797640087.113978,
   "status": "open"
+ },
+ {
+  "key": "pm:7571024",
+  "title": "Lakers vs. Timberwolves",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1797643784.6901348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7571024",
+  "title": "Lakers vs. Timberwolves",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1797643784.6901348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668916",
+  "title": "Indiana vs. BYU",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1797643784.6901348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7668916",
+  "title": "Indiana vs. BYU",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1797643784.6901348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7570988",
+  "title": "Knicks vs. Wizards",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1797643784.6901348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7570988",
+  "title": "Knicks vs. Wizards",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1797643784.6901348,
+  "status": "open"
  }
 ]
