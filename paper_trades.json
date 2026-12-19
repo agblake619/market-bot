@@ -4602,7 +4602,7 @@
   "entry": 0.375,
   "stake": 10.0,
   "opened": 1797419906.6135092,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7803067",
@@ -4613,7 +4613,7 @@
   "entry": 0.625,
   "stake": 10.0,
   "opened": 1797419906.6135092,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7778781",
@@ -6407,6 +6407,28 @@
   "entry": 0.1,
   "stake": 10.0,
   "opened": 1797677743.4018471,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNBABLK-26DEC19LALDEN-DENJMURRAY27-1",
+  "title": "Jamal Murray: 1+ blocks",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.5,
+  "stake": 10.0,
+  "opened": 1797679205.3374856,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNBABLK-26DEC19LALDEN-DENJMURRAY27-1",
+  "title": "Jamal Murray: 1+ blocks",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.5,
+  "stake": 10.0,
+  "opened": 1797679205.3374856,
   "status": "open"
  }
 ]
