@@ -4448,7 +4448,7 @@
   "entry": 0.9495,
   "stake": 10.0,
   "opened": 1797391756.913948,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:678414",
@@ -4459,7 +4459,7 @@
   "entry": 0.0505,
   "stake": 10.0,
   "opened": 1797391756.913948,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:6999516",
@@ -6121,6 +6121,28 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1797646329.6746602,
+  "status": "open"
+ },
+ {
+  "key": "pm:7788946",
+  "title": "Vancouver Whitecaps FC vs. New England Revolution: Team to Advance",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.945,
+  "stake": 10.0,
+  "opened": 1797653288.6703806,
+  "status": "open"
+ },
+ {
+  "key": "pm:7788946",
+  "title": "Vancouver Whitecaps FC vs. New England Revolution: Team to Advance",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.055,
+  "stake": 10.0,
+  "opened": 1797653288.6703806,
   "status": "open"
  }
 ]
