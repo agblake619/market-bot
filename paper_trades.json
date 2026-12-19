@@ -6870,5 +6870,27 @@
   "stake": 10.0,
   "opened": 1797718013.5433817,
   "status": "open"
+ },
+ {
+  "key": "pm:7597093",
+  "title": "Seahawks vs. Eagles",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.325,
+  "stake": 10.0,
+  "opened": 1797719882.9575055,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597093",
+  "title": "Seahawks vs. Eagles",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.675,
+  "stake": 10.0,
+  "opened": 1797719882.9575055,
+  "status": "open"
  }
 ]
