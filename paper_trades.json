@@ -6342,5 +6342,27 @@
   "stake": 10.0,
   "opened": 1797674268.4977803,
   "status": "open"
+ },
+ {
+  "key": "kx:KXDOTA2MAP-26DEC190600NOVUSYAK-1-NOVUS",
+  "title": "Novus Gaming wins map 1",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.54,
+  "stake": 10.0,
+  "opened": 1797675868.3008215,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXDOTA2MAP-26DEC190600NOVUSYAK-1-NOVUS",
+  "title": "Novus Gaming wins map 1",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.46,
+  "stake": 10.0,
+  "opened": 1797675868.3008215,
+  "status": "open"
  }
 ]
