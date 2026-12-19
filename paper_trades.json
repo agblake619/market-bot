@@ -4734,7 +4734,7 @@
   "entry": 0.525,
   "stake": 10.0,
   "opened": 1797463381.1379993,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526256",
@@ -4745,7 +4745,7 @@
   "entry": 0.475,
   "stake": 10.0,
   "opened": 1797463381.1379993,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526226",
@@ -6957,6 +6957,28 @@
   "entry": 0.73,
   "stake": 10.0,
   "opened": 1797721578.0772245,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597009",
+  "title": "Trail Blazers vs. Hornets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.685,
+  "stake": 10.0,
+  "opened": 1797723362.2818058,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597009",
+  "title": "Trail Blazers vs. Hornets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.315,
+  "stake": 10.0,
+  "opened": 1797723362.2818058,
   "status": "open"
  }
 ]
