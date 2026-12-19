@@ -6254,5 +6254,27 @@
   "stake": 10.0,
   "opened": 1797665393.240051,
   "status": "open"
+ },
+ {
+  "key": "pm:7850919",
+  "title": "Big Bash League: Sydney Thunder vs Sydney Sixers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.555,
+  "stake": 10.0,
+  "opened": 1797669906.884825,
+  "status": "open"
+ },
+ {
+  "key": "pm:7850919",
+  "title": "Big Bash League: Sydney Thunder vs Sydney Sixers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.445,
+  "stake": 10.0,
+  "opened": 1797669906.884825,
+  "status": "open"
  }
 ]
