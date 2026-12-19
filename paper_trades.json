@@ -6584,5 +6584,27 @@
   "stake": 10.0,
   "opened": 1797695740.6337464,
   "status": "open"
+ },
+ {
+  "key": "kx:KXCS2GAME-26DEC191100BIGASAW-SAW",
+  "title": "SAW wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.78,
+  "stake": 10.0,
+  "opened": 1797697386.9263792,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXCS2GAME-26DEC191100BIGASAW-SAW",
+  "title": "SAW wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.22,
+  "stake": 10.0,
+  "opened": 1797697386.9263792,
+  "status": "open"
  }
 ]
