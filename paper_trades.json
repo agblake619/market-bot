@@ -4492,7 +4492,7 @@
   "entry": 0.645,
   "stake": 10.0,
   "opened": 1797396741.23062,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7495620",
@@ -4503,7 +4503,7 @@
   "entry": 0.355,
   "stake": 10.0,
   "opened": 1797396741.23062,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668702",
@@ -4514,7 +4514,7 @@
   "entry": 0.332,
   "stake": 10.0,
   "opened": 1797396741.23062,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668702",
@@ -4525,7 +4525,7 @@
   "entry": 0.668,
   "stake": 10.0,
   "opened": 1797396741.23062,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7831726",
@@ -6187,6 +6187,28 @@
   "entry": 0.125,
   "stake": 10.0,
   "opened": 1797655537.4492571,
+  "status": "open"
+ },
+ {
+  "key": "pm:7619328",
+  "title": "Will Auckland FC win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.585,
+  "stake": 10.0,
+  "opened": 1797657714.3332877,
+  "status": "open"
+ },
+ {
+  "key": "pm:7619328",
+  "title": "Will Auckland FC win on 2026-12-18?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.415,
+  "stake": 10.0,
+  "opened": 1797657714.3332877,
   "status": "open"
  }
 ]
