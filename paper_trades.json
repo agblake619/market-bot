@@ -4404,7 +4404,7 @@
   "entry": 0.865,
   "stake": 10.0,
   "opened": 1797386585.142023,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7737061",
@@ -4415,7 +4415,7 @@
   "entry": 0.135,
   "stake": 10.0,
   "opened": 1797386585.142023,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7737066",
@@ -6055,6 +6055,72 @@
   "entry": 0.625,
   "stake": 10.0,
   "opened": 1797643784.6901348,
+  "status": "open"
+ },
+ {
+  "key": "pm:7887285",
+  "title": "Spread: Rockets (-5.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.87,
+  "stake": 10.0,
+  "opened": 1797646329.6746602,
+  "status": "open"
+ },
+ {
+  "key": "pm:7887285",
+  "title": "Spread: Rockets (-5.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.13,
+  "stake": 10.0,
+  "opened": 1797646329.6746602,
+  "status": "open"
+ },
+ {
+  "key": "pm:7570983",
+  "title": "Clippers vs. Heat",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.815,
+  "stake": 10.0,
+  "opened": 1797646329.6746602,
+  "status": "open"
+ },
+ {
+  "key": "pm:7570983",
+  "title": "Clippers vs. Heat",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.185,
+  "stake": 10.0,
+  "opened": 1797646329.6746602,
+  "status": "open"
+ },
+ {
+  "key": "pm:7571006",
+  "title": "Cavaliers vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.405,
+  "stake": 10.0,
+  "opened": 1797646329.6746602,
+  "status": "open"
+ },
+ {
+  "key": "pm:7571006",
+  "title": "Cavaliers vs. Pistons",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.595,
+  "stake": 10.0,
+  "opened": 1797646329.6746602,
   "status": "open"
  }
 ]
