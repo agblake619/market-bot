@@ -6848,5 +6848,27 @@
   "stake": 10.0,
   "opened": 1797716250.9377239,
   "status": "open"
+ },
+ {
+  "key": "kx:KXNCAAFTEAMRSHYDS-26DEC19BSUTEX-BSU50",
+  "title": "Boise St.: 50+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.35,
+  "stake": 10.0,
+  "opened": 1797718013.5433817,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNCAAFTEAMRSHYDS-26DEC19BSUTEX-BSU50",
+  "title": "Boise St.: 50+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.65,
+  "stake": 10.0,
+  "opened": 1797718013.5433817,
+  "status": "open"
  }
 ]
