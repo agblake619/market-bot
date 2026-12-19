@@ -6276,5 +6276,27 @@
   "stake": 10.0,
   "opened": 1797669906.884825,
   "status": "open"
+ },
+ {
+  "key": "pm:1818699",
+  "title": "Brie Larson as Captain Marvel?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.93,
+  "stake": 10.0,
+  "opened": 1797671817.1222098,
+  "status": "open"
+ },
+ {
+  "key": "pm:1818699",
+  "title": "Brie Larson as Captain Marvel?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.07,
+  "stake": 10.0,
+  "opened": 1797671817.1222098,
+  "status": "open"
  }
 ]
