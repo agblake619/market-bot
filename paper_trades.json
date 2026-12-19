@@ -6518,5 +6518,27 @@
   "stake": 10.0,
   "opened": 1797688198.2094367,
   "status": "open"
+ },
+ {
+  "key": "pm:7744668",
+  "title": "Will FC Augsburg win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.595,
+  "stake": 10.0,
+  "opened": 1797692139.125644,
+  "status": "open"
+ },
+ {
+  "key": "pm:7744668",
+  "title": "Will FC Augsburg win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.405,
+  "stake": 10.0,
+  "opened": 1797692139.125644,
+  "status": "open"
  }
 ]
