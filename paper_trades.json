@@ -6716,5 +6716,27 @@
   "stake": 10.0,
   "opened": 1797702680.331471,
   "status": "open"
+ },
+ {
+  "key": "pm:7748172",
+  "title": "Will Liverpool FC win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.725,
+  "stake": 10.0,
+  "opened": 1797704377.5989292,
+  "status": "open"
+ },
+ {
+  "key": "pm:7748172",
+  "title": "Will Liverpool FC win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.275,
+  "stake": 10.0,
+  "opened": 1797704377.5989292,
+  "status": "open"
  }
 ]
