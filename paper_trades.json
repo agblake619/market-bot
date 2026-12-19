@@ -6782,5 +6782,49 @@
   "stake": 10.0,
   "opened": 1797712828.8090231,
   "status": "open"
+ },
+ {
+  "key": "pm:7827566",
+  "title": "Utah vs. Edmonton Oilers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.685,
+  "stake": 10.0,
+  "opened": 1797714479.028692,
+  "status": "open"
+ },
+ {
+  "key": "pm:7827566",
+  "title": "Utah vs. Edmonton Oilers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.315,
+  "stake": 10.0,
+  "opened": 1797714479.028692,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXFRAPLWSPREAD-26DEC19OLFLE-OL5",
+  "title": "Lyon wins by more than 4.5 goals?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.89,
+  "stake": 10.0,
+  "opened": 1797714479.028692,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXFRAPLWSPREAD-26DEC19OLFLE-OL5",
+  "title": "Lyon wins by more than 4.5 goals?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.11,
+  "stake": 10.0,
+  "opened": 1797714479.028692,
+  "status": "open"
  }
 ]
