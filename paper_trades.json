@@ -6540,5 +6540,27 @@
   "stake": 10.0,
   "opened": 1797692139.125644,
   "status": "open"
+ },
+ {
+  "key": "kx:KXBUNDESLIGATOTAL-26DEC19M05KOE-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.87,
+  "stake": 10.0,
+  "opened": 1797693704.4890423,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXBUNDESLIGATOTAL-26DEC19M05KOE-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.13,
+  "stake": 10.0,
+  "opened": 1797693704.4890423,
+  "status": "open"
  }
 ]
