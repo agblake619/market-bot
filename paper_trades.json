@@ -4668,7 +4668,7 @@
   "entry": 0.4535,
   "stake": 10.0,
   "opened": 1797448858.5678463,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:1339768",
@@ -4679,7 +4679,7 @@
   "entry": 0.5465,
   "stake": 10.0,
   "opened": 1797448858.5678463,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7780416",
@@ -6737,6 +6737,28 @@
   "entry": 0.275,
   "stake": 10.0,
   "opened": 1797704377.5989292,
+  "status": "open"
+ },
+ {
+  "key": "pm:7924044",
+  "title": "Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.445,
+  "stake": 10.0,
+  "opened": 1797709209.605263,
+  "status": "open"
+ },
+ {
+  "key": "pm:7924044",
+  "title": "Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.555,
+  "stake": 10.0,
+  "opened": 1797709209.605263,
   "status": "open"
  }
 ]
