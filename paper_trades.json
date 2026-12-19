@@ -4690,7 +4690,7 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1797452919.706406,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7780416",
@@ -4701,7 +4701,7 @@
   "entry": 0.405,
   "stake": 10.0,
   "opened": 1797452919.706406,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7711006",
@@ -6759,6 +6759,28 @@
   "entry": 0.555,
   "stake": 10.0,
   "opened": 1797709209.605263,
+  "status": "open"
+ },
+ {
+  "key": "pm:7751810",
+  "title": "Will Juventus FC win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.825,
+  "stake": 10.0,
+  "opened": 1797712828.8090231,
+  "status": "open"
+ },
+ {
+  "key": "pm:7751810",
+  "title": "Will Juventus FC win on 2026-12-19?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.175,
+  "stake": 10.0,
+  "opened": 1797712828.8090231,
   "status": "open"
  }
 ]
