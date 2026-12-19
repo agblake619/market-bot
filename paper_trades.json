@@ -4360,7 +4360,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1797379180.6981769,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668627",
@@ -4371,7 +4371,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1797379180.6981769,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7495618",
@@ -4382,7 +4382,7 @@
   "entry": 0.365,
   "stake": 10.0,
   "opened": 1797379180.6981769,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7495618",
@@ -4393,7 +4393,7 @@
   "entry": 0.635,
   "stake": 10.0,
   "opened": 1797379180.6981769,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7737061",
@@ -5945,6 +5945,50 @@
   "entry": 0.44,
   "stake": 10.0,
   "opened": 1797632441.9301143,
+  "status": "open"
+ },
+ {
+  "key": "pm:7571010",
+  "title": "Warriors vs. Raptors",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.605,
+  "stake": 10.0,
+  "opened": 1797640087.113978,
+  "status": "open"
+ },
+ {
+  "key": "pm:7571010",
+  "title": "Warriors vs. Raptors",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.395,
+  "stake": 10.0,
+  "opened": 1797640087.113978,
+  "status": "open"
+ },
+ {
+  "key": "pm:7570980",
+  "title": "Thunder vs. Hornets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1797640087.113978,
+  "status": "open"
+ },
+ {
+  "key": "pm:7570980",
+  "title": "Thunder vs. Hornets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1797640087.113978,
   "status": "open"
  }
 ]
