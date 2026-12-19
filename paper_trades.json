@@ -6474,5 +6474,49 @@
   "stake": 10.0,
   "opened": 1797683061.3120308,
   "status": "open"
+ },
+ {
+  "key": "kx:KXEPLTOTAL-26DEC19BRENEW-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.4,
+  "stake": 10.0,
+  "opened": 1797688198.2094367,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEPLTOTAL-26DEC19BRENEW-7",
+  "title": "Will over 6.5 goals be scored?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.6,
+  "stake": 10.0,
+  "opened": 1797688198.2094367,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC1909-T62.99",
+  "title": "Will the temp in Miami be above 62.99\u00b0 on Dec 19, 2026 at 9am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.87,
+  "stake": 10.0,
+  "opened": 1797688198.2094367,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC1909-T62.99",
+  "title": "Will the temp in Miami be above 62.99\u00b0 on Dec 19, 2026 at 9am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.13,
+  "stake": 10.0,
+  "opened": 1797688198.2094367,
+  "status": "open"
  }
 ]
