@@ -4558,7 +4558,7 @@
   "entry": 0.396,
   "stake": 10.0,
   "opened": 1797404386.4464328,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431414",
@@ -4569,7 +4569,7 @@
   "entry": 0.604,
   "stake": 10.0,
   "opened": 1797404386.4464328,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7839983",
@@ -6231,6 +6231,28 @@
   "entry": 0.525,
   "stake": 10.0,
   "opened": 1797662077.472914,
+  "status": "open"
+ },
+ {
+  "key": "pm:6439064",
+  "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.9435,
+  "stake": 10.0,
+  "opened": 1797665393.240051,
+  "status": "open"
+ },
+ {
+  "key": "pm:6439064",
+  "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.0565,
+  "stake": 10.0,
+  "opened": 1797665393.240051,
   "status": "open"
  }
 ]
