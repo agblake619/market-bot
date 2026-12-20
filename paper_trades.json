@@ -4822,7 +4822,7 @@
   "entry": 0.645,
   "stake": 10.0,
   "opened": 1797471498.7573643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526269",
@@ -4833,7 +4833,7 @@
   "entry": 0.355,
   "stake": 10.0,
   "opened": 1797471498.7573643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526234",
@@ -4844,7 +4844,7 @@
   "entry": 0.725,
   "stake": 10.0,
   "opened": 1797471498.7573643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526234",
@@ -4855,7 +4855,7 @@
   "entry": 0.275,
   "stake": 10.0,
   "opened": 1797471498.7573643,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526278",
