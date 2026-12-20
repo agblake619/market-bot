@@ -4998,7 +4998,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1797479142.6518173,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526270",
@@ -5009,7 +5009,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1797479142.6518173,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:1105744",
@@ -7177,6 +7177,50 @@
   "entry": 0.8655,
   "stake": 10.0,
   "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:3860600",
+  "title": "Will Russia announce a new forced mobilization by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.2335,
+  "stake": 10.0,
+  "opened": 1797739683.9130018,
+  "status": "open"
+ },
+ {
+  "key": "pm:3860600",
+  "title": "Will Russia announce a new forced mobilization by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.7665,
+  "stake": 10.0,
+  "opened": 1797739683.9130018,
+  "status": "open"
+ },
+ {
+  "key": "pm:701503",
+  "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.931,
+  "stake": 10.0,
+  "opened": 1797739683.9130018,
+  "status": "open"
+ },
+ {
+  "key": "pm:701503",
+  "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.069,
+  "stake": 10.0,
+  "opened": 1797739683.9130018,
   "status": "open"
  }
 ]
