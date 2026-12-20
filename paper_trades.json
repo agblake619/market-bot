@@ -8080,5 +8080,93 @@
   "stake": 10.0,
   "opened": 1797804474.1032078,
   "status": "open"
+ },
+ {
+  "key": "pm:7626650",
+  "title": "Broncos vs. Raiders",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.355,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626650",
+  "title": "Broncos vs. Raiders",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.645,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC20DALLAR-LARMSTAFFORD9-5",
+  "title": "Matthew Stafford: 5+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.81,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC20DALLAR-LARMSTAFFORD9-5",
+  "title": "Matthew Stafford: 5+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.19,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRRYDS-26DEC20DALLAR-DALJWILLIAMS33-55",
+  "title": "Javonte Williams: 55+ rushing and receiving yards combined",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.82,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRRYDS-26DEC20DALLAR-DALJWILLIAMS33-55",
+  "title": "Javonte Williams: 55+ rushing and receiving yards combined",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.18,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNHLSAVE-26DEC20DALWPG-WPGSSKINNER74-23",
+  "title": "Stuart Skinner: 23+ saves",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.53,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNHLSAVE-26DEC20DALWPG-WPGSSKINNER74-23",
+  "title": "Stuart Skinner: 23+ saves",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.47,
+  "stake": 10.0,
+  "opened": 1797807067.0054574,
+  "status": "open"
  }
 ]
