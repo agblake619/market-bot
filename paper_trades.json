@@ -5296,7 +5296,7 @@
   "entry": 0.915,
   "stake": 10.0,
   "opened": 1797529414.924285,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7822136",
@@ -5307,7 +5307,7 @@
   "entry": 0.085,
   "stake": 10.0,
   "opened": 1797529414.924285,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7844086",
@@ -7793,6 +7793,50 @@
   "entry": 0.35,
   "stake": 10.0,
   "opened": 1797784934.3528655,
+  "status": "open"
+ },
+ {
+  "key": "pm:7774752",
+  "title": "Will Arsenal FC win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1797790930.991633,
+  "status": "open"
+ },
+ {
+  "key": "pm:7774752",
+  "title": "Will Arsenal FC win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1797790930.991633,
+  "status": "open"
+ },
+ {
+  "key": "pm:7684396",
+  "title": "Spread: Bengals (-3.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.63,
+  "stake": 10.0,
+  "opened": 1797790930.991633,
+  "status": "open"
+ },
+ {
+  "key": "pm:7684396",
+  "title": "Spread: Bengals (-3.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.37,
+  "stake": 10.0,
+  "opened": 1797790930.991633,
   "status": "open"
  }
 ]
