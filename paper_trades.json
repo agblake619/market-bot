@@ -5318,7 +5318,7 @@
   "entry": 0.555,
   "stake": 10.0,
   "opened": 1797536171.946741,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7844086",
@@ -5329,7 +5329,7 @@
   "entry": 0.445,
   "stake": 10.0,
   "opened": 1797536171.946741,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7872008",
@@ -5340,7 +5340,7 @@
   "entry": 0.755,
   "stake": 10.0,
   "opened": 1797536171.946741,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7872008",
@@ -5351,7 +5351,7 @@
   "entry": 0.245,
   "stake": 10.0,
   "opened": 1797536171.946741,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7663755",
@@ -7859,6 +7859,116 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1797793906.3481007,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626611",
+  "title": "Bengals vs. Panthers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.835,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626611",
+  "title": "Bengals vs. Panthers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.165,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626623",
+  "title": "Ravens vs. Steelers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.665,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626623",
+  "title": "Ravens vs. Steelers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.335,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626637",
+  "title": "Dolphins vs. Packers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.925,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626637",
+  "title": "Dolphins vs. Packers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.075,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851054",
+  "title": "Philadelphia Flyers vs. Boston Bruins",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.885,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851054",
+  "title": "Philadelphia Flyers vs. Boston Bruins",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.115,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626628",
+  "title": "Browns vs. Giants",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.245,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626628",
+  "title": "Browns vs. Giants",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.755,
+  "stake": 10.0,
+  "opened": 1797795914.0179322,
   "status": "open"
  }
 ]
