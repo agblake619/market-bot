@@ -7552,5 +7552,27 @@
   "stake": 10.0,
   "opened": 1797763253.2748125,
   "status": "open"
+ },
+ {
+  "key": "pm:7765605",
+  "title": "Will ACF Fiorentina win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.715,
+  "stake": 10.0,
+  "opened": 1797768475.1884632,
+  "status": "open"
+ },
+ {
+  "key": "pm:7765605",
+  "title": "Will ACF Fiorentina win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.285,
+  "stake": 10.0,
+  "opened": 1797768475.1884632,
+  "status": "open"
  }
 ]
