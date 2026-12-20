@@ -4756,7 +4756,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1797467545.6761296,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526226",
@@ -4767,7 +4767,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1797467545.6761296,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526236",
@@ -4778,7 +4778,7 @@
   "entry": 0.775,
   "stake": 10.0,
   "opened": 1797467545.6761296,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526236",
@@ -4789,7 +4789,7 @@
   "entry": 0.225,
   "stake": 10.0,
   "opened": 1797467545.6761296,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526243",
@@ -4800,7 +4800,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1797467545.6761296,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526243",
@@ -4811,7 +4811,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1797467545.6761296,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526269",
@@ -6979,6 +6979,50 @@
   "entry": 0.315,
   "stake": 10.0,
   "opened": 1797723362.2818058,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597011",
+  "title": "Magic vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.515,
+  "stake": 10.0,
+  "opened": 1797727159.6338193,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597011",
+  "title": "Magic vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.485,
+  "stake": 10.0,
+  "opened": 1797727159.6338193,
+  "status": "open"
+ },
+ {
+  "key": "pm:7681975",
+  "title": "Spread: Seahawks (-10.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1797727159.6338193,
+  "status": "open"
+ },
+ {
+  "key": "pm:7681975",
+  "title": "Spread: Seahawks (-10.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1797727159.6338193,
   "status": "open"
  }
 ]
