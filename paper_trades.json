@@ -4866,7 +4866,7 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526278",
@@ -4877,7 +4877,7 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668757",
@@ -4888,7 +4888,7 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668757",
@@ -4899,7 +4899,7 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526222",
@@ -4910,7 +4910,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526222",
@@ -4921,7 +4921,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7852916",
@@ -4932,7 +4932,7 @@
   "entry": 0.615,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7852916",
@@ -4943,7 +4943,7 @@
   "entry": 0.385,
   "stake": 10.0,
   "opened": 1797474088.1731708,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7526284",
@@ -7067,6 +7067,116 @@
   "entry": 0.26,
   "stake": 10.0,
   "opened": 1797730191.784397,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597024",
+  "title": "Lakers vs. Nuggets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.755,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597024",
+  "title": "Lakers vs. Nuggets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.245,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7882905",
+  "title": "Spread: Miami (FL) (-7.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7882905",
+  "title": "Spread: Miami (FL) (-7.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597015",
+  "title": "Bulls vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.915,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597015",
+  "title": "Bulls vs. Mavericks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.085,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7827576",
+  "title": "Los Angeles Kings vs. Columbus Blue Jackets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.37,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7827576",
+  "title": "Los Angeles Kings vs. Columbus Blue Jackets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.63,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7819379",
+  "title": "Will Bitcoin reach $47,500 in December?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.1345,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
+  "status": "open"
+ },
+ {
+  "key": "pm:7819379",
+  "title": "Will Bitcoin reach $47,500 in December?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.8655,
+  "stake": 10.0,
+  "opened": 1797734732.5086446,
   "status": "open"
  }
 ]
