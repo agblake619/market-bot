@@ -7398,5 +7398,27 @@
   "stake": 10.0,
   "opened": 1797757306.1170132,
   "status": "open"
+ },
+ {
+  "key": "pm:7937530",
+  "title": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1797761535.253499,
+  "status": "open"
+ },
+ {
+  "key": "pm:7937530",
+  "title": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1797761535.253499,
+  "status": "open"
  }
 ]
