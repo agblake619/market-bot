@@ -7838,5 +7838,27 @@
   "stake": 10.0,
   "opened": 1797790930.991633,
   "status": "open"
+ },
+ {
+  "key": "pm:7684743",
+  "title": "Spread: Texans (-3.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1797793906.3481007,
+  "status": "open"
+ },
+ {
+  "key": "pm:7684743",
+  "title": "Spread: Texans (-3.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1797793906.3481007,
+  "status": "open"
  }
 ]
