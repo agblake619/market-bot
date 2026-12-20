@@ -7222,5 +7222,137 @@
   "stake": 10.0,
   "opened": 1797739683.9130018,
   "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPNYCHS-26DEC2001-T30.99",
+  "title": "Will the temp in New York City be above 30.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.67,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPNYCHS-26DEC2001-T30.99",
+  "title": "Will the temp in New York City be above 30.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.33,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPCHIHS-26DEC2001-T37.99",
+  "title": "Will the temp in Chicago Metro Area be above 37.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.83,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPCHIHS-26DEC2001-T37.99",
+  "title": "Will the temp in Chicago Metro Area be above 37.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.17,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPLAXHS-26DEC2001-T58.99",
+  "title": "Will the temp in Coastal Los Angeles be above 58.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.95,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPLAXHS-26DEC2001-T58.99",
+  "title": "Will the temp in Coastal Los Angeles be above 58.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.05,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC2001-T55.99",
+  "title": "Will the temp in Miami be above 55.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.9,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC2001-T55.99",
+  "title": "Will the temp in Miami be above 55.99\u00b0 on Dec 20, 2026 at 1am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.1,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXBTCMAXH-BTC-26DEC2001-4640000",
+  "title": "Will BTC\u2019s trimmed mean be above $46,400.00 before 1 AM EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.91,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXBTCMAXH-BTC-26DEC2001-4640000",
+  "title": "Will BTC\u2019s trimmed mean be above $46,400.00 before 1 AM EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.09,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNCAAFGAME-27JAN11SDSTMTST-MTST",
+  "title": "Montana St. wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.52,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNCAAFGAME-27JAN11SDSTMTST-MTST",
+  "title": "Montana St. wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.48,
+  "stake": 10.0,
+  "opened": 1797746194.4878194,
+  "status": "open"
  }
 ]
