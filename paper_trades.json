@@ -5158,7 +5158,7 @@
   "entry": 0.845,
   "stake": 10.0,
   "opened": 1797509945.3847032,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7859583",
@@ -5169,7 +5169,7 @@
   "entry": 0.155,
   "stake": 10.0,
   "opened": 1797509945.3847032,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7869450",
@@ -7573,6 +7573,28 @@
   "entry": 0.285,
   "stake": 10.0,
   "opened": 1797768475.1884632,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEREDIVISIESPREAD-26DEC20NIJADO-NIJ4",
+  "title": "Nijmegen wins by more than 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.48,
+  "stake": 10.0,
+  "opened": 1797771234.1598039,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEREDIVISIESPREAD-26DEC20NIJADO-NIJ4",
+  "title": "Nijmegen wins by more than 3.5 goals?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.52,
+  "stake": 10.0,
+  "opened": 1797771234.1598039,
   "status": "open"
  }
 ]
