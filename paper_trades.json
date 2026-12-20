@@ -5384,7 +5384,7 @@
   "entry": 0.835,
   "stake": 10.0,
   "opened": 1797542798.7266312,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7614681",
@@ -5395,7 +5395,7 @@
   "entry": 0.165,
   "stake": 10.0,
   "opened": 1797542798.7266312,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7552942",
@@ -8057,6 +8057,28 @@
   "entry": 0.145,
   "stake": 10.0,
   "opened": 1797801491.6907878,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626516",
+  "title": "Suns vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.375,
+  "stake": 10.0,
+  "opened": 1797804474.1032078,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626516",
+  "title": "Suns vs. Grizzlies",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.625,
+  "stake": 10.0,
+  "opened": 1797804474.1032078,
   "status": "open"
  }
 ]
