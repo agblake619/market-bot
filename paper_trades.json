@@ -5274,7 +5274,7 @@
   "entry": 0.922,
   "stake": 10.0,
   "opened": 1797520109.130392,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7860240",
@@ -5285,7 +5285,7 @@
   "entry": 0.078,
   "stake": 10.0,
   "opened": 1797520109.130392,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7822136",
@@ -7639,6 +7639,72 @@
   "entry": 0.32,
   "stake": 10.0,
   "opened": 1797777007.687317,
+  "status": "open"
+ },
+ {
+  "key": "pm:7771193",
+  "title": "Will Brighton & Hove Albion FC win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1797779598.9541843,
+  "status": "open"
+ },
+ {
+  "key": "pm:7771193",
+  "title": "Will Brighton & Hove Albion FC win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1797779598.9541843,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSERIEAGOAL-26DEC20TORCAG-TORGSIMEO18-1",
+  "title": "Giovanni Simeone: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.88,
+  "stake": 10.0,
+  "opened": 1797779598.9541843,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSERIEAGOAL-26DEC20TORCAG-TORGSIMEO18-1",
+  "title": "Giovanni Simeone: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.12,
+  "stake": 10.0,
+  "opened": 1797779598.9541843,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSERIEAGOAL-26DEC20VENMON-MONGVAREL9-1",
+  "title": "Gustavo Varela: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.8,
+  "stake": 10.0,
+  "opened": 1797779598.9541843,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXSERIEAGOAL-26DEC20VENMON-MONGVAREL9-1",
+  "title": "Gustavo Varela: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.2,
+  "stake": 10.0,
+  "opened": 1797779598.9541843,
   "status": "open"
  }
 ]
