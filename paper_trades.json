@@ -7420,5 +7420,137 @@
   "stake": 10.0,
   "opened": 1797761535.253499,
   "status": "open"
+ },
+ {
+  "key": "kx:KXCS2GAME-26DEC200430BCGTYLOO-BCG",
+  "title": "BC.Game Esports wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.81,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXCS2GAME-26DEC200430BCGTYLOO-BCG",
+  "title": "BC.Game Esports wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.19,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC2006-T54.99",
+  "title": "Will the temp in Miami be above 54.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.95,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC2006-T54.99",
+  "title": "Will the temp in Miami be above 54.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.05,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPNYCHS-26DEC2006-T26.99",
+  "title": "Will the temp in New York City be above 26.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.79,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPNYCHS-26DEC2006-T26.99",
+  "title": "Will the temp in New York City be above 26.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.21,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPCHIHS-26DEC2006-T32.99",
+  "title": "Will the temp in Chicago Metro Area be above 32.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.41,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPCHIHS-26DEC2006-T32.99",
+  "title": "Will the temp in Chicago Metro Area be above 32.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.59,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPLAXHS-26DEC2006-T53.99",
+  "title": "Will the temp in Coastal Los Angeles be above 53.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.35,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPLAXHS-26DEC2006-T53.99",
+  "title": "Will the temp in Coastal Los Angeles be above 53.99\u00b0 on Dec 20, 2026 at 6am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.65,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEFOOTBALLGAME-26DEC200622SPEECOOP-COOP",
+  "title": "Atlanta (Cooper) wins",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.47,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEFOOTBALLGAME-26DEC200622SPEECOOP-COOP",
+  "title": "Atlanta (Cooper) wins",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.53,
+  "stake": 10.0,
+  "opened": 1797763253.2748125,
+  "status": "open"
  }
 ]
