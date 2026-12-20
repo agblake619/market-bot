@@ -5136,7 +5136,7 @@
   "entry": 0.805,
   "stake": 10.0,
   "opened": 1797497789.1286876,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7835635",
@@ -5147,7 +5147,7 @@
   "entry": 0.195,
   "stake": 10.0,
   "opened": 1797497789.1286876,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7859583",
@@ -7375,6 +7375,28 @@
   "entry": 0.235,
   "stake": 10.0,
   "opened": 1797754851.8529315,
+  "status": "open"
+ },
+ {
+  "key": "pm:7803322",
+  "title": "Spread: FC Zurich (-5.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.4875,
+  "stake": 10.0,
+  "opened": 1797757306.1170132,
+  "status": "open"
+ },
+ {
+  "key": "pm:7803322",
+  "title": "Spread: FC Zurich (-5.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.5125,
+  "stake": 10.0,
+  "opened": 1797757306.1170132,
   "status": "open"
  }
 ]
