@@ -7706,5 +7706,71 @@
   "stake": 10.0,
   "opened": 1797779598.9541843,
   "status": "open"
+ },
+ {
+  "key": "pm:7930491",
+  "title": "Counter-Strike: Inner Circle Esports vs B8 - Map 2 Winner",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1797781576.5132904,
+  "status": "open"
+ },
+ {
+  "key": "pm:7930491",
+  "title": "Counter-Strike: Inner Circle Esports vs B8 - Map 2 Winner",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1797781576.5132904,
+  "status": "open"
+ },
+ {
+  "key": "pm:7771448",
+  "title": "Will SC Freiburg win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.615,
+  "stake": 10.0,
+  "opened": 1797781576.5132904,
+  "status": "open"
+ },
+ {
+  "key": "pm:7771448",
+  "title": "Will SC Freiburg win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.385,
+  "stake": 10.0,
+  "opened": 1797781576.5132904,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC2011-T64.99",
+  "title": "Will the temp in Miami be above 64.99\u00b0 on Dec 20, 2026 at 11am EST?",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.32,
+  "stake": 10.0,
+  "opened": 1797781576.5132904,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXTEMPMIAH-26DEC2011-T64.99",
+  "title": "Will the temp in Miami be above 64.99\u00b0 on Dec 20, 2026 at 11am EST?",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.68,
+  "stake": 10.0,
+  "opened": 1797781576.5132904,
+  "status": "open"
  }
 ]
