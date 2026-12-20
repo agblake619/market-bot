@@ -7772,5 +7772,27 @@
   "stake": 10.0,
   "opened": 1797781576.5132904,
   "status": "open"
+ },
+ {
+  "key": "kx:KXEPLGOAL-26DEC20ARSMUN-ARSKHAVER29-1",
+  "title": "Kai Havertz: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.65,
+  "stake": 10.0,
+  "opened": 1797784934.3528655,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEPLGOAL-26DEC20ARSMUN-ARSKHAVER29-1",
+  "title": "Kai Havertz: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.35,
+  "stake": 10.0,
+  "opened": 1797784934.3528655,
+  "status": "open"
  }
 ]
