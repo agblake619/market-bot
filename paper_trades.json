@@ -5092,7 +5092,7 @@
   "entry": 0.695,
   "stake": 10.0,
   "opened": 1797494607.1502397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7835779",
@@ -5103,7 +5103,7 @@
   "entry": 0.305,
   "stake": 10.0,
   "opened": 1797494607.1502397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431412",
@@ -5114,7 +5114,7 @@
   "entry": 0.895,
   "stake": 10.0,
   "opened": 1797494607.1502397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431412",
@@ -5125,7 +5125,7 @@
   "entry": 0.105,
   "stake": 10.0,
   "opened": 1797494607.1502397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7835635",
@@ -7353,6 +7353,28 @@
   "entry": 0.48,
   "stake": 10.0,
   "opened": 1797746194.4878194,
+  "status": "open"
+ },
+ {
+  "key": "pm:7924061",
+  "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.765,
+  "stake": 10.0,
+  "opened": 1797754851.8529315,
+  "status": "open"
+ },
+ {
+  "key": "pm:7924061",
+  "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.235,
+  "stake": 10.0,
+  "opened": 1797754851.8529315,
   "status": "open"
  }
 ]
