@@ -5202,7 +5202,7 @@
   "entry": 0.645,
   "stake": 10.0,
   "opened": 1797517053.2441194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7867551",
@@ -5213,7 +5213,7 @@
   "entry": 0.355,
   "stake": 10.0,
   "opened": 1797517053.2441194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7868798",
@@ -5224,7 +5224,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1797517053.2441194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7868798",
@@ -5235,7 +5235,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1797517053.2441194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:3215013",
@@ -7595,6 +7595,50 @@
   "entry": 0.52,
   "stake": 10.0,
   "opened": 1797771234.1598039,
+  "status": "open"
+ },
+ {
+  "key": "pm:7771189",
+  "title": "Will Crystal Palace FC win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.585,
+  "stake": 10.0,
+  "opened": 1797777007.687317,
+  "status": "open"
+ },
+ {
+  "key": "pm:7771189",
+  "title": "Will Crystal Palace FC win on 2026-12-20?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.415,
+  "stake": 10.0,
+  "opened": 1797777007.687317,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEPLGOAL-26DEC20BRIIPS-BRICKOSTO19-1",
+  "title": "Charalampos Kostoulas: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.68,
+  "stake": 10.0,
+  "opened": 1797777007.687317,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXEPLGOAL-26DEC20BRIIPS-BRICKOSTO19-1",
+  "title": "Charalampos Kostoulas: 1+ goals",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.32,
+  "stake": 10.0,
+  "opened": 1797777007.687317,
   "status": "open"
  }
 ]
