@@ -7024,5 +7024,49 @@
   "stake": 10.0,
   "opened": 1797727159.6338193,
   "status": "open"
+ },
+ {
+  "key": "pm:7597094",
+  "title": "Bears vs. Bills",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.485,
+  "stake": 10.0,
+  "opened": 1797730191.784397,
+  "status": "open"
+ },
+ {
+  "key": "pm:7597094",
+  "title": "Bears vs. Bills",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.515,
+  "stake": 10.0,
+  "opened": 1797730191.784397,
+  "status": "open"
+ },
+ {
+  "key": "pm:7827591",
+  "title": "Tampa Bay Lightning vs. Toronto Maple Leafs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.74,
+  "stake": 10.0,
+  "opened": 1797730191.784397,
+  "status": "open"
+ },
+ {
+  "key": "pm:7827591",
+  "title": "Tampa Bay Lightning vs. Toronto Maple Leafs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.26,
+  "stake": 10.0,
+  "opened": 1797730191.784397,
+  "status": "open"
  }
 ]
