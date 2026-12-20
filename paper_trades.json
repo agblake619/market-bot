@@ -7970,5 +7970,49 @@
   "stake": 10.0,
   "opened": 1797795914.0179322,
   "status": "open"
+ },
+ {
+  "key": "pm:7626618",
+  "title": "Falcons vs. Commanders",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.485,
+  "stake": 10.0,
+  "opened": 1797797961.5562727,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626618",
+  "title": "Falcons vs. Commanders",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.515,
+  "stake": 10.0,
+  "opened": 1797797961.5562727,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC20MIAGB-GBJLOVE10-45",
+  "title": "Jordan Love: 45+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.8,
+  "stake": 10.0,
+  "opened": 1797797961.5562727,
+  "status": "open"
+ },
+ {
+  "key": "kx:KXNFLRSHYDS-26DEC20MIAGB-GBJLOVE10-45",
+  "title": "Jordan Love: 45+ rushing yards",
+  "source": "Kalshi",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.2,
+  "stake": 10.0,
+  "opened": 1797797961.5562727,
+  "status": "open"
  }
 ]
