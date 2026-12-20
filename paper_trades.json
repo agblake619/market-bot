@@ -8168,5 +8168,27 @@
   "stake": 10.0,
   "opened": 1797807067.0054574,
   "status": "open"
+ },
+ {
+  "key": "pm:7626643",
+  "title": "Cowboys vs. Rams",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.665,
+  "stake": 10.0,
+  "opened": 1797809227.6033995,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626643",
+  "title": "Cowboys vs. Rams",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.335,
+  "stake": 10.0,
+  "opened": 1797809227.6033995,
+  "status": "open"
  }
 ]
