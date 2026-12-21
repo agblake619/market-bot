@@ -8190,5 +8190,27 @@
   "stake": 10.0,
   "opened": 1797809227.6033995,
   "status": "open"
+ },
+ {
+  "key": "pm:7626524",
+  "title": "Jazz vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.785,
+  "stake": 10.0,
+  "opened": 1797811408.1708846,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626524",
+  "title": "Jazz vs. Cavaliers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.215,
+  "stake": 10.0,
+  "opened": 1797811408.1708846,
+  "status": "open"
  }
 ]
