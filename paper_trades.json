@@ -8394,5 +8394,27 @@
   "stake": 10.0,
   "opened": 1797823782.5605044,
   "status": "open"
+ },
+ {
+  "key": "pm:7612069",
+  "title": "Will Bitcoin dip to $42,500 in December?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.499,
+  "stake": 10.0,
+  "opened": 1797834249.0117657,
+  "status": "open"
+ },
+ {
+  "key": "pm:7612069",
+  "title": "Will Bitcoin dip to $42,500 in December?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.501,
+  "stake": 10.0,
+  "opened": 1797834249.0117657,
+  "status": "open"
  }
 ]
