@@ -5406,7 +5406,7 @@
   "entry": 0.675,
   "stake": 10.0,
   "opened": 1797553714.686775,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7552942",
@@ -5417,7 +5417,7 @@
   "entry": 0.325,
   "stake": 10.0,
   "opened": 1797553714.686775,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7552951",
@@ -5428,7 +5428,7 @@
   "entry": 0.795,
   "stake": 10.0,
   "opened": 1797553714.686775,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7552951",
@@ -5439,7 +5439,7 @@
   "entry": 0.205,
   "stake": 10.0,
   "opened": 1797553714.686775,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7681527",
@@ -5450,7 +5450,7 @@
   "entry": 0.545,
   "stake": 10.0,
   "opened": 1797557497.8940752,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7681527",
@@ -5461,7 +5461,7 @@
   "entry": 0.455,
   "stake": 10.0,
   "opened": 1797557497.8940752,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7784075",
@@ -5472,7 +5472,7 @@
   "entry": 0.535,
   "stake": 10.0,
   "opened": 1797557497.8940752,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7784075",
@@ -5483,7 +5483,7 @@
   "entry": 0.465,
   "stake": 10.0,
   "opened": 1797557497.8940752,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7784095",
@@ -8211,6 +8211,50 @@
   "entry": 0.215,
   "stake": 10.0,
   "opened": 1797811408.1708846,
+  "status": "open"
+ },
+ {
+  "key": "pm:7685997",
+  "title": "Spread: Vikings (-3.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.555,
+  "stake": 10.0,
+  "opened": 1797816779.533464,
+  "status": "open"
+ },
+ {
+  "key": "pm:7685997",
+  "title": "Spread: Vikings (-3.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.445,
+  "stake": 10.0,
+  "opened": 1797816779.533464,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851084",
+  "title": "Anaheim Ducks vs. Edmonton Oilers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.745,
+  "stake": 10.0,
+  "opened": 1797816779.533464,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851084",
+  "title": "Anaheim Ducks vs. Edmonton Oilers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.255,
+  "stake": 10.0,
+  "opened": 1797816779.533464,
   "status": "open"
  }
 ]
