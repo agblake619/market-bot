@@ -5538,7 +5538,7 @@
   "entry": 0.575,
   "stake": 10.0,
   "opened": 1797565898.9154112,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7828772",
@@ -5549,7 +5549,7 @@
   "entry": 0.425,
   "stake": 10.0,
   "opened": 1797565898.9154112,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7784100",
@@ -7210,7 +7210,10 @@
   "entry": 0.931,
   "stake": 10.0,
   "opened": 1797739683.9130018,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.925,
+  "closed": 1797827267.8709962,
+  "pnl": -0.06
  },
  {
   "key": "pm:701503",
@@ -7221,7 +7224,10 @@
   "entry": 0.069,
   "stake": 10.0,
   "opened": 1797739683.9130018,
-  "status": "open"
+  "status": "closed",
+  "exit": 0.075,
+  "closed": 1797827267.8709962,
+  "pnl": 0.87
  },
  {
   "key": "kx:KXTEMPNYCHS-26DEC2001-T30.99",
