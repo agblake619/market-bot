@@ -5494,7 +5494,7 @@
   "entry": 0.915,
   "stake": 10.0,
   "opened": 1797560553.459889,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7784095",
@@ -5505,7 +5505,7 @@
   "entry": 0.085,
   "stake": 10.0,
   "opened": 1797560553.459889,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7552954",
@@ -8255,6 +8255,94 @@
   "entry": 0.255,
   "stake": 10.0,
   "opened": 1797816779.533464,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626544",
+  "title": "Warriors vs. Bucks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.765,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626544",
+  "title": "Warriors vs. Bucks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.235,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626539",
+  "title": "Pistons vs. Celtics",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.735,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626539",
+  "title": "Pistons vs. Celtics",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.265,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851074",
+  "title": "New York Rangers vs. New York Islanders",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851074",
+  "title": "New York Rangers vs. New York Islanders",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7559111",
+  "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.205,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7559111",
+  "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.795,
+  "stake": 10.0,
+  "opened": 1797820778.7697031,
   "status": "open"
  }
 ]
