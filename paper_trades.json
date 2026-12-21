@@ -5626,7 +5626,7 @@
   "entry": 0.645,
   "stake": 10.0,
   "opened": 1797597061.987438,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7880333",
@@ -5637,7 +5637,7 @@
   "entry": 0.355,
   "stake": 10.0,
   "opened": 1797597061.987438,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7890695",
@@ -5648,7 +5648,7 @@
   "entry": 0.605,
   "stake": 10.0,
   "opened": 1797597061.987438,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7890695",
@@ -5659,7 +5659,7 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797597061.987438,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7887844",
@@ -5670,7 +5670,7 @@
   "entry": 0.39,
   "stake": 10.0,
   "opened": 1797610732.4913733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7887844",
@@ -5681,7 +5681,7 @@
   "entry": 0.61,
   "stake": 10.0,
   "opened": 1797610732.4913733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7820351",
@@ -5692,7 +5692,7 @@
   "entry": 0.86,
   "stake": 10.0,
   "opened": 1797610732.4913733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7820351",
@@ -5703,7 +5703,7 @@
   "entry": 0.14,
   "stake": 10.0,
   "opened": 1797610732.4913733,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7893321",
@@ -5714,7 +5714,7 @@
   "entry": 0.325,
   "stake": 10.0,
   "opened": 1797616696.5881822,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7893321",
@@ -5725,7 +5725,7 @@
   "entry": 0.675,
   "stake": 10.0,
   "opened": 1797616696.5881822,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSUPERLIGTOTAL-26DEC18AMSGOZ-7",
@@ -5736,7 +5736,7 @@
   "entry": 0.93,
   "stake": 10.0,
   "opened": 1797616696.5881822,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSUPERLIGTOTAL-26DEC18AMSGOZ-7",
@@ -5747,7 +5747,7 @@
   "entry": 0.07,
   "stake": 10.0,
   "opened": 1797616696.5881822,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7729650",
@@ -5758,7 +5758,7 @@
   "entry": 0.935,
   "stake": 10.0,
   "opened": 1797618918.5173588,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7729650",
@@ -5769,7 +5769,7 @@
   "entry": 0.065,
   "stake": 10.0,
   "opened": 1797618918.5173588,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7888011",
@@ -5780,7 +5780,7 @@
   "entry": 0.755,
   "stake": 10.0,
   "opened": 1797621977.8206556,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7888011",
@@ -5791,7 +5791,7 @@
   "entry": 0.245,
   "stake": 10.0,
   "opened": 1797621977.8206556,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7805474",
@@ -5802,7 +5802,7 @@
   "entry": 0.455,
   "stake": 10.0,
   "opened": 1797621977.8206556,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7805474",
@@ -5813,7 +5813,7 @@
   "entry": 0.545,
   "stake": 10.0,
   "opened": 1797621977.8206556,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668881",
@@ -5824,7 +5824,7 @@
   "entry": 0.525,
   "stake": 10.0,
   "opened": 1797624155.435399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668881",
@@ -5835,7 +5835,7 @@
   "entry": 0.475,
   "stake": 10.0,
   "opened": 1797624155.435399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7733224",
@@ -5846,7 +5846,7 @@
   "entry": 0.925,
   "stake": 10.0,
   "opened": 1797624155.435399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7733224",
@@ -5857,7 +5857,7 @@
   "entry": 0.075,
   "stake": 10.0,
   "opened": 1797624155.435399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7733678",
@@ -5868,7 +5868,7 @@
   "entry": 0.77,
   "stake": 10.0,
   "opened": 1797624155.435399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7733678",
@@ -5879,7 +5879,7 @@
   "entry": 0.23,
   "stake": 10.0,
   "opened": 1797624155.435399,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7886929",
@@ -5890,7 +5890,7 @@
   "entry": 0.605,
   "stake": 10.0,
   "opened": 1797626580.1822784,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7886929",
@@ -5901,7 +5901,7 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797626580.1822784,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXCOUPEDEFRANCESPREAD-26DEC18CFARST-CFA4",
@@ -8465,6 +8465,50 @@
   "entry": 0.065,
   "stake": 10.0,
   "opened": 1797849246.3785233,
+  "status": "open"
+ },
+ {
+  "key": "pm:7803012",
+  "title": "Will Chelsea FC win on 2026-12-21?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.925,
+  "stake": 10.0,
+  "opened": 1797886920.9506452,
+  "status": "open"
+ },
+ {
+  "key": "pm:7803012",
+  "title": "Will Chelsea FC win on 2026-12-21?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.075,
+  "stake": 10.0,
+  "opened": 1797886920.9506452,
+  "status": "open"
+ },
+ {
+  "key": "pm:1105742",
+  "title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.8955,
+  "stake": 10.0,
+  "opened": 1797886920.9506452,
+  "status": "open"
+ },
+ {
+  "key": "pm:1105742",
+  "title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.1045,
+  "stake": 10.0,
+  "opened": 1797886920.9506452,
   "status": "open"
  }
 ]
