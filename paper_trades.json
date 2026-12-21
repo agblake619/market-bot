@@ -8444,5 +8444,27 @@
   "stake": 10.0,
   "opened": 1797839466.4381192,
   "status": "open"
+ },
+ {
+  "key": "pm:7898650",
+  "title": "Big Bash League: Melbourne Stars vs Brisbane Heat",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.935,
+  "stake": 10.0,
+  "opened": 1797849246.3785233,
+  "status": "open"
+ },
+ {
+  "key": "pm:7898650",
+  "title": "Big Bash League: Melbourne Stars vs Brisbane Heat",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.065,
+  "stake": 10.0,
+  "opened": 1797849246.3785233,
+  "status": "open"
  }
 ]
