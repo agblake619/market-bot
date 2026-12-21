@@ -5516,7 +5516,7 @@
   "entry": 0.835,
   "stake": 10.0,
   "opened": 1797563455.0577512,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7552954",
@@ -5527,7 +5527,7 @@
   "entry": 0.165,
   "stake": 10.0,
   "opened": 1797563455.0577512,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7828772",
@@ -8343,6 +8343,50 @@
   "entry": 0.795,
   "stake": 10.0,
   "opened": 1797820778.7697031,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626652",
+  "title": "Lions vs. Vikings",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.505,
+  "stake": 10.0,
+  "opened": 1797823782.5605044,
+  "status": "open"
+ },
+ {
+  "key": "pm:7626652",
+  "title": "Lions vs. Vikings",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.495,
+  "stake": 10.0,
+  "opened": 1797823782.5605044,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851089",
+  "title": "Seattle Kraken vs. Colorado Avalanche",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.775,
+  "stake": 10.0,
+  "opened": 1797823782.5605044,
+  "status": "open"
+ },
+ {
+  "key": "pm:7851089",
+  "title": "Seattle Kraken vs. Colorado Avalanche",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.225,
+  "stake": 10.0,
+  "opened": 1797823782.5605044,
   "status": "open"
  }
 ]
