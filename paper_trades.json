@@ -5912,7 +5912,7 @@
   "entry": 0.17,
   "stake": 10.0,
   "opened": 1797628511.595094,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXCOUPEDEFRANCESPREAD-26DEC18CFARST-CFA4",
@@ -5923,7 +5923,7 @@
   "entry": 0.83,
   "stake": 10.0,
   "opened": 1797628511.595094,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEFOOTBALLGAME-26DEC181701WALTJOEY-WALT",
@@ -5934,7 +5934,7 @@
   "entry": 0.56,
   "stake": 10.0,
   "opened": 1797632441.9301143,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEFOOTBALLGAME-26DEC181701WALTJOEY-WALT",
@@ -5945,7 +5945,7 @@
   "entry": 0.44,
   "stake": 10.0,
   "opened": 1797632441.9301143,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7571010",
@@ -5956,7 +5956,7 @@
   "entry": 0.605,
   "stake": 10.0,
   "opened": 1797640087.113978,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7571010",
@@ -5967,7 +5967,7 @@
   "entry": 0.395,
   "stake": 10.0,
   "opened": 1797640087.113978,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7570980",
@@ -5978,7 +5978,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1797640087.113978,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7570980",
@@ -5989,7 +5989,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1797640087.113978,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7571024",
@@ -6000,7 +6000,7 @@
   "entry": 0.615,
   "stake": 10.0,
   "opened": 1797643784.6901348,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7571024",
@@ -6011,7 +6011,7 @@
   "entry": 0.385,
   "stake": 10.0,
   "opened": 1797643784.6901348,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668916",
@@ -6022,7 +6022,7 @@
   "entry": 0.625,
   "stake": 10.0,
   "opened": 1797643784.6901348,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668916",
@@ -6033,7 +6033,7 @@
   "entry": 0.375,
   "stake": 10.0,
   "opened": 1797643784.6901348,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7570988",
@@ -6044,7 +6044,7 @@
   "entry": 0.375,
   "stake": 10.0,
   "opened": 1797643784.6901348,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7570988",
@@ -6055,7 +6055,7 @@
   "entry": 0.625,
   "stake": 10.0,
   "opened": 1797643784.6901348,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7887285",
@@ -6066,7 +6066,7 @@
   "entry": 0.87,
   "stake": 10.0,
   "opened": 1797646329.6746602,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7887285",
@@ -6077,7 +6077,7 @@
   "entry": 0.13,
   "stake": 10.0,
   "opened": 1797646329.6746602,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7570983",
@@ -6088,7 +6088,7 @@
   "entry": 0.815,
   "stake": 10.0,
   "opened": 1797646329.6746602,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7570983",
@@ -6099,7 +6099,7 @@
   "entry": 0.185,
   "stake": 10.0,
   "opened": 1797646329.6746602,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7571006",
@@ -6110,7 +6110,7 @@
   "entry": 0.405,
   "stake": 10.0,
   "opened": 1797646329.6746602,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7571006",
@@ -6121,7 +6121,7 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1797646329.6746602,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7788946",
@@ -8509,6 +8509,72 @@
   "entry": 0.1045,
   "stake": 10.0,
   "opened": 1797886920.9506452,
+  "status": "open"
+ },
+ {
+  "key": "pm:7686502",
+  "title": "Spread: Chiefs (-10.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.745,
+  "stake": 10.0,
+  "opened": 1797907214.9959614,
+  "status": "open"
+ },
+ {
+  "key": "pm:7686502",
+  "title": "Spread: Chiefs (-10.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.255,
+  "stake": 10.0,
+  "opened": 1797907214.9959614,
+  "status": "open"
+ },
+ {
+  "key": "pm:7651726",
+  "title": "Bucks vs. Spurs",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.925,
+  "stake": 10.0,
+  "opened": 1797907214.9959614,
+  "status": "open"
+ },
+ {
+  "key": "pm:7651726",
+  "title": "Bucks vs. Spurs",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.075,
+  "stake": 10.0,
+  "opened": 1797907214.9959614,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431414",
+  "title": "Will OpenAI have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.6705,
+  "stake": 10.0,
+  "opened": 1797907214.9959614,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431414",
+  "title": "Will OpenAI have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.3295,
+  "stake": 10.0,
+  "opened": 1797907214.9959614,
   "status": "open"
  }
 ]
