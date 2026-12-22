@@ -6308,7 +6308,7 @@
   "entry": 0.93,
   "stake": 10.0,
   "opened": 1797674268.4977803,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPCHIHS-26DEC1905-T19.99",
@@ -6319,7 +6319,7 @@
   "entry": 0.07,
   "stake": 10.0,
   "opened": 1797674268.4977803,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC1905-T53.99",
@@ -6330,7 +6330,7 @@
   "entry": 0.56,
   "stake": 10.0,
   "opened": 1797674268.4977803,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC1905-T53.99",
@@ -6341,7 +6341,7 @@
   "entry": 0.44,
   "stake": 10.0,
   "opened": 1797674268.4977803,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXDOTA2MAP-26DEC190600NOVUSYAK-1-NOVUS",
@@ -6352,7 +6352,7 @@
   "entry": 0.54,
   "stake": 10.0,
   "opened": 1797675868.3008215,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXDOTA2MAP-26DEC190600NOVUSYAK-1-NOVUS",
@@ -6363,7 +6363,7 @@
   "entry": 0.46,
   "stake": 10.0,
   "opened": 1797675868.3008215,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC1906-T52.99",
@@ -6374,7 +6374,7 @@
   "entry": 0.28,
   "stake": 10.0,
   "opened": 1797677743.4018471,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC1906-T52.99",
@@ -6385,7 +6385,7 @@
   "entry": 0.72,
   "stake": 10.0,
   "opened": 1797677743.4018471,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPCHIHS-26DEC1906-T21.99",
@@ -6396,7 +6396,7 @@
   "entry": 0.9,
   "stake": 10.0,
   "opened": 1797677743.4018471,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPCHIHS-26DEC1906-T21.99",
@@ -6407,7 +6407,7 @@
   "entry": 0.1,
   "stake": 10.0,
   "opened": 1797677743.4018471,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNBABLK-26DEC19LALDEN-DENJMURRAY27-1",
@@ -6418,7 +6418,7 @@
   "entry": 0.5,
   "stake": 10.0,
   "opened": 1797679205.3374856,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNBABLK-26DEC19LALDEN-DENJMURRAY27-1",
@@ -6429,7 +6429,7 @@
   "entry": 0.5,
   "stake": 10.0,
   "opened": 1797679205.3374856,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7913227",
@@ -6440,7 +6440,7 @@
   "entry": 0.7,
   "stake": 10.0,
   "opened": 1797683061.3120308,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7913227",
@@ -6451,7 +6451,7 @@
   "entry": 0.3,
   "stake": 10.0,
   "opened": 1797683061.3120308,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7909994",
@@ -6462,7 +6462,7 @@
   "entry": 0.635,
   "stake": 10.0,
   "opened": 1797683061.3120308,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7909994",
@@ -6473,7 +6473,7 @@
   "entry": 0.365,
   "stake": 10.0,
   "opened": 1797683061.3120308,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEPLTOTAL-26DEC19BRENEW-7",
@@ -6484,7 +6484,7 @@
   "entry": 0.4,
   "stake": 10.0,
   "opened": 1797688198.2094367,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEPLTOTAL-26DEC19BRENEW-7",
@@ -6495,7 +6495,7 @@
   "entry": 0.6,
   "stake": 10.0,
   "opened": 1797688198.2094367,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC1909-T62.99",
@@ -6506,7 +6506,7 @@
   "entry": 0.87,
   "stake": 10.0,
   "opened": 1797688198.2094367,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC1909-T62.99",
@@ -6517,7 +6517,7 @@
   "entry": 0.13,
   "stake": 10.0,
   "opened": 1797688198.2094367,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7744668",
@@ -6528,7 +6528,7 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1797692139.125644,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7744668",
@@ -6539,7 +6539,7 @@
   "entry": 0.405,
   "stake": 10.0,
   "opened": 1797692139.125644,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXBUNDESLIGATOTAL-26DEC19M05KOE-7",
@@ -6550,7 +6550,7 @@
   "entry": 0.87,
   "stake": 10.0,
   "opened": 1797693704.4890423,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXBUNDESLIGATOTAL-26DEC19M05KOE-7",
@@ -6561,7 +6561,7 @@
   "entry": 0.13,
   "stake": 10.0,
   "opened": 1797693704.4890423,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7745883",
@@ -6572,7 +6572,7 @@
   "entry": 0.905,
   "stake": 10.0,
   "opened": 1797695740.6337464,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7745883",
@@ -6583,7 +6583,7 @@
   "entry": 0.095,
   "stake": 10.0,
   "opened": 1797695740.6337464,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXCS2GAME-26DEC191100BIGASAW-SAW",
@@ -6594,7 +6594,7 @@
   "entry": 0.78,
   "stake": 10.0,
   "opened": 1797697386.9263792,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXCS2GAME-26DEC191100BIGASAW-SAW",
@@ -6605,7 +6605,7 @@
   "entry": 0.22,
   "stake": 10.0,
   "opened": 1797697386.9263792,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7907042",
@@ -6616,7 +6616,7 @@
   "entry": 0.865,
   "stake": 10.0,
   "opened": 1797699526.865134,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7907042",
@@ -6627,7 +6627,7 @@
   "entry": 0.135,
   "stake": 10.0,
   "opened": 1797699526.865134,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7668969",
