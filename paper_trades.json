@@ -7398,7 +7398,7 @@
   "entry": 0.4875,
   "stake": 10.0,
   "opened": 1797757306.1170132,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7803322",
@@ -7409,7 +7409,7 @@
   "entry": 0.5125,
   "stake": 10.0,
   "opened": 1797757306.1170132,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7937530",
@@ -7420,7 +7420,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1797761535.253499,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7937530",
@@ -7431,7 +7431,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1797761535.253499,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXCS2GAME-26DEC200430BCGTYLOO-BCG",
@@ -7442,7 +7442,7 @@
   "entry": 0.81,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXCS2GAME-26DEC200430BCGTYLOO-BCG",
@@ -7453,7 +7453,7 @@
   "entry": 0.19,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC2006-T54.99",
@@ -7464,7 +7464,7 @@
   "entry": 0.95,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC2006-T54.99",
@@ -7475,7 +7475,7 @@
   "entry": 0.05,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPNYCHS-26DEC2006-T26.99",
@@ -7486,7 +7486,7 @@
   "entry": 0.79,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPNYCHS-26DEC2006-T26.99",
@@ -7497,7 +7497,7 @@
   "entry": 0.21,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPCHIHS-26DEC2006-T32.99",
@@ -7508,7 +7508,7 @@
   "entry": 0.41,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPCHIHS-26DEC2006-T32.99",
@@ -7519,7 +7519,7 @@
   "entry": 0.59,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC2006-T53.99",
@@ -7530,7 +7530,7 @@
   "entry": 0.35,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC2006-T53.99",
@@ -7541,7 +7541,7 @@
   "entry": 0.65,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEFOOTBALLGAME-26DEC200622SPEECOOP-COOP",
@@ -7552,7 +7552,7 @@
   "entry": 0.47,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEFOOTBALLGAME-26DEC200622SPEECOOP-COOP",
@@ -7563,7 +7563,7 @@
   "entry": 0.53,
   "stake": 10.0,
   "opened": 1797763253.2748125,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7765605",
@@ -7574,7 +7574,7 @@
   "entry": 0.715,
   "stake": 10.0,
   "opened": 1797768475.1884632,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7765605",
@@ -7585,7 +7585,7 @@
   "entry": 0.285,
   "stake": 10.0,
   "opened": 1797768475.1884632,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEREDIVISIESPREAD-26DEC20NIJADO-NIJ4",
@@ -7596,7 +7596,7 @@
   "entry": 0.48,
   "stake": 10.0,
   "opened": 1797771234.1598039,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEREDIVISIESPREAD-26DEC20NIJADO-NIJ4",
@@ -7607,7 +7607,7 @@
   "entry": 0.52,
   "stake": 10.0,
   "opened": 1797771234.1598039,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7771189",
@@ -7618,7 +7618,7 @@
   "entry": 0.585,
   "stake": 10.0,
   "opened": 1797777007.687317,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7771189",
@@ -7629,7 +7629,7 @@
   "entry": 0.415,
   "stake": 10.0,
   "opened": 1797777007.687317,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEPLGOAL-26DEC20BRIIPS-BRICKOSTO19-1",
@@ -7640,7 +7640,7 @@
   "entry": 0.68,
   "stake": 10.0,
   "opened": 1797777007.687317,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEPLGOAL-26DEC20BRIIPS-BRICKOSTO19-1",
@@ -7651,7 +7651,7 @@
   "entry": 0.32,
   "stake": 10.0,
   "opened": 1797777007.687317,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7771193",
@@ -7662,7 +7662,7 @@
   "entry": 0.895,
   "stake": 10.0,
   "opened": 1797779598.9541843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7771193",
@@ -7673,7 +7673,7 @@
   "entry": 0.105,
   "stake": 10.0,
   "opened": 1797779598.9541843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSERIEAGOAL-26DEC20TORCAG-TORGSIMEO18-1",
@@ -7684,7 +7684,7 @@
   "entry": 0.88,
   "stake": 10.0,
   "opened": 1797779598.9541843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSERIEAGOAL-26DEC20TORCAG-TORGSIMEO18-1",
@@ -7695,7 +7695,7 @@
   "entry": 0.12,
   "stake": 10.0,
   "opened": 1797779598.9541843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSERIEAGOAL-26DEC20VENMON-MONGVAREL9-1",
@@ -7706,7 +7706,7 @@
   "entry": 0.8,
   "stake": 10.0,
   "opened": 1797779598.9541843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXSERIEAGOAL-26DEC20VENMON-MONGVAREL9-1",
@@ -7717,7 +7717,7 @@
   "entry": 0.2,
   "stake": 10.0,
   "opened": 1797779598.9541843,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7930491",
@@ -7728,7 +7728,7 @@
   "entry": 0.865,
   "stake": 10.0,
   "opened": 1797781576.5132904,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7930491",
@@ -7739,7 +7739,7 @@
   "entry": 0.135,
   "stake": 10.0,
   "opened": 1797781576.5132904,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7771448",
@@ -7750,7 +7750,7 @@
   "entry": 0.615,
   "stake": 10.0,
   "opened": 1797781576.5132904,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7771448",
@@ -7761,7 +7761,7 @@
   "entry": 0.385,
   "stake": 10.0,
   "opened": 1797781576.5132904,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC2011-T64.99",
@@ -7772,7 +7772,7 @@
   "entry": 0.32,
   "stake": 10.0,
   "opened": 1797781576.5132904,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC2011-T64.99",
@@ -7783,7 +7783,7 @@
   "entry": 0.68,
   "stake": 10.0,
   "opened": 1797781576.5132904,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXEPLGOAL-26DEC20ARSMUN-ARSKHAVER29-1",
