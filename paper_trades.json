@@ -7078,7 +7078,7 @@
   "entry": 0.755,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597024",
@@ -7089,7 +7089,7 @@
   "entry": 0.245,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7882905",
@@ -7100,7 +7100,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7882905",
@@ -7111,7 +7111,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597015",
@@ -7122,7 +7122,7 @@
   "entry": 0.915,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597015",
@@ -7133,7 +7133,7 @@
   "entry": 0.085,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7827576",
@@ -7144,7 +7144,7 @@
   "entry": 0.37,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7827576",
@@ -7155,7 +7155,7 @@
   "entry": 0.63,
   "stake": 10.0,
   "opened": 1797734732.5086446,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7819379",
@@ -7194,7 +7194,7 @@
   "entry": 0.2335,
   "stake": 10.0,
   "opened": 1797739683.9130018,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:3860600",
@@ -7205,7 +7205,7 @@
   "entry": 0.7665,
   "stake": 10.0,
   "opened": 1797739683.9130018,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:701503",
@@ -7244,7 +7244,7 @@
   "entry": 0.67,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPNYCHS-26DEC2001-T30.99",
@@ -7255,7 +7255,7 @@
   "entry": 0.33,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPCHIHS-26DEC2001-T37.99",
@@ -7266,7 +7266,7 @@
   "entry": 0.83,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPCHIHS-26DEC2001-T37.99",
@@ -7277,7 +7277,7 @@
   "entry": 0.17,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC2001-T58.99",
@@ -7288,7 +7288,7 @@
   "entry": 0.95,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPLAXHS-26DEC2001-T58.99",
@@ -7299,7 +7299,7 @@
   "entry": 0.05,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC2001-T55.99",
@@ -7310,7 +7310,7 @@
   "entry": 0.9,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXTEMPMIAH-26DEC2001-T55.99",
@@ -7321,7 +7321,7 @@
   "entry": 0.1,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXBTCMAXH-BTC-26DEC2001-4640000",
@@ -7332,7 +7332,7 @@
   "entry": 0.91,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXBTCMAXH-BTC-26DEC2001-4640000",
@@ -7343,7 +7343,7 @@
   "entry": 0.09,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNCAAFGAME-27JAN11SDSTMTST-MTST",
@@ -7354,7 +7354,7 @@
   "entry": 0.52,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNCAAFGAME-27JAN11SDSTMTST-MTST",
@@ -7365,7 +7365,7 @@
   "entry": 0.48,
   "stake": 10.0,
   "opened": 1797746194.4878194,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7924061",
@@ -7376,7 +7376,7 @@
   "entry": 0.765,
   "stake": 10.0,
   "opened": 1797754851.8529315,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7924061",
@@ -7387,7 +7387,7 @@
   "entry": 0.235,
   "stake": 10.0,
   "opened": 1797754851.8529315,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7803322",
@@ -8575,6 +8575,50 @@
   "entry": 0.3295,
   "stake": 10.0,
   "opened": 1797907214.9959614,
+  "status": "open"
+ },
+ {
+  "key": "pm:690683",
+  "title": "Will Variational launch a token by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.7045,
+  "stake": 10.0,
+  "opened": 1798014135.71405,
+  "status": "open"
+ },
+ {
+  "key": "pm:690683",
+  "title": "Will Variational launch a token by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.2955,
+  "stake": 10.0,
+  "opened": 1798014135.71405,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.8755,
+  "stake": 10.0,
+  "opened": 1798014135.71405,
+  "status": "open"
+ },
+ {
+  "key": "pm:1339768",
+  "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.1245,
+  "stake": 10.0,
+  "opened": 1798014135.71405,
   "status": "open"
  }
 ]
