@@ -6858,7 +6858,7 @@
   "entry": 0.35,
   "stake": 10.0,
   "opened": 1797718013.5433817,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNCAAFTEAMRSHYDS-26DEC19BSUTEX-BSU50",
@@ -6869,7 +6869,7 @@
   "entry": 0.65,
   "stake": 10.0,
   "opened": 1797718013.5433817,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597093",
@@ -6880,7 +6880,7 @@
   "entry": 0.325,
   "stake": 10.0,
   "opened": 1797719882.9575055,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597093",
@@ -6891,7 +6891,7 @@
   "entry": 0.675,
   "stake": 10.0,
   "opened": 1797719882.9575055,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7669035",
@@ -6902,7 +6902,7 @@
   "entry": 0.129,
   "stake": 10.0,
   "opened": 1797721578.0772245,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7669035",
@@ -6913,7 +6913,7 @@
   "entry": 0.871,
   "stake": 10.0,
   "opened": 1797721578.0772245,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRRYDS-26DEC19SEAPHI-SEAZCHARBONNET26-65",
@@ -6924,7 +6924,7 @@
   "entry": 0.7,
   "stake": 10.0,
   "opened": 1797721578.0772245,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRRYDS-26DEC19SEAPHI-SEAZCHARBONNET26-65",
@@ -6935,7 +6935,7 @@
   "entry": 0.3,
   "stake": 10.0,
   "opened": 1797721578.0772245,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLREC-26DEC19SEAPHI-SEAZCHARBONNET26-1",
@@ -6946,7 +6946,7 @@
   "entry": 0.27,
   "stake": 10.0,
   "opened": 1797721578.0772245,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLREC-26DEC19SEAPHI-SEAZCHARBONNET26-1",
@@ -6957,7 +6957,7 @@
   "entry": 0.73,
   "stake": 10.0,
   "opened": 1797721578.0772245,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597009",
@@ -6968,7 +6968,7 @@
   "entry": 0.685,
   "stake": 10.0,
   "opened": 1797723362.2818058,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597009",
@@ -6979,7 +6979,7 @@
   "entry": 0.315,
   "stake": 10.0,
   "opened": 1797723362.2818058,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597011",
@@ -6990,7 +6990,7 @@
   "entry": 0.515,
   "stake": 10.0,
   "opened": 1797727159.6338193,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597011",
@@ -7001,7 +7001,7 @@
   "entry": 0.485,
   "stake": 10.0,
   "opened": 1797727159.6338193,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7681975",
@@ -7012,7 +7012,7 @@
   "entry": 0.615,
   "stake": 10.0,
   "opened": 1797727159.6338193,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7681975",
@@ -7023,7 +7023,7 @@
   "entry": 0.385,
   "stake": 10.0,
   "opened": 1797727159.6338193,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597094",
@@ -7034,7 +7034,7 @@
   "entry": 0.485,
   "stake": 10.0,
   "opened": 1797730191.784397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597094",
@@ -7045,7 +7045,7 @@
   "entry": 0.515,
   "stake": 10.0,
   "opened": 1797730191.784397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7827591",
@@ -7056,7 +7056,7 @@
   "entry": 0.74,
   "stake": 10.0,
   "opened": 1797730191.784397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7827591",
@@ -7067,7 +7067,7 @@
   "entry": 0.26,
   "stake": 10.0,
   "opened": 1797730191.784397,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7597024",
