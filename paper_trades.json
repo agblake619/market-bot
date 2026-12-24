@@ -8036,7 +8036,7 @@
   "entry": 0.565,
   "stake": 10.0,
   "opened": 1797801491.6907878,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626509",
@@ -8047,7 +8047,7 @@
   "entry": 0.435,
   "stake": 10.0,
   "opened": 1797801491.6907878,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7780035",
@@ -8058,7 +8058,7 @@
   "entry": 0.855,
   "stake": 10.0,
   "opened": 1797801491.6907878,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7780035",
@@ -8069,7 +8069,7 @@
   "entry": 0.145,
   "stake": 10.0,
   "opened": 1797801491.6907878,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626516",
@@ -8080,7 +8080,7 @@
   "entry": 0.375,
   "stake": 10.0,
   "opened": 1797804474.1032078,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626516",
@@ -8091,7 +8091,7 @@
   "entry": 0.625,
   "stake": 10.0,
   "opened": 1797804474.1032078,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626650",
@@ -8102,7 +8102,7 @@
   "entry": 0.355,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626650",
@@ -8113,7 +8113,7 @@
   "entry": 0.645,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRSHYDS-26DEC20DALLAR-LARMSTAFFORD9-5",
@@ -8124,7 +8124,7 @@
   "entry": 0.81,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRSHYDS-26DEC20DALLAR-LARMSTAFFORD9-5",
@@ -8135,7 +8135,7 @@
   "entry": 0.19,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRRYDS-26DEC20DALLAR-DALJWILLIAMS33-55",
@@ -8146,7 +8146,7 @@
   "entry": 0.82,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNFLRRYDS-26DEC20DALLAR-DALJWILLIAMS33-55",
@@ -8157,7 +8157,7 @@
   "entry": 0.18,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNHLSAVE-26DEC20DALWPG-WPGSSKINNER74-23",
@@ -8168,7 +8168,7 @@
   "entry": 0.53,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "kx:KXNHLSAVE-26DEC20DALWPG-WPGSSKINNER74-23",
@@ -8179,7 +8179,7 @@
   "entry": 0.47,
   "stake": 10.0,
   "opened": 1797807067.0054574,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626643",
@@ -8190,7 +8190,7 @@
   "entry": 0.665,
   "stake": 10.0,
   "opened": 1797809227.6033995,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626643",
@@ -8201,7 +8201,7 @@
   "entry": 0.335,
   "stake": 10.0,
   "opened": 1797809227.6033995,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626524",
@@ -8212,7 +8212,7 @@
   "entry": 0.785,
   "stake": 10.0,
   "opened": 1797811408.1708846,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626524",
@@ -8223,7 +8223,7 @@
   "entry": 0.215,
   "stake": 10.0,
   "opened": 1797811408.1708846,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7685997",
@@ -8619,6 +8619,28 @@
   "entry": 0.1245,
   "stake": 10.0,
   "opened": 1798014135.71405,
+  "status": "open"
+ },
+ {
+  "key": "pm:7697892",
+  "title": "Pistons vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1798074739.0525148,
+  "status": "open"
+ },
+ {
+  "key": "pm:7697892",
+  "title": "Pistons vs. Hawks",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1798074739.0525148,
   "status": "open"
  }
 ]
