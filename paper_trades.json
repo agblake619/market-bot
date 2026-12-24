@@ -8234,7 +8234,7 @@
   "entry": 0.555,
   "stake": 10.0,
   "opened": 1797816779.533464,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7685997",
@@ -8245,7 +8245,7 @@
   "entry": 0.445,
   "stake": 10.0,
   "opened": 1797816779.533464,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7851084",
@@ -8256,7 +8256,7 @@
   "entry": 0.745,
   "stake": 10.0,
   "opened": 1797816779.533464,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7851084",
@@ -8267,7 +8267,7 @@
   "entry": 0.255,
   "stake": 10.0,
   "opened": 1797816779.533464,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626544",
@@ -8278,7 +8278,7 @@
   "entry": 0.765,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626544",
@@ -8289,7 +8289,7 @@
   "entry": 0.235,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626539",
@@ -8300,7 +8300,7 @@
   "entry": 0.735,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626539",
@@ -8311,7 +8311,7 @@
   "entry": 0.265,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7851074",
@@ -8322,7 +8322,7 @@
   "entry": 0.895,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7851074",
@@ -8333,7 +8333,7 @@
   "entry": 0.105,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7559111",
@@ -8344,7 +8344,7 @@
   "entry": 0.205,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7559111",
@@ -8355,7 +8355,7 @@
   "entry": 0.795,
   "stake": 10.0,
   "opened": 1797820778.7697031,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626652",
@@ -8366,7 +8366,7 @@
   "entry": 0.505,
   "stake": 10.0,
   "opened": 1797823782.5605044,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7626652",
@@ -8377,7 +8377,7 @@
   "entry": 0.495,
   "stake": 10.0,
   "opened": 1797823782.5605044,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7851089",
@@ -8388,7 +8388,7 @@
   "entry": 0.775,
   "stake": 10.0,
   "opened": 1797823782.5605044,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7851089",
@@ -8399,7 +8399,7 @@
   "entry": 0.225,
   "stake": 10.0,
   "opened": 1797823782.5605044,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7612069",
@@ -8410,7 +8410,7 @@
   "entry": 0.499,
   "stake": 10.0,
   "opened": 1797834249.0117657,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7612069",
@@ -8421,7 +8421,7 @@
   "entry": 0.501,
   "stake": 10.0,
   "opened": 1797834249.0117657,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7819379",
@@ -8641,6 +8641,50 @@
   "entry": 0.135,
   "stake": 10.0,
   "opened": 1798074739.0525148,
+  "status": "open"
+ },
+ {
+  "key": "pm:7729422",
+  "title": "Will Bitcoin reach $50,000 in December?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.525,
+  "stake": 10.0,
+  "opened": 1798097152.701867,
+  "status": "open"
+ },
+ {
+  "key": "pm:7729422",
+  "title": "Will Bitcoin reach $50,000 in December?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.475,
+  "stake": 10.0,
+  "opened": 1798097152.701867,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431413",
+  "title": "Will Anthropic have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.91,
+  "stake": 10.0,
+  "opened": 1798097152.701867,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431413",
+  "title": "Will Anthropic have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.09,
+  "stake": 10.0,
+  "opened": 1798097152.701867,
   "status": "open"
  }
 ]
