@@ -8742,5 +8742,49 @@
   "stake": 10.0,
   "opened": 1798181835.7288709,
   "status": "open"
+ },
+ {
+  "key": "pm:7739343",
+  "title": "76ers vs. Lakers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.695,
+  "stake": 10.0,
+  "opened": 1798242986.1521037,
+  "status": "open"
+ },
+ {
+  "key": "pm:7739343",
+  "title": "76ers vs. Lakers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.305,
+  "stake": 10.0,
+  "opened": 1798242986.1521037,
+  "status": "open"
+ },
+ {
+  "key": "pm:1107582",
+  "title": "US strike on Cuba by December 31?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.176,
+  "stake": 10.0,
+  "opened": 1798242986.1521037,
+  "status": "open"
+ },
+ {
+  "key": "pm:1107582",
+  "title": "US strike on Cuba by December 31?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.824,
+  "stake": 10.0,
+  "opened": 1798242986.1521037,
+  "status": "open"
  }
 ]
