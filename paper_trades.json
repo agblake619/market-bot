@@ -8520,7 +8520,7 @@
   "entry": 0.745,
   "stake": 10.0,
   "opened": 1797907214.9959614,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7686502",
@@ -8531,7 +8531,7 @@
   "entry": 0.255,
   "stake": 10.0,
   "opened": 1797907214.9959614,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7651726",
@@ -8542,7 +8542,7 @@
   "entry": 0.925,
   "stake": 10.0,
   "opened": 1797907214.9959614,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7651726",
@@ -8553,7 +8553,7 @@
   "entry": 0.075,
   "stake": 10.0,
   "opened": 1797907214.9959614,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431414",
@@ -8564,7 +8564,7 @@
   "entry": 0.6705,
   "stake": 10.0,
   "opened": 1797907214.9959614,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431414",
@@ -8575,7 +8575,7 @@
   "entry": 0.3295,
   "stake": 10.0,
   "opened": 1797907214.9959614,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:690683",
@@ -8719,6 +8719,28 @@
   "entry": 0.36,
   "stake": 10.0,
   "opened": 1798144148.546546,
+  "status": "open"
+ },
+ {
+  "key": "pm:7957367",
+  "title": "Will Bitcoin reach $50,000 December 21-27?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1798181835.7288709,
+  "status": "open"
+ },
+ {
+  "key": "pm:7957367",
+  "title": "Will Bitcoin reach $50,000 December 21-27?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1798181835.7288709,
   "status": "open"
  }
 ]
