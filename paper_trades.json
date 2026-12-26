@@ -8786,5 +8786,49 @@
   "stake": 10.0,
   "opened": 1798242986.1521037,
   "status": "open"
+ },
+ {
+  "key": "pm:7838745",
+  "title": "Spread: Seahawks (-3.5)",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.865,
+  "stake": 10.0,
+  "opened": 1798258366.5176601,
+  "status": "open"
+ },
+ {
+  "key": "pm:7838745",
+  "title": "Spread: Seahawks (-3.5)",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.135,
+  "stake": 10.0,
+  "opened": 1798258366.5176601,
+  "status": "open"
+ },
+ {
+  "key": "pm:7580708",
+  "title": "Will Bitcoin reach $52,500 in December?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.685,
+  "stake": 10.0,
+  "opened": 1798258366.5176601,
+  "status": "open"
+ },
+ {
+  "key": "pm:7580708",
+  "title": "Will Bitcoin reach $52,500 in December?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.315,
+  "stake": 10.0,
+  "opened": 1798258366.5176601,
+  "status": "open"
  }
 ]
