@@ -8730,7 +8730,7 @@
   "entry": 0.865,
   "stake": 10.0,
   "opened": 1798181835.7288709,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7957367",
@@ -8741,7 +8741,7 @@
   "entry": 0.135,
   "stake": 10.0,
   "opened": 1798181835.7288709,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7739343",
@@ -8879,6 +8879,28 @@
   "entry": 0.115,
   "stake": 10.0,
   "opened": 1798423588.3364723,
+  "status": "open"
+ },
+ {
+  "key": "pm:8059179",
+  "title": "Dota 2: Pandilo Brothers vs Troll Division - Game 1 Winner",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.8315,
+  "stake": 10.0,
+  "opened": 1798450989.4142132,
+  "status": "open"
+ },
+ {
+  "key": "pm:8059179",
+  "title": "Dota 2: Pandilo Brothers vs Troll Division - Game 1 Winner",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.1685,
+  "stake": 10.0,
+  "opened": 1798450989.4142132,
   "status": "open"
  }
 ]
