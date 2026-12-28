@@ -8858,5 +8858,27 @@
   "stake": 10.0,
   "opened": 1798303568.184707,
   "status": "open"
+ },
+ {
+  "key": "pm:7788175",
+  "title": "Pacers vs. Nuggets",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.885,
+  "stake": 10.0,
+  "opened": 1798423588.3364723,
+  "status": "open"
+ },
+ {
+  "key": "pm:7788175",
+  "title": "Pacers vs. Nuggets",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.115,
+  "stake": 10.0,
+  "opened": 1798423588.3364723,
+  "status": "open"
  }
 ]
