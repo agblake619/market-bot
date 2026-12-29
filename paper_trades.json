@@ -8846,7 +8846,7 @@
   "entry": 0.405,
   "stake": 10.0,
   "opened": 1798303568.184707,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7906366",
@@ -8857,7 +8857,7 @@
   "entry": 0.595,
   "stake": 10.0,
   "opened": 1798303568.184707,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7788175",
@@ -8923,6 +8923,28 @@
   "entry": 0.51,
   "stake": 10.0,
   "opened": 1798513562.8881524,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431414",
+  "title": "Will OpenAI have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.8755,
+  "stake": 10.0,
+  "opened": 1798568751.3501058,
+  "status": "open"
+ },
+ {
+  "key": "pm:2431414",
+  "title": "Will OpenAI have the best AI model at the end of December 2026?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.1245,
+  "stake": 10.0,
+  "opened": 1798568751.3501058,
   "status": "open"
  }
 ]
