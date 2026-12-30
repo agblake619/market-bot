@@ -8946,5 +8946,27 @@
   "stake": 10.0,
   "opened": 1798568751.3501058,
   "status": "open"
+ },
+ {
+  "key": "pm:7830998",
+  "title": "Rockets vs. Lakers",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.665,
+  "stake": 10.0,
+  "opened": 1798603983.1190453,
+  "status": "open"
+ },
+ {
+  "key": "pm:7830998",
+  "title": "Rockets vs. Lakers",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.335,
+  "stake": 10.0,
+  "opened": 1798603983.1190453,
+  "status": "open"
  }
 ]
