@@ -8868,7 +8868,7 @@
   "entry": 0.885,
   "stake": 10.0,
   "opened": 1798423588.3364723,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7788175",
@@ -8879,7 +8879,7 @@
   "entry": 0.115,
   "stake": 10.0,
   "opened": 1798423588.3364723,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:8059179",
@@ -8967,6 +8967,28 @@
   "entry": 0.335,
   "stake": 10.0,
   "opened": 1798603983.1190453,
+  "status": "open"
+ },
+ {
+  "key": "pm:6999516",
+  "title": "Will 4 Jensen Huang affairs be reported by December 31?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.65,
+  "stake": 10.0,
+  "opened": 1798698168.689116,
+  "status": "open"
+ },
+ {
+  "key": "pm:6999516",
+  "title": "Will 4 Jensen Huang affairs be reported by December 31?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.35,
+  "stake": 10.0,
+  "opened": 1798698168.689116,
   "status": "open"
  }
 ]
