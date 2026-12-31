@@ -8890,7 +8890,7 @@
   "entry": 0.8315,
   "stake": 10.0,
   "opened": 1798450989.4142132,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:8059179",
@@ -8901,7 +8901,7 @@
   "entry": 0.1685,
   "stake": 10.0,
   "opened": 1798450989.4142132,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7492171",
@@ -8989,6 +8989,28 @@
   "entry": 0.35,
   "stake": 10.0,
   "opened": 1798698168.689116,
+  "status": "open"
+ },
+ {
+  "key": "pm:7580708",
+  "title": "Will Bitcoin reach $52,500 in December?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "NO",
+  "entry": 0.7895,
+  "stake": 10.0,
+  "opened": 1798728414.965787,
+  "status": "open"
+ },
+ {
+  "key": "pm:7580708",
+  "title": "Will Bitcoin reach $52,500 in December?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "YES",
+  "entry": 0.2105,
+  "stake": 10.0,
+  "opened": 1798728414.965787,
   "status": "open"
  }
 ]
