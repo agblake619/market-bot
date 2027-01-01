@@ -8934,7 +8934,7 @@
   "entry": 0.8755,
   "stake": 10.0,
   "opened": 1798568751.3501058,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431414",
@@ -8945,7 +8945,7 @@
   "entry": 0.1245,
   "stake": 10.0,
   "opened": 1798568751.3501058,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7830998",
@@ -9055,6 +9055,50 @@
   "entry": 0.105,
   "stake": 10.0,
   "opened": 1798794108.2295632,
+  "status": "open"
+ },
+ {
+  "key": "pm:7908836",
+  "title": "Spurs vs. Wizards",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.935,
+  "stake": 10.0,
+  "opened": 1798843797.6480184,
+  "status": "open"
+ },
+ {
+  "key": "pm:7908836",
+  "title": "Spurs vs. Wizards",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.065,
+  "stake": 10.0,
+  "opened": 1798843797.6480184,
+  "status": "open"
+ },
+ {
+  "key": "pm:8114514",
+  "title": "Iran leadership change by January 31, 2027?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.358,
+  "stake": 10.0,
+  "opened": 1798843797.6480184,
+  "status": "open"
+ },
+ {
+  "key": "pm:8114514",
+  "title": "Iran leadership change by January 31, 2027?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.642,
+  "stake": 10.0,
+  "opened": 1798843797.6480184,
   "status": "open"
  }
 ]
