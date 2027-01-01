@@ -9012,5 +9012,27 @@
   "stake": 10.0,
   "opened": 1798728414.965787,
   "status": "open"
+ },
+ {
+  "key": "pm:7908709",
+  "title": "Knicks vs. Suns",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.525,
+  "stake": 10.0,
+  "opened": 1798768429.6596124,
+  "status": "open"
+ },
+ {
+  "key": "pm:7908709",
+  "title": "Knicks vs. Suns",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.475,
+  "stake": 10.0,
+  "opened": 1798768429.6596124,
+  "status": "open"
  }
 ]
