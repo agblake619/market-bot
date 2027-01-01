@@ -8912,7 +8912,7 @@
   "entry": 0.49,
   "stake": 10.0,
   "opened": 1798513562.8881524,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:7492171",
@@ -8923,7 +8923,7 @@
   "entry": 0.51,
   "stake": 10.0,
   "opened": 1798513562.8881524,
-  "status": "open"
+  "status": "void"
  },
  {
   "key": "pm:2431414",
@@ -9033,6 +9033,28 @@
   "entry": 0.475,
   "stake": 10.0,
   "opened": 1798768429.6596124,
+  "status": "open"
+ },
+ {
+  "key": "pm:8139997",
+  "title": "Israel x Iran ceasefire continues through January 2, 2027?",
+  "source": "Polymarket",
+  "strategy": "momentum",
+  "side": "YES",
+  "entry": 0.895,
+  "stake": 10.0,
+  "opened": 1798794108.2295632,
+  "status": "open"
+ },
+ {
+  "key": "pm:8139997",
+  "title": "Israel x Iran ceasefire continues through January 2, 2027?",
+  "source": "Polymarket",
+  "strategy": "fade",
+  "side": "NO",
+  "entry": 0.105,
+  "stake": 10.0,
+  "opened": 1798794108.2295632,
   "status": "open"
  }
 ]
